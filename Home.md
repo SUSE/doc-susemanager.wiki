@@ -3,7 +3,7 @@ Welcome to the doc-susemanager wiki!
 
 ## How to build
 
-1. Install `daps`
+### Install `daps`
 
 Use the package(s) from `Documentation:Tools`, not the one(s) from openSUSE 13.x or Leap 42.x !
 
@@ -14,7 +14,7 @@ For Tumbleweed users (adapt accordingly if you're not running Tumbleweed)
     sudo zypper in xerces-j2
     sudo zypper in jing
 
-2. Build
+### Build
 
     daps -d DC-create-suma3-quickstart html
 
