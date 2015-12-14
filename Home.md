@@ -18,5 +18,7 @@ For Tumbleweed users (adapt accordingly if you're not running Tumbleweed)
     daps -d DC-create-suma3-quickstart html
 
 If you get
+
     ERROR: Could not determine the DocBook stylesheet location by resolving "http://docbook.sourceforge.net/release/xsl-ns/current/" via xmlcatalog
+
 then ask Joseph.
