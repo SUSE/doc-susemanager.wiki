@@ -12,6 +12,7 @@ For Tumbleweed users (adapt accordingly if you're not running Tumbleweed)
     sudo zypper ar http://download.opensuse.org/repositories/Documentation:/Tools/openSUSE_Tumbleweed doc
     sudo zypper in daps
     sudo zypper in xerces-j2
+    sudo zypper in jing
 
 2. Build
 
@@ -21,4 +22,6 @@ If you get
 
     ERROR: Could not determine the DocBook stylesheet location by resolving "http://docbook.sourceforge.net/release/xsl-ns/current/" via xmlcatalog
 
-then ask Joseph.
+then
+
+    sudo zypper in docbook_5 docbook5-xsl-stylesheets
