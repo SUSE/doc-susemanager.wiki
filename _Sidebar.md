@@ -1,4 +1,5 @@
 [Home](home) 
 
-**Documentation Processes**  
-[MGR Doc Package Update](Docs-Package-Update)  
+**Documentation Publishing**  
+[Publishing Product Docs](Docs-Package-Update)
+[Publishing Online Docs](Online-Documentation-Update)  
