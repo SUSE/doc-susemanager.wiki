@@ -5,6 +5,7 @@
 
 **Doc Progress**  
 [Doc Work Log](Documentation-Progress)  
+[Novell Wiki Cleanup](Novell-Innerweb-Wiki-Cleanup)  
 
 **Doc Publishing**  
 [Publishing Product Docs](Docs-Package-Update)  
