@@ -1,6 +1,6 @@
 ## Trello QA/Documentation Best Practices
 
-### PO and Scrum Lead Documentation Planning
+### Documentation Planning(PO and Scrum Lead)
 * Cards for documentation tasks will be added to the **Documentation** column on the **SUSE Manager Backlog** by **PO/Doc Scrum lead**
 * Additional cards may be added to the **New** column on the backlog by **Technical Writers** during a sprint with new topics
 * At the end of each sprint cards are **Selected and Prioritized** by the documentation scrum lead and the PO for the upcoming sprint
