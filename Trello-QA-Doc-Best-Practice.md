@@ -5,7 +5,7 @@
 * Additional cards may be added to the **New** column on the backlog by **Technical Writers** during a sprint with new topics
 * At the end of each sprint cards are **Selected and Prioritized** by the documentation scrum lead and the PO for the upcoming sprint
 
-### DocReview Comment Planning
+### DocReview Comment Planning (Doc Srum Lead)
 * DocReview Cards (Feature IN_DEVEL) contain a **Generate Card** button and **Custom Label Field** that generates a Trello card or Github-issue with a custom name. The DocReview comment will be added to a checklist on a new Trello card **(Containing the Custom Label)** on the SUSE Manager documentation backlog.
 * Additional DocReview comments can be added to the checklist by selecting from existing cards with a label on Trello/DocReview 
 * At the end of each sprint the Documentation scrum lead will create a DocReview Trello card checklist for the upcoming sprint
