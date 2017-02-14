@@ -1,1 +1,1 @@
-[Manager Doc Package Update](Docs-Package-Update)  
+[Doc Package Update](Docs-Package-Update)  
