@@ -1,6 +1,7 @@
 [Home](home) 
 
-[Documentation Best Practice](https://github.com/SUSE/spacewalk/wiki/Trello-Documentation-Best-Practice)
+**Documentation Process**  
+[Trello Best Practice](https://github.com/SUSE/spacewalk/wiki/Trello-Documentation-Best-Practice)  
 
 **Documentation Publishing**  
 [Publishing Product Docs](Docs-Package-Update)  
