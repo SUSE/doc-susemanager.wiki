@@ -6,3 +6,6 @@ This is the source for the official SUSE Manager documentation update.
 During the SUSE Manager 3 update we successfully condensed and reworked the six original SUSE Manager documentation books into four shiny new manuals. 
 
 Browse topics from the sidebar to the right.
+
+###Quicklinks  
+Coming soon...
