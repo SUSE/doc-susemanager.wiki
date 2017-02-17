@@ -1,3 +1,8 @@
-## Main Page
+#SUSE Manager Documentation Wiki
+![](http://dcad.com.pl/wp-content/uploads/2011/01/energy.jpg) 
+--
+### Introduction
+This is the source for the official SUSE Manager documentation update.
+During the SUSE Manager 3 update we successfully condensed and reworked the six original SUSE Manager documentation books into four shiny new manuals. 
 
-In Dev...
+Browse topics from the sidebar to the right.
