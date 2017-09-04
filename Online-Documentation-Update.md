@@ -33,3 +33,6 @@ Component: SUSE Manager) and ask to update
 accordingly.  As an example, see [bug
 975925](https://bugzilla.suse.com/show_bug.cgi?id=975925) or [bug
 981142](https://bugzilla.suse.com/show_bug.cgi?id=981142).
+
+Each time we publish remember to ask for all sources to be placed on .com
+PDF, Single-html, epub, and html
