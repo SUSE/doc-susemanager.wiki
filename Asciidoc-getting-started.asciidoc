@@ -19,9 +19,26 @@ endif::[]
 :imagesdir: images
 :sourcedir: .
 
-== Introduction
+== Introduction and Contribution Overview
 
 This document provides commonly used asciidoc syntax examples.
+
+SUSE Manager documentation is currently located at
+
+* https://github.com/SUSE/doc-susemanager/tree/develop/adoc
+
+
+[IMPORTANT]
+====
+We treat documentation as code (branch, fix, pull request, review merge)
+====
+
+
+All you need to preview an AsciiDoc document in a web browser is to install the {uri-chrome-extension}[Chrome extension], the {uri-firefox-addon}[Firefox add-on] or the {uri-opera-extension}[Opera extension].
+Then you can see the AsciiDoc file rendered as HTML just by visiting it!
+This preview will automatically update once you have save your document.
+If you are working locally make sure to go to the extension settings and enable the btn:[Allow access to file URLs] toggle.
+
 
 [NOTE]
 ====
