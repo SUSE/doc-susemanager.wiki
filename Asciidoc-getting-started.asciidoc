@@ -422,8 +422,8 @@ Ensure that...
 
 == Working with Draft Documents
 You can mark content that should not be rendered in production documentation (feature docs that are in development). 
-To use draft syntax, add the `:drafts:` attribute to the header of your document.
-For example:
+To use draft syntax, add the `:drafts:` attribute to the header of your document,
+for example:
 
 [source, adoc]
 --
