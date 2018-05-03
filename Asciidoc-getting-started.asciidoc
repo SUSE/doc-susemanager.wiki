@@ -109,20 +109,20 @@ _italic phrase_ & __char__acter__s__
 
 List should have an empty line both above and below them.
 
-.Unordered, basic
+*Unordered, basic*
 ----
 * Edgar Allen Poe
 * Sheri S. Tepper
 * Bill Bryson
 ----
 
-*Rendered Unordered, basic*
+*Rendered unordered, basic*
 
 * Edgar Allen Poe
 * Sheri S. Tepper
 * Bill Bryson
 
-.Unordered, nesting
+*Unordered, nesting*
 ----
 * level 1
 ** level 2
@@ -132,7 +132,7 @@ List should have an empty line both above and below them.
 * level 1
 ----
 
-*Rendered Unordered, nesting*
+*Rendered unordered, nesting*
 
 * level 1
 ** level 2
@@ -140,6 +140,38 @@ List should have an empty line both above and below them.
 **** level 4
 ***** level 5
 * level 1
+
+*Ordered, basic*
+----
+. Step 1
+. Step 2
+. Step 3
+----
+
+*Rendered ordered, basic*
+
+. Step 1
+. Step 2
+. Step 3
+
+*Ordered, max nesting*
+----
+. level 1
+.. level 2
+... level 3
+.... level 4
+..... level 5
+. level 1
+----
+
+*Rendered ordered nesting*
+
+. level 1
+.. level 2
+... level 3
+.... level 4
+..... level 5
+. level 1
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
