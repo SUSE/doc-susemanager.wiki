@@ -25,12 +25,13 @@ This document provides commonly used asciidoc syntax examples.
 .More information
 ====
 Content listed in this document was drafted from the following sources.
+
 For detailed asciidoc syntax see:
 
 * https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/
 * https://asciidoctor.org/docs/asciidoc-writers-guide/
 * https://asciidoctor.org/docs/user-manual/
-* https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
+* https://asciidoctor.org/docs/asciidoc-recommended-practices/
 ====
 
 
