@@ -53,6 +53,10 @@ This is also a sentence.
 This is another sentence.
 ----
 
+This is a sentence.
+This is also a sentence.
+This is another sentence.
+
 
 == Asciidoc Syntax
 
@@ -254,6 +258,8 @@ image::sunset.jpg[Sunset,300,200]
 image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 
 === Links
+
+
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
