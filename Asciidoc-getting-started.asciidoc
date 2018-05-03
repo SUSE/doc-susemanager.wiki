@@ -265,8 +265,8 @@ image::books2.jpg[Books]
 
 .A mountain sunset
 [#img-books2]
-[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
-image::books2.jpg[Sunset,300,200]
+[caption="Figure 1: ",link=https://www.suse.com/brandcentral/suse/]
+image::books2.jpg[Book 2,300,200]
 
 image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 ----
@@ -277,7 +277,7 @@ image::books2.jpg[Books 2]
 
 .A Bunch of Moldy Books
 [#img-books2]
-[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
+[caption="Figure 1: ",https://www.suse.com/brandcentral/suse/]
 image::books2.jpg[Books 2,300,200]
 
 image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
