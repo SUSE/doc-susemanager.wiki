@@ -95,6 +95,26 @@ _italic phrase_ & __char__acter__s__
 
 '''
 
+=== Lists
+
+.Unordered, basic
+----
+* Edgar Allen Poe
+* Sheri S. Tepper
+* Bill Bryson
+----
+
+.Unordered, nesting
+----
+* level 1
+** level 2
+*** level 3
+**** level 4
+***** level 5
+* level 1
+----
+
+
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
 You can use admonitions in your documents.
