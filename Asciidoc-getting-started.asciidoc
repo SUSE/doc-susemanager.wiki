@@ -2,11 +2,6 @@
 Joseph Cayouette
 v1.0, 2018-05-03
 
-.DRAFT
-****
-This document is only a rough draft.
-These recommendations are not doctrine and are subject to change.
-****
 
 A concise guide covering contributing to SUSE Manager documentation sources. 
 This document provides examples of common asciidoc syntax. Drafted from the following sources:
@@ -33,6 +28,30 @@ This is a sentence.
 This is also a sentence.
 This is another sentence.
 ``` 
+
+=== Paragraphs
+
+Paragraphs don't require any special markup in AsciiDoc.
+A paragraph is just one or more lines of consecutive text.
+Keep in mind of course one sentence per line!
+
+=== Formatted Text
+
+*bold phrase* & **char**acter**s**
+
+_italic phrase_ & __char__acter__s__
+
+*_bold italic phrase_* & **__char__**acter**__s__**
+
+`monospace phrase` & ``char``acter``s``
+
+`*monospace bold phrase*` & ``**char**``acter``**s**``
+
+`_monospace italic phrase_` & ``__char__``acter``__s__``
+
+`*_monospace bold italic phrase_*` &
+``**__char__**``acter``**__s__**``
+
 
 
 == Working with Drafts
