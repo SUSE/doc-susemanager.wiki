@@ -9,8 +9,6 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-
-A concise guide covering contributing to SUSE Manager documentation sources. 
 This document provides examples of common asciidoc syntax. Drafted from the following sources:
 
 * https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/
