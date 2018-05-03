@@ -2,6 +2,11 @@
 Joseph Cayouette
 v1.0, 2018-05-03
 
+.DRAFT
+****
+This document is only a rough draft.
+These recommendations are not doctrine and are subject to change.
+****
 
 A concise guide covering contributing to SUSE Manager documentation sources. 
 This document provides examples of common asciidoc syntax. Drafted from the following sources:
