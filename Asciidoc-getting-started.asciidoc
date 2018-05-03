@@ -86,6 +86,8 @@ _italic phrase_ & __char__acter__s__
 ``**__char__**``acter``**__s__**``
 ----
 
+'''
+
 Rendered Formatted Text:
 
 *bold phrase* & **char**acter**s**
@@ -122,6 +124,8 @@ List should have an empty line both above and below them.
 * Sheri S. Tepper
 * Bill Bryson
 
+'''
+
 *Unordered, nesting*
 ----
 * level 1
@@ -141,6 +145,8 @@ List should have an empty line both above and below them.
 ***** level 5
 * level 1
 
+'''
+
 *Ordered, basic*
 ----
 . Step 1
@@ -153,6 +159,8 @@ List should have an empty line both above and below them.
 . Step 1
 . Step 2
 . Step 3
+
+'''
 
 *Ordered, max nesting*
 ----
