@@ -11,7 +11,6 @@ This guide covers commonly used asciidoc syntax.
 
 Don’t wrap text at a fixed column width. 
 Instead, put each sentence on its own line, a technique called sentence per line. 
-This technique is similar to how you write and organize source code. 
 
 For more information see: 
 
