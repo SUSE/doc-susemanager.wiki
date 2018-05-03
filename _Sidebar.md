@@ -1,6 +1,7 @@
 [Home](home) 
 
 **Doc Process**  
+[Getting Started with Asciidoc](Asciidoc-getting-started)
 [Trello Best Practice](https://github.com/SUSE/spacewalk/wiki/Trello-Documentation-Best-Practice)  
 
 **Doc Work Logs**  
