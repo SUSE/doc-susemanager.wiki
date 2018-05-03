@@ -21,5 +21,4 @@
 [Daps Github](https://github.com/openSUSE/daps)  
 [Daps Official Site](https://opensuse.github.io/daps/)  
 [openSUSE XSLT Stylesheets](https://github.com/openSUSE/suse-xsl)  
-[openSUSE Style Checker](https://github.com/openSUSE/suse-doc-style-checker)      
-[OxygenXML Author](https://www.oxygenxml.com/xml_author.html)      
+ 
