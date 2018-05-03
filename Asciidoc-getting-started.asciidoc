@@ -40,8 +40,8 @@ We treat documentation as code (branch, fix, pull request, review merge)
 
 == Asciidoctorjs Browser Extension
 
-All you need to preview an AsciiDoc document in a web browser is to install the {uri-chrome-extension}[Chrome extension], the {uri-firefox-addon}[Firefox add-on] or the {uri-opera-extension}[Opera extension].
-Then you can see the AsciiDoc file rendered as HTML just by visiting it!
+You can preview an AsciiDoc document in a web browser by installing the {uri-chrome-extension}[Chrome extension], the {uri-firefox-addon}[Firefox add-on] or the {uri-opera-extension}[Opera extension].
+After installation you can visit a raw adoc document on github and it will render in html fully styled.
 This preview will automatically update once you have save your document.
 If you are working locally make sure to go to the extension settings and enable the btn:[Allow access to file URLs] toggle.
 
