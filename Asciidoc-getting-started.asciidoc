@@ -62,7 +62,7 @@ _italic phrase_ & __char__acter__s__
 ``**__char__**``acter``**__s__**``
 ----
 
-==== Rendered 
+==== Rendered Formatted Text
 
 *bold phrase* & **char**acter**s**
 
