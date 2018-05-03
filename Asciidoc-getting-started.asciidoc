@@ -9,12 +9,17 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-This document provides examples of common asciidoc syntax. Drafted from the following sources:
+[abstract]
+--
+This document provides examples of common asciidoc syntax. 
+Drafted from the following sources:
 
 * https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/
 * https://asciidoctor.org/docs/asciidoc-writers-guide/
 * https://asciidoctor.org/docs/user-manual/
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
+--
+
 
 
 == Asciidoc Best Practice
@@ -133,7 +138,6 @@ Don't forget...
 Watch out for...
 ====
 
-
 [CAUTION]
 .Caution Admonition
 ====
@@ -177,6 +181,8 @@ Watch out for...
 ====
 Ensure that...
 ====
+
+== 
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
