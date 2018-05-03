@@ -88,7 +88,9 @@ _italic phrase_ & __char__acter__s__
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
-You can add admonitions to your documents, Make sure to add the following to your document header for admonitions to work on github.
+You can use admonitions in your documents.
+Add the following ifdef statement to your document header to render admonitions on github.
+Look at this document in *RAW* as an example.
 
 ----
 \ifdef::env-github[]
