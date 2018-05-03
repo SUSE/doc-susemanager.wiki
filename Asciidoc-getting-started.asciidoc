@@ -79,6 +79,21 @@ _italic phrase_ & __char__acter__s__
 `*_monospace bold italic phrase_*` &
 ``**__char__**``acter``**__s__**``
 
+=== Admonitions (Note, Tip, Warning, Important, Caution)
+
+You can add admonitions to your documents, Make sure to add the following to your document header for admonitions to work on github.
+
+----
+\ifdef::env-github[]
+//Admonitions
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+\endif::[]
+----
+
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
