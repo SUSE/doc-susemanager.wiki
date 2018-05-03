@@ -105,7 +105,6 @@ _italic phrase_ & __char__acter__s__
 `*_monospace bold italic phrase_*` &
 ``**__char__**``acter``**__s__**``
 
-'''
 
 === Lists
 
