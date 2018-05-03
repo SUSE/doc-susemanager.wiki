@@ -32,6 +32,7 @@ This is another sentence.
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
+To use draft syntax, add the :drafts: attribute to the header of 
 For example:
 
 [source, adoc]
@@ -42,6 +43,7 @@ For example:
 This will not be rendered in production docs.
 \endif::[]
 --
+
 
 
 ==
