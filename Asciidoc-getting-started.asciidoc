@@ -14,12 +14,13 @@ ifdef::env-github[]
 :sectnums:
 :sectlinks:
 :sectanchor:
+:imagesdir: images
 endif::[]
-
+:imagesdir: images
 
 == Introduction
 
-This document provides commonly used asciidoc syntax examples. 
+This document provides commonly used asciidoc syntax examples.
 
 [NOTE]
 ====
@@ -38,11 +39,11 @@ For detailed asciidoc syntax see:
 
 === One sentence per line
 
-Don’t wrap text at a fixed column width. 
-Instead, put each sentence on its own line, a technique called sentence per line. 
+Don’t wrap text at a fixed column width.
+Instead, put each sentence on its own line, a technique called sentence per line.
 Use soft wrap in your editor if you need a temporary wrap solution.
 
-For more information see: 
+For more information see:
 
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/#one-sentence-per-line
 
@@ -137,8 +138,6 @@ List should have an empty line both above and below them.
 * Bill Bryson
 ----
 
-*Rendered unordered, basic*
-
 * Edgar Allen Poe
 * Sheri S. Tepper
 * Bill Bryson
@@ -154,8 +153,6 @@ List should have an empty line both above and below them.
 ***** level 5
 * level 1
 ----
-
-*Rendered unordered, nesting*
 
 * level 1
 ** level 2
@@ -173,7 +170,6 @@ List should have an empty line both above and below them.
 . Step 3
 ----
 
-*Rendered ordered, basic*
 
 . Step 1
 . Step 2
@@ -191,8 +187,6 @@ List should have an empty line both above and below them.
 . level 1
 ----
 
-*Rendered ordered nesting*
-
 . level 1
 .. level 2
 ... level 3
@@ -200,7 +194,7 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
-=== Labeled Definitions 
+=== Labeled Definitions
 
 You may use either single or multi-line definitions.
 Labeled definitions are called _formal paragraphs_ in docbook.
@@ -210,8 +204,6 @@ Labeled definitions are called _formal paragraphs_ in docbook.
 first term:: definition of first term
 second term:: definition of second term
 ----
-
-*Rendered labeled, single-line*
 
 first term:: definition of first term
 second term:: definition of second term
@@ -226,8 +218,6 @@ section term::
 definition of second term
 ----
 
-*Rendered labeled, mutli-line*
-
 first term::
 definition of first term
 section term::
@@ -235,7 +225,31 @@ definition of second term
 
 === Images
 
+Place all new images within the doc-susemanager/adoc/images` directory. Add the `:imagesdir: images:` attribute to the document header.
 
+----
+image::sunset.jpg[]
+
+image::sunset.jpg[Sunset]
+
+.A mountain sunset
+[#img-sunset]
+[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
+image::sunset.jpg[Sunset,300,200]
+
+image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
+----
+
+image::sunset.jpg[]
+
+image::sunset.jpg[Sunset]
+
+.A mountain sunset
+[#img-sunset]
+[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
+image::sunset.jpg[Sunset,300,200]
+
+image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 
 === Links
 
@@ -259,7 +273,7 @@ Look at this document in *RAW* if you need an example.
 Create an admonition:
 
 ----
-[NOTE] 
+[NOTE]
 .Note Admonition
 ====
 An admonition paragraph draws the reader's attention to
@@ -271,7 +285,7 @@ at the beginning of the paragraph.
 Here are the other built-in admonition types:
 
 [TIP]
-.Tip Admonition 
+.Tip Admonition
 ====
 Pro tip...
 ====
@@ -296,7 +310,7 @@ Ensure that...
 ----
 
 Rendered Admonitions:
-[NOTE] 
+[NOTE]
 .Note Admonition
 ====
 An admonition paragraph draws the reader's attention to
@@ -308,7 +322,7 @@ at the beginning of the paragraph.
 Here are the other built-in admonition types:
 
 [TIP]
-.Tip Admonition 
+.Tip Admonition
 ====
 Pro tip...
 ====
@@ -336,16 +350,14 @@ Ensure that...
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
-To use draft syntax, add the :drafts: attribute to the header of 
+To use draft syntax, add the :drafts: attribute to the header of
 For example:
 
 [source, adoc]
 --
-:draft: 
+:draft:
 
 \ifndef::draft[]
 This will not be rendered in production docs.
 \endif::[]
 --
-
-
