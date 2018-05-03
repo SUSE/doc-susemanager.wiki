@@ -84,7 +84,7 @@ This is another sentence.
 
 == Asciidoc Syntax
 
-=== Section Titles (Headings)
+=== Section Headings
 
 *Article doctype*
 ----
