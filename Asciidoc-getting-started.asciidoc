@@ -225,7 +225,9 @@ definition of second term
 
 === Images
 
-Place all new images within the doc-susemanager/adoc/images` directory. Add the `:imagesdir: images:` attribute to the document header.
+.Using Images
+. Place new images within the doc-susemanager/adoc/images` directory.
+. Add the `:imagesdir: images:` attribute to the document header.
 
 ----
 image::sunset.jpg[]
