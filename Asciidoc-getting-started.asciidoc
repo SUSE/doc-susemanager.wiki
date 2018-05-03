@@ -18,8 +18,8 @@ endif::[]
 
 '''
 
-[abstract]
---
+[NOTE]
+====
 This document provides examples of common asciidoc syntax. 
 Drafted from the following sources:
 
@@ -27,7 +27,7 @@ Drafted from the following sources:
 * https://asciidoctor.org/docs/asciidoc-writers-guide/
 * https://asciidoctor.org/docs/user-manual/
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
---
+====
 
 '''
 
