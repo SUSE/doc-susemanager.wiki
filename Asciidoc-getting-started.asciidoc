@@ -34,7 +34,7 @@ For detailed asciidoc syntax see:
 ====
 
 
-== Asciidoc Best Practice (Draft Section)
+== Asciidoc Best Practice : Draft
 
 === One sentence per line
 
