@@ -1,12 +1,11 @@
 = Getting Started with Asciidoc : Syntax and Writing
 Joseph Cayouette
 v1.0, 2018-05-03
-:draft:
 
-ifndef::draft[]
+
 A short concise guide on contributing to asciidoc SUSE Manager documentation sources. 
 This guide covers commonly used asciidoc syntax. Selected texts taken from 
-endif::draft[]
+
 
 
 == Asciidoc Best Practice Guidelines
@@ -31,14 +30,14 @@ This is another sentence.
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
 For example:
 
-[source, adoc]
-````
+[source]
+--
 :draft:
 
 ifndef::draft[]
 This will not be rendered in production docs.
 endif::[]
-````
+--
 
 
 ==
