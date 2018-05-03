@@ -22,7 +22,6 @@ endif::[]
 This document provides commonly used asciidoc syntax examples. 
 
 [NOTE]
-.More information
 ====
 Content listed in this document was drafted from the following sources.
 
