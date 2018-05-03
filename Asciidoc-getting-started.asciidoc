@@ -24,6 +24,9 @@ For more information see:
 
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/#one-sentence-per-line
 
+
+== Asciidoc Syntax
+
 ----
 This is a sentence.
 This is also a sentence.
