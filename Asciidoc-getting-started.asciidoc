@@ -200,9 +200,10 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
-=== Labeled Definitions (Formal Paragraph)
+=== Labeled Definitions 
 
 You may use either single or multi-line definitions.
+Labeled definitions are called _formal paragraphs_ in docbook.
 
 *Labeled, single-line*
 ----
@@ -232,7 +233,11 @@ definition of first term
 section term::
 definition of second term
 
+=== Images
 
+
+
+=== Links
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
