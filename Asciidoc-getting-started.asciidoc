@@ -120,29 +120,63 @@ Here are the other built-in admonition types:
 ====
 Pro tip...
 ====
-IMPORTANT: Don't forget...
 
-WARNING: Watch out for...
+[IMPORTANT]
+.Important Admonition
+====
+Don't forget...
+====
 
-CAUTION: Ensure that...
+[WARNING]
+.Warning Admonition
+====
+Watch out for...
+====
+
+
+[CAUTION]
+.Caution Admonition
+====
+Ensure that...
+====
 ----
 
 Rendered Admonitions:
-
-NOTE: An admonition paragraph draws the reader's attention to
+[NOTE] 
+.Note Admonition
+====
+An admonition paragraph draws the reader's attention to
 auxiliary information.
 Its purpose is determined by the label
 at the beginning of the paragraph.
+====
 
 Here are the other built-in admonition types:
 
-TIP: Pro tip...
+[TIP]
+.Tip Admonition 
+====
+Pro tip...
+====
 
-IMPORTANT: Don't forget...
+[IMPORTANT]
+.Important Admonition
+====
+Don't forget...
+====
 
-WARNING: Watch out for...
+[WARNING]
+.Warning Admonition
+====
+Watch out for...
+====
 
-CAUTION: Ensure that...
+
+[CAUTION]
+.Caution Admonition
+====
+Ensure that...
+====
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
