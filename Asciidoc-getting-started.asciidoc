@@ -3,8 +3,8 @@ Joseph Cayouette
 v1.0, 2018-05-03
 
 
-A short concise guide on contributing to asciidoc SUSE Manager documentation sources. 
-This guide covers commonly used asciidoc syntax. Created from selections from the following sources:
+A concise guide covering contributing to SUSE Manager documentation sources. 
+This document provides examples of common asciidoc syntax. Drafted from the following sources:
 
 * https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/
 * https://asciidoctor.org/docs/asciidoc-writers-guide/
