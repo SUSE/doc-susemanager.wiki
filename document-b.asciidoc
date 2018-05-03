@@ -1,4 +1,5 @@
 = Test document
+:sourcedir: .
 
 [#section-b]
 == Section B

@@ -17,6 +17,7 @@ ifdef::env-github[]
 :imagesdir: images
 endif::[]
 :imagesdir: images
+:sourcedir: .
 
 == Introduction
 
@@ -294,8 +295,9 @@ See <<labeled>> to learn how to use labels.
 
 '''
 
+[#inter-document-cross-refs]
 .Inter-document Cross References
-Refer to <<document-b.adoc#section-b,Section B>> for more information.
+Refer to <<document-b.asciidoc#section-b,Section B>> for more information.
 
 See you when you get back from <<document-b#section-b,Section B>>!
 
