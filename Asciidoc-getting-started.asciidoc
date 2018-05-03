@@ -16,7 +16,7 @@ ifdef::env-github[]
 :sectanchor:
 endif::[]
 
-
+'''
 
 [abstract]
 --
@@ -29,7 +29,6 @@ Drafted from the following sources:
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
 --
 
-'''
 
 == Asciidoc Best Practice
 
