@@ -23,11 +23,11 @@ For more information see:
 
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/#one-sentence-per-line
 
-````
+----
 This is a sentence.
 This is also a sentence.
 This is another sentence.
-````
+----
 
 === Paragraphs
 
@@ -37,7 +37,7 @@ Keep in mind of course one sentence per line!
 
 === Formatted Text
 
-````
+----
 *bold phrase* & **char**acter**s**
 
 _italic phrase_ & __char__acter__s__
@@ -52,7 +52,7 @@ _italic phrase_ & __char__acter__s__
 
 `*_monospace bold italic phrase_*` &
 ``**__char__**``acter``**__s__**``
-````
+----
 
 
 == Working with Drafts
