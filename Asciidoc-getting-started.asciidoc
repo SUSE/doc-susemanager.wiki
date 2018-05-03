@@ -292,6 +292,12 @@ See <<labeled>> to learn how to use labels.
 
 See <<labeled>> to learn how to use labels.
 
+'''
+
+.Inter-document Cross References
+Refer to <<document-b.adoc#section-b,Section B>> for more information.
+
+See you when you get back from <<document-b#section-b,Section B>>!
 
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
