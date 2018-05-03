@@ -275,6 +275,8 @@ https://asciidoctor.org[Asciidoctor]
 
 https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
 
+'''
+
 .Internal Cross References
 
 Add an id above any section in your document (In this case labeled definitions):
@@ -289,10 +291,6 @@ See <<labeled>> to learn how to use labels.
 ----
 
 See <<labeled>> to learn how to use labels.
-
-
-
-
 
 
 
