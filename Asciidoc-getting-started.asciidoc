@@ -1,9 +1,13 @@
-= Getting Started with Asciidoc
+= Getting Started with Asciidoc : Syntax and Writing
 Joseph Cayouette
 v1.0, 2018-05-03
+:draft:
 
+ifndef::draft[]
 A short concise guide on contributing to asciidoc SUSE Manager documentation sources. 
-This guide covers commonly used asciidoc syntax.
+This guide covers commonly used asciidoc syntax. Selected texts taken from 
+endif::draft[]
+
 
 == Asciidoc Best Practice Guidelines
 
