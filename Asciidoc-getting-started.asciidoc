@@ -59,6 +59,23 @@ _italic phrase_ & __char__acter__s__
 ``**__char__**``acter``**__s__**``
 ----
 
+==== Rendered 
+
+*bold phrase* & **char**acter**s**
+
+_italic phrase_ & __char__acter__s__
+
+*_bold italic phrase_* & **__char__**acter**__s__**
+
+`monospace phrase` & ``char``acter``s``
+
+`*monospace bold phrase*` & ``**char**``acter``**s**``
+
+`_monospace italic phrase_` & ``__char__``acter``__s__``
+
+`*_monospace bold italic phrase_*` &
+``**__char__**``acter``**__s__**``
+
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
