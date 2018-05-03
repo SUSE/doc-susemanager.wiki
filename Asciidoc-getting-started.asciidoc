@@ -198,7 +198,7 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
-[labeled]
+[#labeled]
 === Labeled Definitions
 
 You may use either single or multi-line definitions.
