@@ -12,7 +12,7 @@ This document provides examples of common asciidoc syntax. Drafted from the foll
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
 
 
-== Asciidoc Best Practice Guidelines
+== Asciidoc Best Practice
 
 === One sentence per line
 
