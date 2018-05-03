@@ -30,12 +30,16 @@ This is another sentence.
 ----
 
 === Paragraphs
-
 Paragraphs don't require any special markup in AsciiDoc.
+
+----
 A paragraph is just one or more lines of consecutive text.
 Keep in mind of course one sentence per line!
+----
 
 === Formatted Text
+
+Bold, Italic and Monospace text.
 
 ----
 *bold phrase* & **char**acter**s**
