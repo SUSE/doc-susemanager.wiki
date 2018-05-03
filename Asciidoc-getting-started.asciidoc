@@ -16,8 +16,6 @@ ifdef::env-github[]
 :sectanchor:
 endif::[]
 
-'''
-
 [NOTE]
 ====
 This document provides examples of common asciidoc syntax. 
@@ -29,7 +27,6 @@ Drafted from the following sources:
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
 ====
 
-'''
 
 == Asciidoc Best Practice
 
