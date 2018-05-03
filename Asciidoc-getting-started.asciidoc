@@ -19,9 +19,13 @@ endif::[]
 :imagesdir: images
 :sourcedir: .
 
-== Introduction and Contribution Overview
+== Introduction
 
 This document provides commonly used asciidoc syntax examples.
+
+
+
+=== How to Contribute
 
 SUSE Manager documentation is currently located at
 
@@ -33,6 +37,7 @@ SUSE Manager documentation is currently located at
 We treat documentation as code (branch, fix, pull request, review merge)
 ====
 
+== Asciidoctorjs Browser Extension
 
 All you need to preview an AsciiDoc document in a web browser is to install the {uri-chrome-extension}[Chrome extension], the {uri-firefox-addon}[Firefox add-on] or the {uri-opera-extension}[Opera extension].
 Then you can see the AsciiDoc file rendered as HTML just by visiting it!
