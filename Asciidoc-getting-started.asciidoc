@@ -35,7 +35,7 @@ For detailed asciidoc syntax see:
 ====
 
 
-== Asciidoc Best Practice : Draft
+== Asciidoc Best Practice
 
 === One sentence per line
 
@@ -198,6 +198,7 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
+[labeled]
 === Labeled Definitions
 
 You may use either single or multi-line definitions.
@@ -258,6 +259,32 @@ image::sunset.jpg[Sunset,300,200]
 image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 
 === Links
+
+.External
+----
+https://asciidoctor.org - automatic!
+
+https://asciidoctor.org[Asciidoctor]
+
+https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
+----
+
+https://asciidoctor.org - automatic!
+
+https://asciidoctor.org[Asciidoctor]
+
+https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
+
+.Internal Cross References
+----
+See <<labeled>> to learn how to use labels.
+----
+
+See <<labeled>> to learn how to use labels.
+
+
+
+
 
 
 
