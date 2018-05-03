@@ -16,6 +16,8 @@ ifdef::env-github[]
 :sectanchor:
 endif::[]
 
+
+
 [abstract]
 --
 This document provides examples of common asciidoc syntax. 
