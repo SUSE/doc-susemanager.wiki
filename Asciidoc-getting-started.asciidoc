@@ -50,7 +50,7 @@ If you are working locally make sure to go to the extension settings and enable 
 ====
 Content listed in this document was drafted from the following sources.
 
-For detailed/advanced asciidoc syntax overview see:
+For a detailed/advanced asciidoc syntax overview see:
 
 * https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/
 * https://asciidoctor.org/docs/asciidoc-writers-guide/
