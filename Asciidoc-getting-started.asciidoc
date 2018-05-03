@@ -173,6 +173,38 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
+=== Labeled Definitions (Formal Paragraph)
+
+You may use either single or multi-line definitions.
+
+*Labeled, single-line*
+----
+first term:: definition of first term
+second term:: definition of second term
+----
+
+*Rendered labeled, single-line*
+
+first term:: definition of first term
+second term:: definition of second term
+
+*Labeled, multi-line*
+----
+first term::
+definition of first term
+section term::
+definition of second term
+----
+
+*Rendered labeled, mutli-line*
+
+first term::
+definition of first term
+section term::
+definition of second term
+
+
+
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
 You can use admonitions in your documents.
