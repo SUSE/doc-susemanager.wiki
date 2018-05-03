@@ -107,6 +107,8 @@ _italic phrase_ & __char__acter__s__
 
 === Lists
 
+List should have an empty line both above and below them.
+
 .Unordered, basic
 ----
 * Edgar Allen Poe
@@ -115,6 +117,7 @@ _italic phrase_ & __char__acter__s__
 ----
 
 *Rendered Unordered, basic*
+
 * Edgar Allen Poe
 * Sheri S. Tepper
 * Bill Bryson
@@ -130,6 +133,7 @@ _italic phrase_ & __char__acter__s__
 ----
 
 *Rendered Unordered, nesting
+
 * level 1
 ** level 2
 *** level 3
