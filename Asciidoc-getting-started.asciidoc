@@ -1,0 +1,36 @@
+= Getting Started with Asciidoc
+Joseph Cayouette <jcayouette@suse.com>
+v1.0, 2018-05-03
+
+A short concise guide on contributing to asciidoc SUSE Manager documentation sources. 
+This guide covers commonly used asciidoc syntax.
+
+== Asciidoc Best Practice Guidelines
+
+=== One sentence per line
+
+Don’t wrap text at a fixed column width. 
+Instead, put each sentence on its own line, a technique called sentence per line. 
+This technique is similar to how you write and organize source code. 
+
+For more information see: 
+
+* https://asciidoctor.org/docs/asciidoc-recommended-practices/#one-sentence-per-line
+
+```
+This is a sentence.
+This is also a sentence.
+This is another sentence.
+``` 
+
+
+==
+
+
+==
+
+
+==
+
+
+==
