@@ -195,6 +195,8 @@ second term:: definition of second term
 first term:: definition of first term
 second term:: definition of second term
 
+'''
+
 *Labeled, multi-line*
 ----
 first term::
