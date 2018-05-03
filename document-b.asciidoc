@@ -6,4 +6,4 @@
 Testing inter-document cross references
 
 //if a wiki page is created with github it will add the .asciidoc ext by default.
-<<Asciidoc-getting-started.asciidoc#inter-document-cross-refs, Inter-document Cross References>>
+<<Asciidoc-getting-started.asciidoc#inter-document-cross-refs>>
