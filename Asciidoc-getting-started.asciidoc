@@ -22,7 +22,7 @@ Drafted from the following sources:
 * https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
 --
 
-
+'''
 
 == Asciidoc Best Practice
 
@@ -52,6 +52,8 @@ Paragraphs don't require any special markup in AsciiDoc.
 A paragraph is just one or more lines of consecutive text.
 Keep in mind of course one sentence per line!
 ----
+
+'''
 
 === Formatted Text
 
@@ -90,6 +92,8 @@ _italic phrase_ & __char__acter__s__
 
 `*_monospace bold italic phrase_*` &
 ``**__char__**``acter``**__s__**``
+
+'''
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
 
@@ -184,7 +188,9 @@ Watch out for...
 Ensure that...
 ====
 
-== 
+'''
+
+==  
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
