@@ -18,6 +18,7 @@ This document provides examples of common asciidoc syntax. Drafted from the foll
 
 Don’t wrap text at a fixed column width. 
 Instead, put each sentence on its own line, a technique called sentence per line. 
+Use soft wrap in your editor if you need a temporary wrap solution.
 
 For more information see: 
 
