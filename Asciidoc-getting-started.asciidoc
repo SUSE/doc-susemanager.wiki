@@ -132,7 +132,7 @@ List should have an empty line both above and below them.
 * level 1
 ----
 
-*Rendered Unordered, nesting
+*Rendered Unordered, nesting*
 
 * level 1
 ** level 2
