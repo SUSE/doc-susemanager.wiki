@@ -67,7 +67,7 @@ _italic phrase_ & __char__acter__s__
 ``**__char__**``acter``**__s__**``
 ----
 
-==== Rendered Formatted Text
+Rendered Formatted Text:
 
 *bold phrase* & **char**acter**s**
 
@@ -120,7 +120,7 @@ WARNING: Watch out for...
 CAUTION: Ensure that...
 ----
 
-==== Rendered Admonitions:
+Rendered Admonitions:
 
 NOTE: An admonition paragraph draws the reader's attention to
 auxiliary information.
