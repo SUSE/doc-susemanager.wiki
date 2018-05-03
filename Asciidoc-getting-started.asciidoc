@@ -27,7 +27,18 @@ This is another sentence.
 ``` 
 
 
-==
+== Working with Drafts
+You can specify content that should not be rendered in production documentation. (Feature docs in development)
+For example:
+
+[source, adoc]
+````
+:draft:
+
+ifndef::draft[]
+This will not be rendered in production docs.
+endif::[]
+````
 
 
 ==
