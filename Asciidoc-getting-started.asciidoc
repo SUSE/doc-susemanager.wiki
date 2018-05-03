@@ -1,4 +1,4 @@
-= Getting Started with Asciidoc : Syntax and Writing
+= Getting Started with Asciidoc : Syntax
 Joseph Cayouette
 v1.0, 2018-05-03
 ifdef::env-github[]
