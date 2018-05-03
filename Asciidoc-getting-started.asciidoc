@@ -9,7 +9,7 @@ This document provides examples of common asciidoc syntax. Drafted from the foll
 * https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/
 * https://asciidoctor.org/docs/asciidoc-writers-guide/
 * https://asciidoctor.org/docs/user-manual/
-* https://asciidoctor.org/docs/asciidoc-recommended-practices/ (DRAFT)
+* https://asciidoctor.org/docs/asciidoc-recommended-practices/ (*DRAFT*)
 
 
 == Asciidoc Best Practice Guidelines
