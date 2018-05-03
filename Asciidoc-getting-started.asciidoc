@@ -259,26 +259,26 @@ definition of second term
 . Add the `:imagesdir: images:` attribute to the document header.
 
 ----
-image::sunset.jpg[]
+image::books2.jpg[]
 
-image::sunset.jpg[Sunset]
+image::books2.jpg[Books]
 
 .A mountain sunset
-[#img-sunset]
+[#img-books2]
 [caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
-image::sunset.jpg[Sunset,300,200]
+image::books2.jpg[Sunset,300,200]
 
 image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 ----
 
-image::sunset.jpg[]
+image::books2.jpg[]
 
-image::sunset.jpg[Sunset]
+image::books2.jpg[Books 2]
 
-.A mountain sunset
-[#img-sunset]
+.A Bunch of Moldy Books
+[#img-books2]
 [caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
-image::sunset.jpg[Sunset,300,200]
+image::books2.jpg[Books 2,300,200]
 
 image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 
@@ -420,10 +420,10 @@ Ensure that...
 
 '''
 
-== Working with Draft Documents
-You can mark content that should not be rendered in production documentation (feature docs that are in development). 
-To use draft syntax, add the `:drafts:` attribute to the header of your document,
-for example:
+== Working with Drafts
+You can specify content that should not be rendered in production documentation. (Feature docs in development)
+To use draft syntax, add the :drafts: attribute to the header of
+For example:
 
 [source, adoc]
 --
