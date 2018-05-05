@@ -10,3 +10,4 @@ Browse topics from the sidebar to the right.
 ### Quicklinks  
 
 - [Getting Started with Asciidoc (Syntax and Best practice)](Asciidoc-getting-started)
+- [Asciidoctor Official Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
