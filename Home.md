@@ -8,4 +8,4 @@ During the SUSE Manager 3 update we successfully condensed and reworked the six 
 Browse topics from the sidebar to the right.
 
 ###Quicklinks  
-Coming soon...
+[Getting Started with Asciidoc (Syntax and Best practice)](Asciidoc-getting-started)
