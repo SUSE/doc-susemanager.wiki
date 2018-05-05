@@ -11,6 +11,6 @@ Browse topics from the sidebar to the right.
 
 ### Asciidoc Help
 - [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)
-- [Asciidoctor Official Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
-- [Asciidoctor Official Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
-- [Asciidoctor Official User's Manual](https://asciidoctor.org/docs/user-manual/)
+- [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
+- [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
+- [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)
