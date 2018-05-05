@@ -9,7 +9,7 @@ Browse topics from the sidebar to the right.
 
 ### Quicklinks  
 
-- [Getting Started with Asciidoc (SUSE Syntax and Best practice)](Asciidoc-getting-started)
+- [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)
 - [Asciidoctor Official Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
 - [Asciidoctor Official Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
 - [Asciidoctor Official User's Manual](https://asciidoctor.org/docs/user-manual/)
