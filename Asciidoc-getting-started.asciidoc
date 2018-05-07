@@ -86,7 +86,7 @@ This is another sentence.
 
 === Section Headings
 
-Add 3 line breaks between sections and previous content. This helps visually when editing the source document.
+Add 3 line breaks between sections and previous content. This helps visually when editing the source document. (Not used in the following example as there is no content.)
 
 *Article doctype*
 ----
