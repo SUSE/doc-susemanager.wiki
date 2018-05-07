@@ -105,7 +105,7 @@ Add 3 line breaks between sections. Add one line break between all other content
 == Another Level 1 Section Title
 ----
 
-Example line breaks:
+Example line breaks 3 per section, 1 per content.:
 ----
 [[_s2_sattools_org_details_details]]
 === menu:Organizations[Organization Details]
