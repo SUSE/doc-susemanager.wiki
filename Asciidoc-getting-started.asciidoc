@@ -86,7 +86,7 @@ This is another sentence.
 
 === Section Headings
 
-Add 3 line breaks between sections and previous content. This helps visually when editing the source document. (Not used in the following example as there is no content.)
+Add 3 line breaks between sections and previous content. This helps visually when editing the source document.
 
 *Article doctype*
 ----
@@ -105,6 +105,53 @@ Add 3 line breaks between sections and previous content. This helps visually whe
 == Another Level 1 Section Title
 ----
 
+Example line breaks:
+----
+[[_s2_sattools_org_details_details]]
+=== menu:Organizations[Organization Details]
+
+The menu:Organization[Organization Details] page lists the details of the selected organization.
+
+image::admin_organization_details.png[scaledwidth=80%]
+
+The following details are available:
+
+* menu:Organization Details[Organization Name] : String (between 3 and 128 characters).
+This is the only value that you can change here.
+When done, confirm with clicking the btn:[Update Organization] button.
+* menu:Organization Details[Organization ID] : Number
+* menu:Organization Details[Active Users] : Number. Clicking this number will open the menu:Organization Details[Users] tab. For more information, see <<_s2_sattools_org_details_users>>.
+* menu:Organization Details[Systems] : Number
+* menu:Organization Details[System Groups] : Number
+* menu:Organization Details[Activation Keys] : Number
+* menu:Organization Details[Autoinstallation Profiles] : Number
+* menu:Organization Details[Configuration Channels] : Number
+
+
+
+[[_s2_sattools_org_details_users]]
+=== menu:Organization Details[Users]
+
+List of all the users of an organization.
+
+image::admin_organization_users.png[scaledwidth=80%]
+
+You can modify the user details if you belong to that organization and have organization administrator privileges.
+For more information, see <<_ref.webui.admin.users>>.
+
+
+
+[[_s2_sattools_org_details_trust]]
+=== menu:Organization Details[Trust]
+
+Here establish trust between organizations.
+
+image::admin_organization_trusts.png[scaledwidth=80%]
+
+Such a trust allows sharing contents and migrate systems between these two organizations.
+You may add a trust by checking the box next to an organization (or remove a trust by unchecking it) and clicking the menu:Modify Trusts[] button.
+
+----
 
 === Paragraphs
 Paragraphs don't require any special markup in AsciiDoc.
