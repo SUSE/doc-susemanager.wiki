@@ -470,6 +470,8 @@ Ensure that...
 '''
 == Using IDs Properly
 
+You can use objects as the uppermost item for any adoc element. 
+These can be used as cross references or as links.
 Use ids for objects in your documents similar to the following:
 
 ----
