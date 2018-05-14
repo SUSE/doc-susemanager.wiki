@@ -490,6 +490,15 @@ For example if you would like to give a section an id:
 This section covers...
 ----
 
+.Admonition Example
+----
+[[ref-caution-ensure-that]]
+[CAUTION]
+.Caution Admonition
+====
+Ensure that...
+====
+----
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
