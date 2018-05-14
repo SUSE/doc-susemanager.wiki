@@ -468,6 +468,26 @@ Ensure that...
 ====
 
 '''
+== Using IDs Properly
+
+Use ids for objects in your documents similar to the following:
+
+----
+[[gs-introduction]]
+[[ref-systems-all-systems]]
+[[bp-icinga-guide]]
+[[at-command-line-tools]]
+----
+
+For example if you would like to give a section an id:
+
+----
+[[gs-getting-started-with-salt]]
+== Getting Started with Salt
+
+This section covers...
+----
+
 
 == Working with Drafts
 You can specify content that should not be rendered in production documentation. (Feature docs in development)
