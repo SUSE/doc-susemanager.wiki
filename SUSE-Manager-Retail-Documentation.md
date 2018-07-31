@@ -1,8 +1,8 @@
 # SUSE Manager Retail Overview Doc
 
 ## Overview
-Title:
-Purpose:
+* Title:
+* Purpose:
 
 ## Proposed ToC
 
