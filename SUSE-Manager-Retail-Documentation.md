@@ -8,12 +8,19 @@
 * See https://github.com/SUSE/doc-susemanager/pull/145 for initial draft content from @aaannz 
 
 ## Proposed ToC
-* What is SUSE Manager Retail? (General overview of the product)
-* Why would I want to use SUSE Manager Retail? (Use case, focusing
-mostly on any differences from the main product)
-* Getting started with SUSE Manager Retail (Basic pre-req and install
-info, focusing mostly on any differences from the main product)
-* What Next? (Links to the rest of the docs, wiki, customer support, etc)
+* Introduction
+** What is SUSE Manager Retail?
+** Who should use SUSE Manager Retail?
+* SUSE Manager Retail Components
+** ...
+** Fitting it all together
+* Get Started with SUSE Manager Retail
+** Installation
+** Initial setup
+** Basic Administration
+* What Next? 
+** More documentation
+** Support 
 
 # Changes Required to Existing SUMA Docs Suite
 
