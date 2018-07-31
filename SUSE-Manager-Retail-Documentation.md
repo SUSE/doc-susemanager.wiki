@@ -28,4 +28,4 @@
 ## Entity updates
 
 * [ ] Add SUSE Manager Server entity (to avoid conflict when using {productname} other than SUMA
-* [ ] Add SUSE Manager Retail entity and build target 
+* [ ] Add SUSE Manager Retail entity (for future use, we will not be building this target in the short term
