@@ -2,7 +2,7 @@
 
 ## Overview
 * Title: "Getting Started with SUSE Manager Retail"
-* Purpose: 
+* Purpose: To explain what SUSE Manager for Retail is, what its components are, deployment architecture etc (specifically how it differs from SUMA).
 
 ## Content
 * See https://github.com/SUSE/doc-susemanager/pull/145 for initial draft content from @aaannz 
