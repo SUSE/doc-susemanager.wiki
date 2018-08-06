@@ -14,5 +14,4 @@ The IA Review contains five stages (ref: JoAnn Hackos _Managing Your Documentati
 | Phase 2    | Wk       | Wk   |
 | Phase 3    | Wk       | Wk   |
 | Phase 4    | Wk       | Wk   |
-***
 | Phase 5    | Wk       | Wk   |
