@@ -12,4 +12,26 @@
 
 ## Design Implications and Puiblications Strategy
 
-## Preliminary Media DSelection
+## Preliminary Media Selection
+
+# Project Plan
+
+> The Project Plan takes the creative ideas of the Information Plan and sets a course for their development ... A Project Plan that carefully specifies what can be built in the allotted time and at the designated level of quality removes some of the risk.
+
+## Estimate of Scope and Complexity
+
+## Estimate of Time and Budget
+
+## Estimate of Required Resources
+
+## Milestone Schedule
+
+## Roles of Responsibilities of Team Members
+
+## Production Plan
+
+## Localisation & Translation Plan
+
+## Testing Plan
+
+## Maintenance Plan
