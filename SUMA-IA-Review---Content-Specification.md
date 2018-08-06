@@ -1,1 +1,15 @@
 # Content Specification
+
+> In Phase 2, as you gain more information about the project, you evaluate your earlier Information Plan to decide if it is still accurate in predicting project scope ... in Phase 2 you move on to a more detailed and updated plan instead, updating the original Information Plan in the process.
+
+## Goals and Objectives for the Publication
+
+## Description of the product or Process
+
+## Usability Goals of the Publication
+
+## Audience Profile
+
+## Annotated Outline of the Publication Subsections
+
+## Predicted Page and Graphic Counts
