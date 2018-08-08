@@ -5,4 +5,4 @@
 
 Completed Documents List:
 
-- [ ] https://wiki.microfocus.com/index.php?title=SUSE_Manager%2FOsad_and_jabberd_troubleshooting&type=revision&diff=43882&oldid=43881
+- [Discovery Wiki Cleanup - Github Gist](https://gist.github.com/Loquacity/f847b45b50c2286f31db7721a18d474d)
