@@ -2,7 +2,9 @@
 
 **Doc Process**  
 [Getting Started with Asciidoc](Asciidoc-getting-started)    
- 
+
+**Information Architecture**
+[Information Plan](SUMA-IA-Review---Information-Plan)
 
 **Doc Work Logs**  
 [Doc Work Log](Documentation-Progress)  
