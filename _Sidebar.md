@@ -13,7 +13,7 @@
 
 **Doc Work Logs**  
 [Doc Work Log](Documentation-Progress)  
-[Novell Wiki Cleanup](Novell-Innerweb-Wiki-Cleanup)  
+[Discovery Wiki Comparison](Novell-Innerweb-Wiki-Cleanup)  
 
 **How to Publish**  
 [Publishing Product Docs](Docs-Package-Update)  
