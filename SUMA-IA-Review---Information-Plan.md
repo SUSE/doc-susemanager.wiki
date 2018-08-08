@@ -6,11 +6,11 @@
 
 ## Goals and Objectives for the Publications
 
-## Prelimary User Profile
+## Preliminary User Profile
 
 ## High-Level Task Analysis
 
-## Design Implications and Puiblications Strategy
+## Design Implications and Publications Strategy
 
 ## Preliminary Media Selection
 
