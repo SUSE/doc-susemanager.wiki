@@ -5,6 +5,11 @@
 
 **Information Architecture**
 [Information Plan](SUMA-IA-Review---Information-Plan)
+[Content Specification](SUMA-IA-Review---Content-Specification)
+[Implementation](SUMA-IA-Review---Implementation)
+[Production](SUMA-IA-Review---Production)
+[Evaluation](SUMA-IA-Review---Evaluation)
+
 
 **Doc Work Logs**  
 [Doc Work Log](Documentation-Progress)  
