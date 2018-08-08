@@ -11,8 +11,8 @@
 [Evaluation](SUMA-IA-Review---Evaluation)    
 
 
-**Doc Work Logs**  
-[Doc Work Log](Documentation-Progress)  
+**Work Logs**  
+[Doc Work Log UPDATEME](Documentation-Progress)  
 [Discovery Wiki Comparison](Novell-Innerweb-Wiki-Cleanup)  
 
 **How to Publish**  
