@@ -3,7 +3,7 @@
 **Doc Process**  
 [Getting Started with Asciidoc](Asciidoc-getting-started)    
 
-**Information Architecture**
+**SUMA IA Review**
 [Information Plan](SUMA-IA-Review---Information-Plan)    
 [Content Specification](SUMA-IA-Review---Content-Specification)    
 [Implementation](SUMA-IA-Review---Implementation)    
