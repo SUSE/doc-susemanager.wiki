@@ -12,7 +12,7 @@
 
 
 **Work Logs**  
-[Doc Work Log UPDATEME](Documentation-Progress)  
+[Doc Work Log](Documentation-Progress)  
 [Discovery Wiki Comparison](Novell-Innerweb-Wiki-Cleanup)  
 
 **How to Publish**  
