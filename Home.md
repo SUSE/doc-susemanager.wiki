@@ -9,10 +9,10 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 ### Quicklinks  
 
 #### How to Publish
-[Publishing Product Docs](Docs-Package-Update)      
-[Publishing Online Docs](Online-Documentation-Update)  
-[Publishing Online API](Publishing-API-Documentation-Online)  
-[Publishing Release Notes](Publishing-Release-Notes)  
+[Publishing Product Docs](Docs-Package-Update) - **SUSE Manager/Uyuni WebUI Documentation**     
+[Publishing Online Docs](Online-Documentation-Update) - **How to Update SUSE.com/documentation/suse-manager**   
+[Publishing Online API](Publishing-API-Documentation-Online) - **Updating API Docs on SUSE.com/documentation/suse-manager**    
+[Publishing Release Notes](Publishing-Release-Notes) - **How to Publish Release Notes for both YaST and SUSE.com**    
 
 #### SUMA IA Review
 
