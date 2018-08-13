@@ -22,7 +22,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Production](SUMA-IA-Review---Production)    
 [Evaluation](SUMA-IA-Review---Evaluation)    
 
-#### Asciidoc Help
+#### How to Contribute and Write Asciidoc
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
 [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)    
 [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)    
