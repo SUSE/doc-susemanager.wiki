@@ -14,7 +14,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Publishing Online API](Publishing-API-Documentation-Online) - **Updating API Docs on SUSE.com/documentation/suse-manager**    
 [Publishing Release Notes](Publishing-Release-Notes) - **How to Publish Release Notes for both YaST and SUSE.com**    
 
-#### SUMA IA Review (Improving our Process and Architecture)
+#### Documentation Process (IA)
 
 [Information Plan](SUMA-IA-Review---Information-Plan)    
 [Content Specification](SUMA-IA-Review---Content-Specification)    
