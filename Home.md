@@ -17,10 +17,10 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Evaluation](SUMA-IA-Review---Evaluation) 
 
 #### How to Publish
-[Publishing Product Docs](Docs-Package-Update) - **SUSE Manager/Uyuni WebUI Documentation**     
-[Publishing Online Docs](Online-Documentation-Update) - **How to Update SUSE.com/documentation/suse-manager**   
-[Publishing Online API](Publishing-API-Documentation-Online) - **Updating API Docs on SUSE.com/documentation/suse-manager**    
-[Publishing Release Notes](Publishing-Release-Notes) - **How to Publish Release Notes for both YaST and SUSE.com**    
+[Publishing Product Docs](Docs-Package-Update) - SUSE Manager/Uyuni WebUI Documentation      
+[Publishing Online Docs](Online-Documentation-Update) - How to Update SUSE.com/documentation/suse-manager     
+[Publishing Online API](Publishing-API-Documentation-Online) - Updating API Docs on SUSE.com/documentation/suse-manager    
+[Publishing Release Notes](Publishing-Release-Notes) - How to Publish Release Notes for both YaST and SUSE.com      
 
 #### How to Contribute and Write Asciidoc
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
@@ -30,7 +30,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 #### Guides for Our Technical Stack
 
-[Official YAML Documentation](http://yaml.org/) - **Salt and Web Presence Backend structure**    
-[Official Jekyll Documentation](https://jekyllrb.com/) - **Jekyll Static Site Generator**      
-[Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/) - **Continuous Integration**        
-[Official Algolia Search Documentation](https://www.algolia.com/doc/) - **Context Based Search "Under review"**
+[Official YAML Documentation](http://yaml.org/) - Salt and Web Presence Backend structure       
+[Official Jekyll Documentation](https://jekyllrb.com/) - Jekyll Static Site Generator    
+[Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/) - Continuous Integration            
+[Official Algolia Search Documentation](https://www.algolia.com/doc/) - Context Based Search "Under review"    
