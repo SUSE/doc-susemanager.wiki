@@ -28,7 +28,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)    
 [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)    
 
-#### YAML, Jekyll, TravisCI and Algolia Guides
+#### Guides for Our Technical Stack
 
 [Official YAML Documentation](http://yaml.org/)    
 [Official Jekyll Documentation](https://jekyllrb.com/)    
