@@ -10,7 +10,7 @@
 [Production](SUMA-IA-Review---Production)    
 [Evaluation](SUMA-IA-Review---Evaluation)    
 
-** Tech Stack Guides **
+**Tech Stack Guides**
 
 [Official YAML Documentation](http://yaml.org/)    
 [Official Jekyll Documentation](https://jekyllrb.com/)    
