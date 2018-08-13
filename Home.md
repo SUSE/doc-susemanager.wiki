@@ -30,7 +30,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 #### Guides for Our Technical Stack
 
-[Official YAML Documentation](http://yaml.org/)    
-[Official Jekyll Documentation](https://jekyllrb.com/)    
-[Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
-[Official Algolia Search Documentation](https://www.algolia.com/doc/)    
+[Official YAML Documentation](http://yaml.org/) - **Salt and Web Presence Backend structure**    
+[Official Jekyll Documentation](https://jekyllrb.com/) - **Jekyll Static Site Generator**      
+[Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/) - **Continuous Integration**        
+[Official Algolia Search Documentation](https://www.algolia.com/doc/) - **Context Based Search "Under review"**
