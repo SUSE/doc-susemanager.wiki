@@ -8,6 +8,12 @@ Browse topics from the sidebar to the right.
 
 ### Quicklinks  
 
+#### How to Publish
+[Publishing Product Docs](Docs-Package-Update)  
+[Publishing Online Docs](Online-Documentation-Update)  
+[Publishing Online API](Publishing-API-Documentation-Online)  
+[Publishing Release Notes](Publishing-Release-Notes)  
+
 #### SUMA IA Review
 
 - [Information Plan](SUMA-IA-Review---Information-Plan)
