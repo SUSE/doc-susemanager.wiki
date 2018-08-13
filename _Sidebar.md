@@ -14,7 +14,7 @@
 [Publishing Release Notes](Publishing-Release-Notes)   
 
 **Contribution via Asciidoc**    
-[Getting Started with Asciidoc](SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)        
+[Get Started with Asciidoc](SUSE Syntax and Best practice for Contributors)        
 [Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
 [Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)        
 [Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
