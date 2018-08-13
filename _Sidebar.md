@@ -1,21 +1,18 @@
 [Home](home) 
 
-**Doc Process**  
-[Getting Started with Asciidoc](Asciidoc-getting-started) 
+**Documentation Process**   
+[Information Plan](SUMA-IA-Review---Information-Plan)    
+[Content Specification](SUMA-IA-Review---Content-Specification)    
+[Implementation](SUMA-IA-Review---Implementation)    
+[Production](SUMA-IA-Review---Production)    
+[Evaluation](SUMA-IA-Review---Evaluation) 
 
 **How to Publish**  
 [Publishing Product Docs](Docs-Package-Update)  
 [Publishing Online Docs](Online-Documentation-Update)  
 [Publishing Online API](Publishing-API-Documentation-Online)  
 [Publishing Release Notes](Publishing-Release-Notes)    
-
-**SUMA IA Review**    
-[Information Plan](SUMA-IA-Review---Information-Plan)    
-[Content Specification](SUMA-IA-Review---Content-Specification)    
-[Implementation](SUMA-IA-Review---Implementation)    
-[Production](SUMA-IA-Review---Production)    
-[Evaluation](SUMA-IA-Review---Evaluation)    
-
+   
 **Tech Stack Guides**    
 [YAML Documentation](http://yaml.org/)    
 [Jekyll Documentation](https://jekyllrb.com/)    
