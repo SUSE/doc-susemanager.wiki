@@ -1,7 +1,7 @@
 #SUSE Manager Documentation Wiki
 ![](http://dcad.com.pl/wp-content/uploads/2011/01/energy.jpg) 
 --
-### Introduction
+## Introduction
 This is the official wiki for SUSE Manager documentation.
  
 Browse topics from the sidebar to the right.
@@ -21,3 +21,10 @@ Browse topics from the sidebar to the right.
 - [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
 - [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
 - [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)
+
+#### YAML, Jekyll, TravisCI and Algolia Guides
+
+- [Official YAML Documentation](http://yaml.org/)
+- [Official Jekyll Documentation](https://jekyllrb.com/)
+- [Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)
+- [Official Algolia Search Documentation](https://www.algolia.com/doc/)
