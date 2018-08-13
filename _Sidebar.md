@@ -16,7 +16,7 @@
 **Contribution via Asciidoc**    
 [Get Started with Asciidoc](asciidoc-getting-started)        
 [Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
-[Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)        
+[Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)        
 [Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
    
 **Tech Stack Guides**    
