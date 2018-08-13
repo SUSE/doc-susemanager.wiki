@@ -11,7 +11,13 @@
 [Publishing Product Docs](Docs-Package-Update)  
 [Publishing Online Docs](Online-Documentation-Update)  
 [Publishing Online API](Publishing-API-Documentation-Online)  
-[Publishing Release Notes](Publishing-Release-Notes)    
+[Publishing Release Notes](Publishing-Release-Notes)   
+
+**Contribution via Asciidoc**    
+[Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)        
+[Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
+[Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)        
+[Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
    
 **Tech Stack Guides**    
 [YAML Documentation](http://yaml.org/)    
