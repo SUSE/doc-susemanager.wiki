@@ -4,7 +4,7 @@
 ## Introduction
 This is the official wiki for SUSE Manager documentation.
  
-Browse topics from the sidebar to the right.
+Browse topics from the Quicklink section below or the sidebar to the right.
 
 ### Quicklinks  
 
