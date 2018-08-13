@@ -11,7 +11,6 @@
 [Evaluation](SUMA-IA-Review---Evaluation)    
 
 **Tech Stack Guides**
-
 [Official YAML Documentation](http://yaml.org/)    
 [Official Jekyll Documentation](https://jekyllrb.com/)    
 [Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
