@@ -1,7 +1,13 @@
 [Home](home) 
 
 **Doc Process**  
-[Getting Started with Asciidoc](Asciidoc-getting-started)    
+[Getting Started with Asciidoc](Asciidoc-getting-started) 
+
+**How to Publish**  
+[Publishing Product Docs](Docs-Package-Update)  
+[Publishing Online Docs](Online-Documentation-Update)  
+[Publishing Online API](Publishing-API-Documentation-Online)  
+[Publishing Release Notes](Publishing-Release-Notes)    
 
 **SUMA IA Review**    
 [Information Plan](SUMA-IA-Review---Information-Plan)    
@@ -19,13 +25,6 @@
 **Work Logs**  
 [Doc Work Log](Documentation-Progress)  
 [Discovery Wiki Comparison](Novell-Innerweb-Wiki-Cleanup)  
-
-**How to Publish**  
-[Publishing Product Docs](Docs-Package-Update)  
-[Publishing Online Docs](Online-Documentation-Update)  
-[Publishing Online API](Publishing-API-Documentation-Online)  
-[Publishing Release Notes](Publishing-Release-Notes)  
-
 
 **Doc Tools**  
 [DocReview: Internal](https://docreview.suse.de)    
