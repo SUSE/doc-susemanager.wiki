@@ -22,7 +22,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Publishing Online API](Publishing-API-Documentation-Online) - Updating API Docs on SUSE.com/documentation/suse-manager    
 [Publishing Release Notes](Publishing-Release-Notes) - How to Publish Release Notes for both YaST and SUSE.com      
 
-#### How to Contribute and Write Asciidoc
+#### Contribute via Asciidoc
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
 [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)    
 [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)    
