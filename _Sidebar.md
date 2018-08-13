@@ -11,10 +11,10 @@
 [Evaluation](SUMA-IA-Review---Evaluation)    
 
 **Tech Stack Guides**    
-[Official YAML Documentation](http://yaml.org/)    
-[Official Jekyll Documentation](https://jekyllrb.com/)    
-[Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
-[Official Algolia Search Documentation](https://www.algolia.com/doc/)    
+[YAML Documentation](http://yaml.org/)    
+[Jekyll Documentation](https://jekyllrb.com/)    
+[TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
+[Algolia Search Documentation](https://www.algolia.com/doc/)    
 
 **Work Logs**  
 [Doc Work Log](Documentation-Progress)  
