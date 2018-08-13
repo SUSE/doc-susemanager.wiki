@@ -8,19 +8,19 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 ### Quicklinks  
 
-#### How to Publish
-[Publishing Product Docs](Docs-Package-Update) - **SUSE Manager/Uyuni WebUI Documentation**     
-[Publishing Online Docs](Online-Documentation-Update) - **How to Update SUSE.com/documentation/suse-manager**   
-[Publishing Online API](Publishing-API-Documentation-Online) - **Updating API Docs on SUSE.com/documentation/suse-manager**    
-[Publishing Release Notes](Publishing-Release-Notes) - **How to Publish Release Notes for both YaST and SUSE.com**    
-
 #### Documentation Process (IA)
 
 [Information Plan](SUMA-IA-Review---Information-Plan)    
 [Content Specification](SUMA-IA-Review---Content-Specification)    
 [Implementation](SUMA-IA-Review---Implementation)    
 [Production](SUMA-IA-Review---Production)    
-[Evaluation](SUMA-IA-Review---Evaluation)    
+[Evaluation](SUMA-IA-Review---Evaluation) 
+
+#### How to Publish
+[Publishing Product Docs](Docs-Package-Update) - **SUSE Manager/Uyuni WebUI Documentation**     
+[Publishing Online Docs](Online-Documentation-Update) - **How to Update SUSE.com/documentation/suse-manager**   
+[Publishing Online API](Publishing-API-Documentation-Online) - **Updating API Docs on SUSE.com/documentation/suse-manager**    
+[Publishing Release Notes](Publishing-Release-Notes) - **How to Publish Release Notes for both YaST and SUSE.com**    
 
 #### How to Contribute and Write Asciidoc
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
