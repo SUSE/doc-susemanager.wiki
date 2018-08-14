@@ -25,9 +25,9 @@ This schedule has the documentation being published at the end of Week42, 19 Oct
   * Who should you use SUSE Manager for Retail?
 * SUSE Manager Retail Components
   * Software Components
-    * Creating and Managing Images
-    * General Formulas - these are formulas for setting up DNS, DHCP, etc.
-    * Retail Formulas
+    * SUSE Manager Server
+    * Image build host
+    * SUSE Manager for Retail Branch Server
   * Fitting it all together
 * Get Started with SUSE Manager for Retail
   * Installation
