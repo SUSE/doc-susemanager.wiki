@@ -26,8 +26,7 @@ This schedule has the documentation being published at the end of Week42, 19 Oct
 * SUSE Manager Retail Components
   * Software Components
     * Creating and Managing Images
-    * General Formulas
-      Formulas for setting up DNS, DHCP, etc.
+    * General Formulas - these are formulas for setting up DNS, DHCP, etc.
     * Retail Formulas
   * Fitting it all together
 * Get Started with SUSE Manager for Retail
