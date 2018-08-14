@@ -24,7 +24,11 @@ This schedule has the documentation being published at the end of Week42, 19 Oct
   * What is SUSE Manager for Retail?
   * Who should you use SUSE Manager for Retail?
 * SUSE Manager Retail Components
-  * ...
+  * Software Components
+    * Creating and Managing Images
+    * General Formulas
+      Formulas for setting up DNS, DHCP, etc.
+    * Retail Formulas
   * Fitting it all together
 * Get Started with SUSE Manager for Retail
   * Installation
@@ -40,5 +44,10 @@ This schedule has the documentation being published at the end of Week42, 19 Oct
 
 ## Entity updates
 
-* [ ] Add SUSE Manager Server entity (to avoid conflict when using {productname} other than SUMA)
+* [x] Add SUSE Manager Server entity (to avoid conflict when using
+  {productname} other than SUMA)
+  * {smr} => SUSE Manager for Retail
+  * {susemgr} => SUSE Manager
+  * {productname} : undefined in the 'Getting Started with SUSE Manager
+    for Retail' Guide
 * [ ] Add SUSE Manager for Retail entity (for future use, we will not be building this target in the short term)
