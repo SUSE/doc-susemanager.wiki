@@ -3,7 +3,25 @@
 > The Information Plan ... is the primary document you will use to plan how to manage the publications project, providing the basis for your preliminary estimates of the schedule and budget needed to complete the project.
 
 ## Goals and Objectives of the Development Project
-Information architecture (IA) focuses on organizing, structuring, and labeling content in an effective and sustainable way. The goal is to help our users find information and complete their tasks.
+Information architecture (IA) focuses on organizing, structuring, and labeling content in an effective and sustainable way. The goal is to help our user profile find information and complete their tasks as related to Uyuni/SUMA.
+
+### Organizing Data (Making sense of the mess)
+How do we organize the collection of resources we currently have into one that fits our user profile and logically guides them through tasks? We should try and answer this here. We also must simultaneously keep in mind our technical ecosystem and the vision we have for our process:
+
+Vision Refinement:
+ - Antora (In Progress Depends largely on IA rework - Contact me lana for a demo)
+ - Ascidoctor (In good shape - process works, but we need to refine it via automation)
+ - fennek2 (Image processing works with fennek v1, however migration to chrome-headless needs to be completed for react components. This could take a full sprint due to the shear volume of code.)
+ - GitHub (How will we organize Uyuni/SUMA products? Antora Components and Asciidoctor entities is one great solution.)
+ - Web presence (Antora is a great place to start - Author of asciidoctor and fits our model of contribution and simplicity.)
+ - Community (Establish a community, keep community in mind during all of our decision making, twitter, gitter, technical blog, maintain contact with developers of adoc and help push innovation to improve our process)
+ - Agolia (Simple to add via a javascript plugin, nothing to maintain. Works out of the box. Although we could refine our index for accuracy - low prio.)
+ - SUSE Toolchain (DAPS requirements? I think DAPS is only necessary for packing jsp files for the WebUI. Technically we can get around this via asciidoctor itself. For now we can stick with it as the process works.) 
+ - Automation (Travisci, jenkins, etc. Automate build and push to SUSE.com/docs and SUMA WebUI RPMs) What is the plan for our entire automation process, can we create some simple scripts for our Antora pages to accomplish this? Research needed. "1 sprint"
+
+### Structuring the Data and Distribution System
+
+### Creating Rules for New Content
 
 
 ## Goals and Objectives for the Publications
