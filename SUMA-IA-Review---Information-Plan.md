@@ -7,7 +7,12 @@
 ## Goals and Objectives for the Publications
 
 ## Preliminary User Profile
+- Administrators
+- Sales and Field Engineers
+- Chief Information Officers(CIO)
+- Developers/QA
 
+New Uyuni Open Source Community (Developers/Engineers/Administrators)
 ## High-Level Task Analysis
 
 ## Design Implications and Publications Strategy
