@@ -3,7 +3,7 @@
 > The Information Plan ... is the primary document you will use to plan how to manage the publications project, providing the basis for your preliminary estimates of the schedule and budget needed to complete the project.
 
 ## Goals and Objectives of the Development Project
-Information architecture (IA) focuses on organizing, structuring, and labeling content in an effective and sustainable way. The goal is to help our user profile find information and complete their tasks as related to Uyuni/SUMA.
+Information architecture (IA) focuses on organizing, structuring, and labeling content in an effective and sustainable way. The goal is to use our user profile to accurately areas of improvement that will help our users find the information they need to complete their tasks as related to Uyuni/SUMA.
 
 ### Organizing Data (Making sense of the mess)
 How do we organize the collection of resources we currently have into one that fits our user profile and logically guides them through tasks? We should try and answer this here. We also must simultaneously keep in mind our technical ecosystem and the vision we have for our process:
