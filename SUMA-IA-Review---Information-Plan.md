@@ -19,6 +19,14 @@ How do we organize the collection of resources we currently have into one that f
  - **SUSE Toolchain** (DAPS requirements? I think DAPS is only necessary for packing jsp files for the WebUI. Technically we can get around this via asciidoctor itself. For now we can stick with it as the process works.) 
  - **Automation** (Travisci, jenkins, etc. Automate build and push to SUSE.com/docs and SUMA WebUI RPMs) What is the plan for our entire automation process, can we create some simple scripts for our Antora pages to accomplish this? Research needed. "1 sprint"
 
+#### Tooling:
+
+- [Asciidoctor](https://asciidoctor.org/)
+- [Antora - Static Site Generator Based on Asciidoc](https://antora.org/)
+- [Fennek V1 - PhantomJS - Depreciated](https://github.com/openSUSE/fennek)
+- [Fennek V2 - Chrome Headless](https://github.com/jcayouette/fennek2)
+- [Algolia Docsearch](https://community.algolia.com/docsearch/)
+
 ### Structuring the Data and Distribution System
 
 ### Creating Rules for New Content
