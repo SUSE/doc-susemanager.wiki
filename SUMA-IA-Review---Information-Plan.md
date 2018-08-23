@@ -9,7 +9,7 @@ Information architecture (IA) focuses on organizing, structuring, and labeling c
 How do we organize the collection of resources we currently have into one that fits our user profile and logically guides them through tasks? We should try and answer this here. We also must simultaneously keep in mind our technical ecosystem and the vision we have for our process:
 
 #### Vision Refinement:
- - **Antora** (In Progress Depends largely on IA rework - Contact me lana for a demo)
+ - **Antora** (In Progress Depends largely on our IA rework - Contact me lana for a demo)
  - **Ascidoctor** (In good shape - process works, but we need to refine it via automation)
  - **fennek2** (Image processing works with fennek v1, however migration to chrome-headless needs to be completed for react components. This could take a full sprint due to the shear volume of code. Our future goal should be to combine this with an automation system that contains Uyuni/suma in a preconfigured state. Allowing the capture of predefined image states.)
  - **GitHub** (How will we organize Uyuni/SUMA products? Antora Components and Asciidoctor entities are one solution.)
