@@ -12,7 +12,7 @@ How do we organize the collection of resources we currently have into one that f
  - **Antora** (In Progress Depends largely on IA rework - Contact me lana for a demo)
  - **Ascidoctor** (In good shape - process works, but we need to refine it via automation)
  - **fennek2** (Image processing works with fennek v1, however migration to chrome-headless needs to be completed for react components. This could take a full sprint due to the shear volume of code. Our future goal should be to combine this with an automation system that contains Uyuni/suma in a preconfigured state. Allowing the capture of predefined image states.)
- - **GitHub** (How will we organize Uyuni/SUMA products? Antora Components and Asciidoctor entities is one great solution.)
+ - **GitHub** (How will we organize Uyuni/SUMA products? Antora Components and Asciidoctor entities are one solution.)
  - **Web presence** (Antora is a great place to start - Author of asciidoctor and fits our model of contribution and simplicity.)
  - **Community** (Establish a community, keep community in mind during all of our decision making, twitter, gitter, technical blog, maintain contact with developers of adoc and help push innovation to improve our process)
  - **Agolia** (Simple to add via a javascript plugin, nothing to maintain. Works out of the box. Although we could refine our index for accuracy - low prio.)
