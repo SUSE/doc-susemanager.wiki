@@ -8,7 +8,7 @@ Information architecture (IA) focuses on organizing, structuring, and labeling c
 ### Organizing Data (Making sense of the mess)
 How do we organize the collection of resources we currently have into one that fits our user profile and logically guides them through tasks? We should try and answer this here. We also must simultaneously keep in mind our technical ecosystem and the vision we have for our process:
 
-Vision Refinement:
+#### Vision Refinement:
  - **Antora** (In Progress Depends largely on IA rework - Contact me lana for a demo)
  - **Ascidoctor** (In good shape - process works, but we need to refine it via automation)
  - **fennek2** (Image processing works with fennek v1, however migration to chrome-headless needs to be completed for react components. This could take a full sprint due to the shear volume of code.)
