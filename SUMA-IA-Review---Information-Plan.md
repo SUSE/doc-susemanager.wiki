@@ -11,6 +11,7 @@
 - Sales and Field Engineers
 - Chief Information Officers(CIO)
 - Developers/QA
+- Doc Writers
 
 New Uyuni Open Source Community (Developers/Engineers/Administrators)
 ## High-Level Task Analysis
