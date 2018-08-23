@@ -3,6 +3,8 @@
 > The Information Plan ... is the primary document you will use to plan how to manage the publications project, providing the basis for your preliminary estimates of the schedule and budget needed to complete the project.
 
 ## Goals and Objectives of the Development Project
+Information architecture (IA) focuses on organizing, structuring, and labeling content in an effective and sustainable way. The goal is to help our users find information and complete their tasks.
+
 
 ## Goals and Objectives for the Publications
 
