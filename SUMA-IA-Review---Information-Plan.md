@@ -17,6 +17,7 @@ How do we organize the collection of resources we currently have into one that f
  - **Agolia** (Simple to add via a javascript plugin, nothing to maintain. Works out of the box. Although we could refine our index for accuracy - low prio.)
  - **SUSE Toolchain** (DAPS requirements? I think DAPS is only necessary for packing jsp files for the WebUI. Technically we can get around this via asciidoctor itself. For now we can stick with it as the process works.) 
  - **Automation** (Travisci, jenkins, etc. Automate build and push to SUSE.com/docs and SUMA WebUI RPMs) What is the plan for our entire automation process, can we create some simple scripts for our Antora pages to accomplish this? Research needed. "1 sprint"
+ - **Jekyll Blog** (Will be used temporarily for a "news" or "blog" posts module. Probably the easiest way to implement recent articles and can be stored and linked to another repo.) Dan Allen and I had a bried discussion about a possible "news" component added to antora at a later time.
 
 ##### Tooling Resources:
 
@@ -25,6 +26,7 @@ How do we organize the collection of resources we currently have into one that f
 - [Fennek V1 - PhantomJS - Depreciated](https://github.com/openSUSE/fennek)
 - [Fennek V2 - Chrome Headless](https://github.com/jcayouette/fennek2)
 - [Algolia Docsearch](https://community.algolia.com/docsearch/)
+- [Jekyll](https://jekyllrb.com/)
 
 ##### Community
  - **GitHub** (How will we organize Uyuni/SUMA products? Antora Components and Asciidoctor entities are one solution.)
