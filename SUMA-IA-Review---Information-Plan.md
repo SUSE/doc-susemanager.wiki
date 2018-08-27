@@ -55,6 +55,7 @@ New Uyuni Open Source Community (Developers/Engineers/Administrators)
 
 ## Design Implications and Publications Strategy
 
+- Keep in mind day 2 docs. What can customers do AFTER they get the basics.
 ## Preliminary Media Selection
 
 # Project Plan
