@@ -11,7 +11,8 @@
 | Planning   | Wk32    | Wk33   |
 | 1st Draft  | Wk34    | Wk35   |
 | 2nd Draft  | Wk36    | Wk 37  |
-| Review     | Wk38    | Wk40   |
+| Review     | Wk38    | Wk39   |
+| Publication| Wk40    | Wk40   |
 | Retro      | Wk41    | Wk42   |
 
 This schedule has the documentation being published at the end of Week 40, 5 October.
