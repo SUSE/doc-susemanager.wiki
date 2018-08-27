@@ -9,11 +9,12 @@
 | Milestone  | Start   | End    |
 | ---------- |:-------:| ------:|
 | Planning   | Wk32    | Wk33   |
-| Draft      | Wk34    | Wk39   |
-| Review     | Wk40    | Wk42   |
-| Retro      | Wk43    | Wk44   |
+| 1st Draft  | Wk34    | Wk35   |
+| 2nd Draft  | Wk36    | Wk 37  |
+| Review     | Wk38    | Wk40   |
+| Retro      | Wk41    | Wk42   |
 
-This schedule has the documentation being published at the end of Week42, 19 October.
+This schedule has the documentation being published at the end of Week 40, 5 October.
 
 ## Content
 * See https://github.com/SUSE/doc-susemanager/pull/145 for initial draft content from @aaannz 
