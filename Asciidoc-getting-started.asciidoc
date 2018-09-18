@@ -333,7 +333,7 @@ image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 
 === Links
 
-.External
+==== External
 ----
 https://asciidoctor.org - automatic!
 
@@ -369,8 +369,10 @@ See xref:#labeled[] to learn how to use labels.
 
 [#inter-document-cross-refs]
 ==== Inter-document Cross References
+To make a cross document reference use xref: followed by the filename, then the id and then the link text in square brackets.
+----
 Refer to xref:filename.adoc#section-id[Link Text] for more information.
-
+----
 See you when you get back from xref:filename.adoc#section-id[Link Text].
 
 
