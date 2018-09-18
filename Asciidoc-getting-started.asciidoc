@@ -350,7 +350,7 @@ https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
 
 '''
 
-.Internal Cross References
+==== Internal Cross References
 
 Add an id above any section in your document (In this case labeled definitions):
 ----
@@ -368,7 +368,7 @@ See xref:#labeled[] to learn how to use labels.
 '''
 
 [#inter-document-cross-refs]
-.Inter-document Cross References
+==== Inter-document Cross References
 Refer to xref:filename.adoc#section-id[Link Text] for more information.
 
 See you when you get back from xref:filename.adoc#section-id[Link Text].
