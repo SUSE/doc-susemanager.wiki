@@ -360,18 +360,18 @@ Add an id above any section in your document (In this case labeled definitions):
 Then make the reference:
 
 ----
-See <<labeled>> to learn how to use labels.
+See xref:#labeled[] to learn how to use labels.
 ----
 
-See <<labeled>> to learn how to use labels.
+See xref:#labeled[] to learn how to use labels.
 
 '''
 
 [#inter-document-cross-refs]
 .Inter-document Cross References
-Refer to <<document-b.asciidoc#section-b,Section B>> for more information.
+Refer to xref:filename.adoc#section-id[Link Text] for more information.
 
-See you when you get back from <<document-b#section-b,Section B>>!
+See you when you get back from xref:filename.adoc#section-id[Link Text].
 
 
 === Admonitions (Note, Tip, Warning, Important, Caution)
