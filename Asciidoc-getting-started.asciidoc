@@ -360,10 +360,10 @@ Add an id above any section in your document (In this case labeled definitions):
 Then make the reference:
 
 ----
-See xref:#labeled[] to learn how to use labels.
+See xref:#labeled[Labeled] to learn how to use labels.
 ----
 
-See xref:#labeled[] to learn how to use labels.
+See xref:#labeled[Labeled] to learn how to use labels.
 
 '''
 
