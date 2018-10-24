@@ -25,6 +25,9 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 #### SUSE Manager for Retail
 [SUSE Manager for Retail Documentation](SUSE-Manager-for-Retail-Documentation) - Background Information and TOC of the 'Getting Started with SUSE Manager for Retail' Guide
 
+#### SUSE Manager Information Architecture Overhaul
+[SUSE Manager IA Overhaul](SUSE-Manager-IA-Overhaul) - Planning and research for the IA project.
+
 #### Contribute via Asciidoc
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
 [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)    
