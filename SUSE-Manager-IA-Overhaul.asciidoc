@@ -1,5 +1,5 @@
 Links to phases:
-
+https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-I---Information-Plan
 
 
 image::ia.png[Information Architecture, 400, 372, float="right", align="center"]
