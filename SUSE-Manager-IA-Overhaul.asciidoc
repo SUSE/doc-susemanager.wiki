@@ -13,8 +13,6 @@ Links to supplementary material:
 * https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Interviews---Interview-3[Interview 3]
 
 
-image::ia.png[Information Architecture, 400, 372, float="right", align="center"]
-
 == Introduction
 
 This document provides the reasoning behind the suggested changes regarding the Information Architecture(IA) rework to SUSE Manager/Uyuni documentation.
