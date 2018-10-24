@@ -1,5 +1,16 @@
 Links to phases:
-https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-I---Information-Plan
+
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-I---Information-Plan
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-II---Content-Specification
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-III---Development
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-IV---Implementation
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-V---Evaluation
+
+Links to supplementary material:
+
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Interviews---Interview-1
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Interviews---Interview-2
+* https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Interviews---Interview-3
 
 
 image::ia.png[Information Architecture, 400, 372, float="right", align="center"]
