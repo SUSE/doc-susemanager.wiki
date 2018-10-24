@@ -1,3 +1,5 @@
+Links to phases:
+
 
 
 image::ia.png[Information Architecture, 400, 372, float="right", align="center"]
