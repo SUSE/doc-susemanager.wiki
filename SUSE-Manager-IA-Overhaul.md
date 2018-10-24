@@ -1,4 +1,4 @@
-= Phase I - Information Plan
+= SUSE Manager IA Rework
 Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
@@ -16,131 +16,95 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
-== Information Plan
+image::ia.png[Information Architecture, 400, 372, float="right", align="center"]
 
-----
-The Information Plan ... is the primary document you will use to plan how to manage the publications project, providing the basis for your preliminary estimates of the schedule and budget needed to complete the project.
-----
+== Introduction
 
-=== Goals and Objectives of the Development Project
+This document provides the reasoning behind the suggested changes regarding the Information Architecture(IA) rework to SUSE Manager/Uyuni documentation.
+It also offers Lana and I, a way of tracking and planning these changes within the coming months.
 
-The project is intended to improve the overall quality, readability, and usability of the existing documentation suite.
-There is no associated development project.
+The time has come to:
 
-=== Goals and Objectives for the Publications
-
-The current publications contain a significant amount of information, across four books.
-However, over time, the books themselves have become disorganised and content is now broken up in sometimes unpredictable ways.
-This has resulted in significant duplication of content, as well as making it difficult to identify areas of missing content.
-
-This project intends to reassess the documentation suite from a user perspective.
-Once the primary personas have been identified, a user task analysis will need to be performed in order to determine the best possible organisational structure for the content.
-
-Additionally, the books need to have a good structure in order to aid eventual contributions from the Uyuni open source community.
-This will have an impact on the way the books are developed, as there is a requirement to maintain both community and enterprise versions of the same documents.
-
-While it is noted that the eventual goal of this suite is to have it operate under a fully reusable topic-based system, following the ``Every Page is Page One`` model developed by Mark Baker, this is somewhat outside of the scope of this project.
-If this project is successful, however, moving to this documentation model will be significantly easier in the future.
-
-=== Preliminary User Profile
-
-There are two main audience types for this documentation: users of the product, and those seeking general information about the product.
-The majority of the audience falls into the former category, and this category are also more likely to be spending large amounts of time with the documentation, and return to the documentation again and again.
-
-For those seeking general information about the product, it could be that they will later turn into users of the product, or are in a position of influence to grow the number of users of the product.
-For this reason, it is important that the documentation begins with clear descriptions about the product, the underlying technologies, and how the product works, in order to assist these readers with their decision making.
-
-For users of the product, the documentation must be accurate, and well organised.
-This will assure these users that the documentation is a canonical source of truth, aid them will navigating the documentation, and ensure they continue to refer to it as they use the product.
-
-There is also a certain halo effect here: documentation quality reflects product quality.
-Therefore, good documentation can help users perceive the product in a better light.
-Conversely, poor documentation is likely to cast the product in a poor light also.
+[quote, S.E. Don Vosburg, SUSE Manager 4.0 Kickstart 2018]
+____
+Make SUSE Manager/Uyuni deeper and wider!
+____
 
 
 
-=== High-Level Task Analysis
+[observation-and-experience]
+=== Why a Rework?
 
-* Product Research
-* Planning for installation
-* Creating an account/signing up with SUSE
-* Installing base software
-* Installing clients
-* Updating base software
-* Managing clients
-* Managing base software
-* Other client administration tasks
-* Troubleshooting
+[titles-matter]
+==== Titles Matter
+Around a year and a half ago Klaus and I met to discuss the former marketing/accepted titles  "Best Practice" and "Advanced Topics" and found them lacking due to abstraction. Some of our observations included the following:
+
+* Customers have difficulties searching for topics as these two ideas are vague. (And we do not offer context based search...)
+* Furthermore what rule specifies that a topic is an "Advanced Topic" or a "Best Practice"?
+* This makes placement of topics in these books complicated and arbitrary.
 
 
-
-=== Design Implications and Publications Strategy
-
-
-Options:
-
-* Standard publications strategy, as previously used (Book suite, published as PDF, HTML, HTML-Single using adoc and Daps toolchain)
-* Standard pubs strategy + improved search (Algolia)
-* Publication using a static site generator (Antora), incorporating CI and improved search, maintaining existing adoc/Daps toolchain where possible.
-* Topic-based/EPPO publication, with full CI.
-
-Considerations:
-
-* Consider impact on external, community-based contributors
-* Quality internal search can reduce our reliance on great IA
-* Quality internal search & CI are imperative for a complete topic-based/EPPO style publication format, even if we don't implement that format immediately, but intend to in the future
-* Static site generation allows us to implement CI, which can greatly improve the time lag between having access to new information, and making that information available to readers
-...
+[children-need-a-home]
+==== Every Child Needs a Home
+After our discussion I spent the afternoon going over individual documents/sections organizing topics into more specific book names (Getting Started, Deployment and Installation, Administration, Reference) and sent these via email to Klaus.
+As often occurs in development these observations/suggestions were necessarily pushed back to a later date due to a lack of time and release constraints around feature development.
 
 
 
-
-=== Preliminary Media Selection
-
-*TODO: Joseph*
-
-== Project Plan
-
-----
-The Project Plan takes the creative ideas of the Information Plan and sets a course for their development ... A Project Plan that carefully specifies what can be built in the allotted time and at the designated level of quality removes some of the risk.
-----
-
-=== Estimate of Scope and Complexity
-
-On the face of it, this project contains no new content, merely a reorganisation of existing content.
-However, that view is somewhat misleading.
-A preliminary review found that, while there is a significant amount of task and reference content already in existence, there is very little concept information.
-For that reason, it must be assumed that the rework will identify areas of content that need to be written from scratch.
-This is likely to be offset by the fact that there is almost certainly some duplication of existing content, which can be streamlined in the rework.
-
-Therefore, we can make some assumptions:
-
-* The Reference Guide will remain as-is, with no further modifications
-* The existing Getting Started and Best Practices Guides will be rearranged into three new books, with the preliminary titles Getting Started Guide, Installation Guide, and Client Configuration Guide.
-* The three new guides will be roughly equivalent in size to the existing two guides (noting earlier caveats)
-* The main complexity of this project will stem not from writing new content, but primarily from rearranging that content effectively.
-Tracking that work is likely to be time consuming, and will require a novel approach.
+[a-star-is-born]
+==== A Star is Born
+Enter Lana Brindley, our new docstar!
+After beginning at SUSE (Early June) she recognized the state of {productname} IA within 4 weeks of her start date during a Hackweek critique and brought these observations to our team's attention.
+Her work is well defined and will be the foundation for these IA changes.
+The suggested changes will greatly improve documentation and therefore should be pursued **relentlessly** as an epic.
+Lana's original Hack Week presentation can be found here: <<HackWeek-SUMADocsIA.pdf>>
 
 
-=== Estimate of Time and Budget
+[ia-rework-goals]
+==== IA Rework Goals
+The goal of this much needed IA rework is to clear up our book structure, clearly define individual titles of documents(representing their slugs in the webui/online docs) and to create a set of guidelines for naming single source content in the future.
+An additional concern should be how our target audience is using the product.
+These user tasks should be ordered and grouped logically into parent/child relationships.
+
+.Information architecture Process
+* Target audience and the approach taken by them to begin working with SUSE Manager/Uyuni
+* Tasks required by our audience to be successful
+* Topics should be ordered by task
+* Clumping topics into the correct parent container
+* Every page is page one (Perhaps we can try to make this reality?)
++
+
+[IMPORTANT]
+====
+Suggested changes will have a large effect on how we sort out the differences between Uyuni and {productname} our enterprise product.
+====
 
 
-Ideally, this work will be completed for the release of SUSE Manager 4.
-We do not currently have an expected release schedule for this, but can make the assumption that it will be around the middle of 2019.
-Therefore, we have scheduled 11 months for this project, beginning in August 2018 and completing in July 2019.
 
-Budget is not being tracked in dollar terms for this project.
+[#framework]
+== Framework
 
+In order to ensure we are making changes that work generally (not just those that 'seem right' to us at this moment in time), we will be following a well-established framework to guide our work.
+JoAnn Hackos is a well-known and respected author on technical documentation project management.
+Her book "Managing Your Documentation Projects" is considered a gold-standard approach to project management for documentation tasks, and has been used by commercial documentation teams around the world for many years.
+This approach uses a five phase model, and dedicates 30% of the project to planning tasks, in order to ensure the final product is of a high standard.
 
-=== Estimate of Required Resources
+For those of you with a Microfocus supplied Safari Books Online account you can access this book here:
 
+https://www.safaribooksonline.com/library/view/information-development-managing/9780471777113/[
+Information Development: Managing Your Documentation Projects, Portfolio, and People]
 
-Very little in additional technical resources are required at this stage, as existing test suites and equipment can be used.
-However, the technical delivery details may require additional resources, as follows:
+=== Planning Documents
 
-*TODO: Joseph*
+https://docs.google.com/spreadsheets/d/1bYPQobtTZ4gExP_uNzxerU2ADedfhqcMRCUAjKqe7YA/edit?usp=sharing[Google Spreadsheet for Doc IA]
 
-=== Milestone Schedule
+. Information Plan <<PhaseI_InfoPlan.adoc>> (10%)
+. Content Specification <<PhaseII_ContentSpec.adoc>> (20%)
+. Implementation <<PhaseIII_Implementation.adoc>> (50%)
+. Production <<PhaseIV_Production.adoc>> (19%)
+. Evaluation <<PhaseV_Eval.adoc>> (1%)
+
+=== Milestones
 
 [cols="1,1,1", options="header"]
 .Overview of Project Schedule and Major Milestones
@@ -156,30 +120,71 @@ However, the technical delivery details may require additional resources, as fol
 Note that Phase 5 is an evaluation phase, and can be completed after publication.
 This plan assumes an end-June 2019 release date.
 
-=== Roles of Responsibilities of Team Members
 
-Joseph Cayouette: Tool-chain and production
-Lana Brindley: Writing and project management
-Karl Eichwalder: (80%) Additional assistance as required
+== Target Audience
 
-Note that other documentation tasks are of greater importance than this project, and will always be prioritised.
+__Content will be moved to wiki__
 
-=== Production Plan
+Who are our targets, how do we ensure their success?
+Current known end-users are the following.
 
-*TODO: Joseph*
+* Administrators
+* Sales and Field Engineers
+* Chief Information Officers(CIO)
+* Developers/QA
+* New Uyuni Open Source Community (Developers/Engineers/Administrators)
 
-=== Localisation & Translation Plan
+From our list of end-users we can reliably conclude therefore that we need to include relevant knowledge at a level greater or equal to that of a junior Administrator.
 
-There are no localisation or translation planned for this project.
+[IMPORTANT]
+====
+We should probably consider verifying these with Jeff, Michael Brookhuis, Torsten, and Klaus. (Even if it was already done @ 2.1)
+====
 
-=== Testing Plan
+[content-distribution-into-books]
+== Preliminary Distribution of Content
 
-* Document to be distributed internally to both the SUSE Manager and general documentation teams for review prior to release
-* Limited beta review period for Uyuni community members and VIP SUSE Manager customers to be considered
+.Expect Change
+[IMPORTANT]
+====
+These final book names are subject to change. The final names will be selected and based on a complete IA study based on "Managing Your Documentation Projects" by JoAnn Hackos.
+The following names will be used temporarily for clumping current documents
+====
 
 
-=== Maintenance Plan
+=== Getting Started Guide
+The __Getting Started__ guide begins with a product description, obtaining {productname} and how to connect to SCC, hardware and software requirements and network requirements. It covers creating a test installation with KVM and SLES and walks a user through installation steps, {productname} setup via yast and connecting clients that will be managed. It ends with more resources and where one can proceed next.
 
-* After completion, this documentation suite will form the main bnody of documentation for SUSE Manager and Uyuni, and as such maintenance will become the primary focus of this team.
+* <<getting-started-ia-rework.adoc#getting-started-rework, Getting Started IA Rework Document>>
 
- 
+=== Installation Guide
+The __Installation Guide__ covers all things having to do with deployment of any kind. These should include: __bare metal installation, virtual deployment, and proxy installation__. It should provide access to all known installation methods including initial configuration. These installations should include __SUSE Manager Server, SUSE Manager Proxy, and Uyuni Server and Proxy__. Installation should be broad covering a wide range of computer architectures types to include __s390, x86_64, and IBM power__.
+
+* <<installation-ia-rework.adoc#installation-ia-rework, Installation IA Rework Document>>
+
+=== Administration Guide
+The __Administration Guide__ covers all things having to do with Administration of the {productname} server including the use of third party applications.
+
+* <<administration-ia-rework.adoc#administration-ia-rework, Administration IA Rework Document>>
+
+
+=== The Salt Lab
+The __Salt Lab__ should cover a basic introduction to Salt, moving up the knowledge ramp advancing throughout. Architecture in relation to {productname}, __configuration management, remote execution, event-driven infrastructure, and salt essentials__ should be discussed.
+
+There should be a salt lab containing tutorials for working directly with the command line, and examples from the WebUI state editor. Some topics would be: __Grains, pillar data, targeting, runners, YAML, State modules, running commands, execution modules, beacons etc__.
+
+Salt is a huge topic and therefore will require extensive research and testing. However this would be of great benefit to our customers as it would directly relate to {productname}. __(Some of these topics already exist in the Salt GS, however I have a number of ideas to help improve how our customers view us in terms of quality.)__
+
+* <<salt-lab-ia-rework.adoc#salt-lab-ia-rework, Salt Lab IA Rework Document>>
+
+__See the Administration IA document, it includes the Salt Lab document within a set of books. As one alternative approach.__
+
+
+== Documents Excluded from the IA Rework (Perhaps)
+
+[webui-reference-manual]
+=== WebUI Reference Manual
+
+The ** WebUI and Reference Manual** will continue to be developed, however it describes the interface using direct comparison. Therefore we will only be required to make modifications to references to other books. It will remain as is while maintaining its course with feature development.
+
+__This document may find a home in the users/administration guide__
