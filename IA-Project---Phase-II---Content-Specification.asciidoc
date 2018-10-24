@@ -65,6 +65,7 @@ Therefore, the primary goal of this project is to reorganise the content in such
 In order to do this, we need to carefully address the primary use cases of the primary audience types, and determine a suitable structure across the documentation suite.
 
 The final product should achieve these over-arching usability goals:
+
 * Potential users can find general information on how the product could be used in their environment (use cases)
 * Concepts must be clearly explained
 * New users can easily find an installation path that suits them (proof-of concept vs production installation)
