@@ -133,7 +133,7 @@ Scoring a 3 for High, 2 for Medium, and 1 for Low, the critical paths, therefore
 === Annotated Outline of the Publication Subsections
 
 
-.Installation Guide
+==== Installation Guide
 
 * What is SUMA? (high level)
 * Components (how it fits together- include architecture diagram/s)
@@ -155,7 +155,7 @@ Scoring a 3 for High, 2 for Medium, and 1 for Low, the critical paths, therefore
 ** Networking
 
 
-.Upgrade Guide
+==== Upgrade Guide
 * General migration notes
 * Migrating from 2.x -> 3.x
 * Migrating from 3.x -> 4.x
@@ -163,7 +163,7 @@ Scoring a 3 for High, 2 for Medium, and 1 for Low, the critical paths, therefore
 * I have a maintenance window coming up, what should I do?
 
 
-.Client Configuration Guide
+==== Client Configuration Guide
 * Clients overview
 ** SCC
 ** Activation Keys
@@ -178,13 +178,13 @@ Scoring a 3 for High, 2 for Medium, and 1 for Low, the critical paths, therefore
 * Managing Subscriptions
 
 
-.Salt Guide
+==== Salt Guide
 * Overview
 * ..
 * ..
 
 
-.Administration Guide
+==== Administration Guide
 * Everything else
 ** ...
 * Tuning Guide
