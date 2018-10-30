@@ -49,13 +49,6 @@ It is primarily focused on simplifying infrastructure management, through a rang
 The primary target audience for the product is system administrators who, without SUSE Manager, would be handling large numbers of systems manually.
 
 
-SUSE Manager is sold under a subscription model.
-It is estimated that approximately 400 customers have active SUSE Manager subscriptions.
-However, not all customers actively use the product, just because they have a subscription that allows them to.
-In some cases, they have purchased other products which included a licence to use SUSE Manager, even though they don't intend to use it.
-With this in mind, we can assume around 350 active users.
-
-
 
 === Usability Goals of the Publication
 
