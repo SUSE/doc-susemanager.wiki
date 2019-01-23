@@ -10,11 +10,15 @@ old binaries
 # The following getbinaries command is for SUSE Manager 3.0 
 iosc getbinaries SUSE:SLE-12-SP1:Update:Products spacewalk-java standard x86_64
 
-# SUSE Manager 3.1 is based on SLES12-SP2
-You can get the package directly from the correct repository.
-http://download.suse.de/ibs/SUSE:/SLE-12-SP2:/Update:/Products:/Manager31:/Update/standard/noarch/
+# SUSE Manager 3.1 is based on SLES12-SP2; download spacewalk-java-apidoc-sources-*.noarch.rpm, e.g.:
+# You can get the package directly from the correct repository.
+http://download.suse.de/ibs/SUSE:/SLE-12-SP2:/Update:/Products:/Manager31:/Update/standard/noarch/spacewalk-java-apidoc-sources-2.7.46.18-2.38.1.noarch.rpm
 
-# get the docbook file
+# SUSE Manager 3.2 is based on SLES12-SP3; download spacewalk-java-apidoc-sources-*.noarch.rpm, e.g.:
+# You can get the package directly from the correct repository.
+http://download.suse.de/ibs/SUSE:/SLE-12-SP3:/Update:/Products:/Manager32:/Update/standard/noarch/spacewalk-java-apidoc-sources-2.8.78.13-3.13.1.noarch.rpm
+
+# unpack the docbook file
 unrpm binaries/spacewalk-java-apidoc-sources*
 # ==>
 # usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml
