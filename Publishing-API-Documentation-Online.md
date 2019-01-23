@@ -1,4 +1,4 @@
-##Updating SUSE Manager API Documentation and Posting Online##
+## Updating SUSE Manager API Documentation and Posting Online ##
 
 SUSE Manager 3 (SLE 12 SP1 example):
 
