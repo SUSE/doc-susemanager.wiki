@@ -1,6 +1,6 @@
 ## Updating SUSE Manager API Documentation and Posting Online ##
 
-SUSE Manager 3 (SLE 12 SP1 example):
+SUSE Manager 3, 3.1, and 3.2 (SLE 12 SP1, SP2, and SP3 example):
 
 ```
 # rename existing directory
