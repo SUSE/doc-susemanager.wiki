@@ -24,7 +24,8 @@ unrpm binaries/spacewalk-java-apidoc-sources*
 # usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml
 
 # build the PDF with daps:
-daps -m usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml pdf
+daps --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" \
+  -m usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml pdf
 ```
 
 Then create a bug (Classification: Doc Tools, Product: Doc Production,
