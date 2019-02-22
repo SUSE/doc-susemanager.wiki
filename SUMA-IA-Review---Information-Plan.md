@@ -23,7 +23,7 @@ How do we organize the collection of resources we currently have into one that f
 
 - [Asciidoctor](https://asciidoctor.org/)
 - [Antora - Static Site Generator Based on Asciidoc](https://antora.org/)
-- [Fennek V1 - PhantomJS - Depreciated](https://github.com/openSUSE/fennek)
+- [Fennek V1 - PhantomJS - Deprecated](https://github.com/openSUSE/fennek)
 - [Fennek V2 - Chrome Headless](https://github.com/jcayouette/fennek2)
 - [Algolia Docsearch](https://community.algolia.com/docsearch/)
 - [Jekyll](https://jekyllrb.com/)
