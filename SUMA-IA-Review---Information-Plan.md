@@ -14,7 +14,7 @@ How do we organize the collection of resources we currently have into one that f
  - **Antora** (In Progress Depends largely on our IA rework - Contact me lana for a demo)
  - **Ascidoctor** (In good shape - process works, but we need to refine it via automation)
  - **fennek2** (Image processing works with fennek v1, however migration to chrome-headless needs to be completed for react components. This could take a full sprint due to the shear volume of code. Our future goal should be to combine this with an automation system that contains Uyuni/suma in a preconfigured state. Allowing the capture of predefined image states.)
- - **Agolia** (Simple to add via a javascript plugin, nothing to maintain. Works out of the box. Although we could refine our index for accuracy - low prio.)
+ - **Algolia** (Simple to add via a javascript plugin, nothing to maintain. Works out of the box. Although we could refine our index for accuracy - low prio.)
  - **SUSE Toolchain** (DAPS requirements? I think DAPS is only necessary for packing jsp files for the WebUI. Technically we can get around this via asciidoctor itself. For now we can stick with it as the process works.) 
  - **Automation** (Travisci, jenkins, etc. Automate build and push to SUSE.com/docs and SUMA WebUI RPMs) What is the plan for our entire automation process, can we create some simple scripts for our Antora pages to accomplish this? Research needed. "1 sprint"
  - **Jekyll Blog** (Will be used temporarily for a "news" or "blog" posts module. Probably the easiest way to implement recent articles and can be stored and linked to another repo.) Dan Allen and I had a brief discussion about a possible "news" component added to antora at a later time.
