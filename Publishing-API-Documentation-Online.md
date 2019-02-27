@@ -19,7 +19,9 @@ http://download.suse.de/ibs/SUSE:/SLE-12-SP2:/Update:/Products:/Manager31:/Updat
 http://download.suse.de/ibs/SUSE:/SLE-12-SP3:/Update:/Products:/Manager32:/Update/standard/noarch/spacewalk-java-apidoc-sources-2.8.78.13-3.13.1.noarch.rpm
 
 # unpack the docbook file
-unrpm binaries/spacewalk-java-apidoc-sources*
+unrpm -v binaries/spacewalk-java-apidoc-sources*
+# or:
+unrpm -v http://download.suse.de/ibs/SUSE:/SLE-12-SP3:/Update:/Products:/Manager32:/Update/standard/noarch/spacewalk-java-apidoc-sources-2.8.78.13-3.13.1.noarch.rpm
 # ==>
 # usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml
 
