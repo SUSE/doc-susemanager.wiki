@@ -1,6 +1,5 @@
 #SUSE Manager Documentation Wiki
 
---
 ## Introduction
 This is the official wiki for SUSE Manager documentation.
  
