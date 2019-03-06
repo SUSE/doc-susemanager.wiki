@@ -68,36 +68,6 @@ If you have docker installed, you can run the following command to build the doc
 ./docsearch docker:build
 ----
 
-== Install a sitemap-generator 
-
-. You need to create a sitemap.xml file for Docsearch. 
-I used sitemap-generator (I am assuming you have nodejs installed along with NPM the node package manager):
-+
-----
-npm install -g sitemap-generator-cli
-----
-
-. Then from the docsearch-scaper repo run: (The sitemap-generator command will crawl your site placing each link into a sitemap.xml file)
-+
-----
-sitemap-generator <URL_OF_YOUR_GITHUB_PAGES_REPO>
-----
-+
-For example:
-+
-----
-sitemap-generator https://opensource.suse.com/doc-susemanager/
-----
-
-. You now have a sitemap.xml file in the docsearch-scraper repository for the scraper to use during indexing.
-+
-[TIP]
-====
-TODO Check if antora includes a sitemap generator by default. For now the below procedure works just fine.
-
-TODO This process should be automated,  Indexing  and creating the sitemap.xml file should occur at least one time per week. If we do it too often we will use up our number of operations per month on Algolia. Indexing 3 - 4 times per month is just fine for the online search.
-====
-
 == Create an Index Configuration File for the Docsearch Container
 
 In the docsearch repository root create a file called *config.json* with the following content (change the **index_name, start_urls, and sitemap_urls** accordingly. If you have not done so already place the *sitemap.xml* file you generated into your projects *gh-pages* branch root):
@@ -153,3 +123,8 @@ Test out your new search! (smile)
 ** link:https://gitlab.com/antora/antora-ui-default/issues/44#note_68053321[]
 * Adapted from Algolia's Guide:
 ** link:https://community.algolia.com/docsearch/run-your-own.html[]
+
+[TIP]
+====
+TODO This process should be automated,  Indexing  and creating the sitemap.xml file should occur at least one time per week. If we do it too often we will use up our number of operations per month on Algolia. Indexing 3 - 4 times per month is just fine for the online search.
+====
