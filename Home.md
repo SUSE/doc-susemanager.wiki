@@ -15,7 +15,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Production](SUMA-IA-Review---Production)    
 [Evaluation](SUMA-IA-Review---Evaluation) 
 
-#### How to Publish
+#### How to Publish (Outdated! Update!)
 [Publishing Product Docs](Docs-Package-Update) - SUSE Manager/Uyuni WebUI Documentation      
 [Publishing Online Docs](Online-Documentation-Update) - How to Update SUSE.com/documentation/suse-manager     
 [Publishing Online API](Publishing-API-Documentation-Online) - Updating API Docs on SUSE.com/documentation/suse-manager    
@@ -27,7 +27,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 #### SUSE Manager Information Architecture Overhaul
 [SUSE Manager IA Overhaul](SUSE-Manager-IA-Overhaul) - Planning and research for the IA project.
 
-#### Contribute via Asciidoc
+#### Contribute via Asciidoc    
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
 [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)    
 [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)    
