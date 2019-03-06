@@ -20,8 +20,7 @@
 [Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
    
 **Tech Stack Guides**    
-[YAML Documentation](http://yaml.org/)    
-[Jekyll Documentation](https://jekyllrb.com/)    
+[YAML Documentation](http://yaml.org/)     
 [TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
 [Algolia Search Documentation](https://www.algolia.com/doc/)    
 
