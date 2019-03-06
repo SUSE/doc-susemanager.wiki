@@ -15,7 +15,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Production](SUMA-IA-Review---Production)    
 [Evaluation](SUMA-IA-Review---Evaluation) 
 
-#### How to Publish (Outdated! Update!)
+#### How to Publish (Outdated! Add new process via Antora!)
 [Publishing Product Docs](Docs-Package-Update) - SUSE Manager/Uyuni WebUI Documentation      
 [Publishing Online Docs](Online-Documentation-Update) - How to Update SUSE.com/documentation/suse-manager     
 [Publishing Online API](Publishing-API-Documentation-Online) - Updating API Docs on SUSE.com/documentation/suse-manager    
