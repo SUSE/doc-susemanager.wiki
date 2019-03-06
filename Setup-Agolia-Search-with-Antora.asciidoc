@@ -15,7 +15,7 @@ Keep in mind, this account is only required for running the DocSearch scraper(do
 Using DocSearch.js in your UI does not require an Algolia account.
 ====
 
-== Create a New App and Index
+== (2) Create a New App and Index
 
 . Sign in to your account on link:https://www.algolia.com[] and create a new *app*.
 
@@ -30,7 +30,7 @@ $ git clone https://github.com/algolia/docsearch-scraper && cd docsearch-scraper
 ----
 
 
-== Install Docsearch Scraper Requirements
+== (3) Install Docsearch Scraper Requirements
 
 . Install *pipenv* _(You may need to upgrade pip, the command to upgrade it provided when you attempt to install)_: 
 +
@@ -58,14 +58,14 @@ APPLICATION_ID=YOUR_APP_ID
 API_KEY=YOUR_ADMIN_API_KEY
 ----
 
-== Setup the Docsearch Docker Container
+== (4) Setup the Docsearch Docker Container
 
 If you have docker installed, you can run the following command to build the docsearch docker container now (Recommended!):
 ----
 ./docsearch docker:build
 ----
 
-== Install a sitemap-generator 
+== (5) Install a sitemap-generator 
 
 . You need to create a sitemap.xml file for Docsearch. 
 I used sitemap-generator (I am assuming you have nodejs installed along with NPM the node package manager):
@@ -95,7 +95,7 @@ TODO Check if antora includes a sitemap generator by default. For now the below 
 TODO This process should be automated,  Indexing  and creating the sitemap.xml file should occur at least one time per week. If we do it too often we will use up our number of operations per month on Algolia. Indexing 3 - 4 times per month is just fine for the online search.
 ====
 
-== Create an Index Configuration File for the Docsearch Container
+== (6) Create an Index Configuration File for the Docsearch Container
 
 In the docsearch repository root create a file called *config.json* with the following content (change the **index_name, start_urls, and sitemap_urls** accordingly. If you have not done so already place the *sitemap.xml* file you generated into your projects *gh-pages* branch root):
 
@@ -125,7 +125,7 @@ In the docsearch repository root create a file called *config.json* with the fol
 }
 ----
 
-== Index Your Site!
+== (7) Index Your Site!
 
 . Run the following command to index your site:
 +
@@ -136,7 +136,7 @@ In the docsearch repository root create a file called *config.json* with the fol
 . The crawler will start at the URL provided, use the sitemap.xml you provided, and push the content you specified into your index located at Algolia. 
 
 
-== Add Search to your antora UI
+== (8) Add Search to your antora UI
 
 See the following files to see how to include the custom search bar in your antora UI:
 
