@@ -36,7 +36,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 #### Guides for Our Technical Stack
 
-[Setup Algolia Search with Antora](https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora)
+[Setup Algolia Search with Antora](https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora)    
 [Official YAML Documentation](http://yaml.org/) - Salt and Web Presence Backend structure       
 [Official Jekyll Documentation](https://jekyllrb.com/) - Jekyll Static Site Generator    
 [Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/) - Continuous Integration "Used for publication and automation"               
