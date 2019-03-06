@@ -1,12 +1,5 @@
 [Home](home) 
 
-**Documentation Process**   
-[Information Plan](SUMA-IA-Review---Information-Plan)    
-[Content Specification](SUMA-IA-Review---Content-Specification)    
-[Implementation](SUMA-IA-Review---Implementation)    
-[Production](SUMA-IA-Review---Production)    
-[Evaluation](SUMA-IA-Review---Evaluation) 
-
 **How to Publish**  
 [Publishing Product Docs](Docs-Package-Update)  
 [Publishing Online Docs](Online-Documentation-Update)  
@@ -28,9 +21,7 @@
 [Doc Work Log](Documentation-Progress)  
 [Discovery Wiki Comparison](Novell-Innerweb-Wiki-Cleanup)  
 
-**Doc Tools**  
-[DocReview: Internal](https://docreview.suse.de)    
-[DocReview: VPN Access](https://docreview.nue.suse.com)   
+**Doc Tools**    
 [Daps Github](https://github.com/openSUSE/daps)  
 [Daps Official Site](https://opensuse.github.io/daps/)  
 [openSUSE XSLT Stylesheets](https://github.com/openSUSE/suse-xsl)  
