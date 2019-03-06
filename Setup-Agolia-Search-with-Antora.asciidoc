@@ -1,7 +1,7 @@
 = Setup Agolia Search with Antora
 :sectnums:
 :toc: left
-:sectanchors:
+:sectlinks:
 
 == Create an Algolia Account
 
