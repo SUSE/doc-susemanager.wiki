@@ -17,9 +17,6 @@
 [TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
 [Algolia Search Documentation](https://www.algolia.com/doc/)    
 
-**Work Logs**  
-[Doc Work Log](Documentation-Progress)  
-[Discovery Wiki Comparison](Novell-Innerweb-Wiki-Cleanup)  
 
 **Doc Tools**    
 [Daps Github](https://github.com/openSUSE/daps)  
