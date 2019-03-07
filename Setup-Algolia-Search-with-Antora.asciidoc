@@ -69,6 +69,8 @@ API_KEY=YOUR_ADMIN_API_KEY
 
 == Setup the Docsearch Docker Container
 
+NOTE: Make sure your user account is member of the `docker` group otherwise you will not be able to run docker. Since the virtual environment is not installed for the root user using `sudo` will not help.
+
 If you have docker installed, you can run the following command to build the docsearch docker container now (Recommended!):
 ----
 ./docsearch docker:build
