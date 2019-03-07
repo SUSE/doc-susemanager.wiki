@@ -9,7 +9,7 @@ Create an account on link:https://www.algolia.com[].
 
 [NOTE]
 ====
-The default Community plan of Algolia allows you to host up to 10k records (and 100k add/edit/delete operations/month). It has no time limit.
+The default "Community" pricing tier of Algolia allows you to host up to 10k records (and 100k add/edit/delete operations/month). It has no time limit.
 
 For Open Source projects, Algolia will extend this to 100k records and 200k operations. You just need to fill out the Algolia for Open Source form.
 
@@ -31,7 +31,6 @@ Clone the *link:https://github.com/algolia/docsearch-scraper[algolia/docsearch-s
 ----
 $ git clone https://github.com/algolia/docsearch-scraper && cd docsearch-scraper
 ----
-
 
 == Install Docsearch Scraper Requirements
 
@@ -69,7 +68,7 @@ API_KEY=YOUR_ADMIN_API_KEY
 
 == Setup the Docsearch Docker Container
 
-NOTE: Make sure your user account is member of the `docker` group otherwise you will not be able to run docker. Since the virtual environment is not installed for the root user using `sudo` will not help.
+NOTE: Make sure your user account is member of the `docker` group. Since the virtual environment is not installed for the root user, using `sudo` will not help.
 
 If you have docker installed, you can run the following command to build the docsearch docker container now (Recommended!):
 ----
@@ -116,7 +115,6 @@ In the docsearch repository root create a file called *config.json* with the fol
 
 . The crawler will start at the URL provided, use the sitemap.xml you provided, and push the content you specified into your index located at Algolia. 
 
-
 == Add Search to your antora UI
 
 See the following files to see how to include the custom search bar in your antora UI:
@@ -134,7 +132,7 @@ Test out your new search! (smile)
 
 [TIP]
 ====
-TODO This process should be automated,  Indexing  and creating the sitemap.xml file should occur at least one time per week. If we do it too often we will use up our number of operations per month on Algolia. Indexing 3 - 4 times per month is just fine for the online search.
+TODO This process should be automated,  Indexing  and creating the `sitemap.xml` file should occur at least one time per week. If we do it too often we will use up our number of operations per month on Algolia. Indexing 3 - 4 times per month is just fine for the online search.
 ====
 
 == Algolia as a GDPR Compliant Company
