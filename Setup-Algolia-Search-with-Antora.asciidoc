@@ -35,7 +35,7 @@ $ git clone https://github.com/algolia/docsearch-scraper && cd docsearch-scraper
 
 == Install Docsearch Scraper Requirements
 
-. Install *pipenv* _(You may need to upgrade pip, the command to upgrade it provided when you attempt to install)_: 
+. Install *link:https://pipenv.readthedocs.io/en/latest/[pipenv]* _(You may need to upgrade pip, the command to upgrade it provided when you attempt to install)_: 
 +
 ----
 pip install --user pipenv
