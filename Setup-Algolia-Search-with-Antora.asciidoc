@@ -47,6 +47,12 @@ pip install --user pipenv
 export PATH="$HOME/.local/bin:$PATH"
 ----
 
+. Make sure you have `python-devel` headers installed otherwise the next step will fail with an error containing
++
+----
+src/twisted/test/raiser.c:4:10: fatal error: Python.h: No such file or directory', '     #include "Python.h"', '              ^~~~~~~~~~', '    compilation terminated.', "    error: command 'gcc' failed with exit status 1", 
+----
+
 . Install Docsearch Scraper via pipenv, then enable your pipenv virtual environment:
 +
 ----
