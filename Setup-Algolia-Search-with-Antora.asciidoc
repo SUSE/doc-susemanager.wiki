@@ -128,3 +128,7 @@ Test out your new search! (smile)
 ====
 TODO This process should be automated,  Indexing  and creating the sitemap.xml file should occur at least one time per week. If we do it too often we will use up our number of operations per month on Algolia. Indexing 3 - 4 times per month is just fine for the online search.
 ====
+
+== Algolia as a GDPR Compliant Company
+
+https://www.algolia.com/doc/faq/security-privacy/gdpr/
