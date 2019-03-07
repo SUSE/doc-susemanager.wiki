@@ -26,7 +26,7 @@ Using DocSearch.js in your UI does not require an Algolia account.
 
 == Clone the Docsearch Scraper Repository
 
-Clone the *algolia/docsearch-scraper* repository using git, then switch to that directory:
+Clone the *link:https://github.com/algolia/docsearch-scraper[algolia/docsearch-scraper]* repository using git, then switch to that directory:
 
 ----
 $ git clone https://github.com/algolia/docsearch-scraper && cd docsearch-scraper
