@@ -1,4 +1,4 @@
-= Setup Agolia Search with Antora
+= Setup Algolia Search with Antora
 :sectnums:
 :toc: left
 :sectlinks:
