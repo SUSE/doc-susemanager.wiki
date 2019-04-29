@@ -36,11 +36,10 @@ We are still developing an alternative for offline reading.
 === Antora Static Site
 
 All documentation is now written in AsciiDoc and built with Antora.
-This makes it significantly easier for readers to become contributors by being able to edit the page directly in plain text (no more XML!).
 
 === Documentation by Version
 
-Beginning with 4.0, you will be able to select which version of the documentation you want to view, by using the version switcher at the bottom of the navigation pane.
+Select which version of the documentation you want to view, by using the version switcher at the bottom of the navigation pane.
 
 === User Contributions
 
@@ -48,7 +47,6 @@ Readers can now contribute directly to any document they are viewing.
 
 === PDF Output
 
-Draft PDF documents are now available from the documentation index page.
 Asciidoctor-pdf is currently used to produce PDF documents from our antora nav lists.
 
 === Faster Publishing
