@@ -5,7 +5,7 @@ Links to phases:
 * https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-III---Development[Phase III - Development]
 * https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-IV---Implementation[Phase IV - Implementation]
 * https://github.com/SUSE/doc-susemanager/wiki/IA-Project---Phase-V---Evaluation[Phase V - Evaluation]
-* https://github.com/SUSE/doc-susemanager/wiki/Maintenance---Maintenance[Maintenance]
+* https://github.com/SUSE/doc-susemanager/wiki/Maintenance[Maintenance]
 
 Links to supplementary material:
 
