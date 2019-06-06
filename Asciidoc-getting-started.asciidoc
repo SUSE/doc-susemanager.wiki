@@ -31,7 +31,7 @@ This document provides commonly used asciidoc syntax examples.
 
 SUSE Manager documentation can be found here:
 
-* https://github.com/SUSE/doc-susemanager/tree/develop/adoc
+* https://github.com/SUSE/doc-susemanager
 
 [IMPORTANT]
 ====
