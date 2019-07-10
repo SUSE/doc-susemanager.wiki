@@ -9,6 +9,8 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 #### Documentation Process (IA)
 
+[Information Architecture Plan](information-architecture-index)
+
 [Information Plan](SUMA-IA-Review---Information-Plan)    
 [Content Specification](SUMA-IA-Review---Content-Specification)    
 [Implementation](SUMA-IA-Review---Implementation)    
