@@ -1,3 +1,4 @@
+[Information Architecture]
 = Information Architecture
 
 xref:SUMA-IA-Review---Information-Plan.asciidoc[Information Plan]
