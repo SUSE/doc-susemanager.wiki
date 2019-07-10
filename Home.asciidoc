@@ -1,13 +1,13 @@
-# SUSE Manager Documentation Wiki
+= SUSE Manager Documentation Wiki
 
-## Introduction
+== Introduction
 This is the official wiki for SUSE Manager documentation.
  
 Browse topics from the Quicklink section below or the sidebar to the right.
 
-### Quicklinks  
+=== Quicklinks  
 
-#### Documentation Process (IA)
+==== Documentation Process (IA)
 
 [Information Architecture Plan](information-architecture-index)
 
@@ -17,25 +17,25 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 [Production](SUMA-IA-Review---Production)    
 [Evaluation](SUMA-IA-Review---Evaluation) 
 
-#### How to Publish (Outdated! Add new process via Antora!)
+==== How to Publish (Outdated! Add new process via Antora!)
 [Publishing Product Docs](Docs-Package-Update) - SUSE Manager/Uyuni WebUI Documentation      
 [Publishing Online Docs](Online-Documentation-Update) - How to Update SUSE.com/documentation/suse-manager     
 [Publishing Online API](Publishing-API-Documentation-Online) - Updating API Docs on SUSE.com/documentation/suse-manager    
 [Publishing Release Notes](Publishing-Release-Notes) - How to Publish Release Notes for both YaST and SUSE.com      
 
-#### SUSE Manager for Retail
+==== SUSE Manager for Retail
 [SUSE Manager for Retail Documentation](SUSE-Manager-for-Retail-Documentation) - Background Information and TOC of the 'Getting Started with SUSE Manager for Retail' Guide
 
-#### SUSE Manager Information Architecture Overhaul
+==== SUSE Manager Information Architecture Overhaul
 [SUSE Manager IA Overhaul](SUSE-Manager-IA-Overhaul) - Planning and research for the IA project.
 
-#### Contribute via Asciidoc    
+==== Contribute via Asciidoc    
 [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)    
 [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)    
 [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)    
 [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)    
 
-#### Guides for Our Technical Stack
+==== Guides for Our Technical Stack
 
 [Setup Algolia Search with Antora](https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora)    
 [Official YAML Documentation](http://yaml.org/) - Salt and Web Presence Backend structure       
