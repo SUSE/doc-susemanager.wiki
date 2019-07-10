@@ -11,6 +11,12 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 [Information Architecture Plan](information-architecture-index)
 
+xref:SUMA-IA-Review---Information-Plan.adoc[Information Plan]
+xref:SUMA-IA-Review---Content-Specification.adoc[Content Specification]
+xref:SUMA-IA-Review---Implementation.adoc[Implementation]
+xref:SUMA-IA-Review---Production.adoc[Production]
+xref:SUMA-IA-Review---Evaluation.adoc[Evaluation]
+
 [Information Plan](SUMA-IA-Review---Information-Plan)    
 [Content Specification](SUMA-IA-Review---Content-Specification)    
 [Implementation](SUMA-IA-Review---Implementation)    
