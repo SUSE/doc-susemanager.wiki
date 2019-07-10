@@ -9,7 +9,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 ==== Documentation Process (IA)
 
-[Information Architecture Plan](information-architecture-index)
+xref:information-architecture-index.adoc[Information Architecture Rework Plan]
 
 xref:SUMA-IA-Review---Information-Plan.adoc[Information Plan]
 
