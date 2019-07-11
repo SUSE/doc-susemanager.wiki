@@ -16,6 +16,8 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
+
+
 == Introduction
 
 This is the official wiki for SUSE Manager documentation.
@@ -24,9 +26,17 @@ You can select common topics from the **Quicklinks in the sidebar** to the right
 
 
 
-== Projects
+== Want to Contribute?
 
-* link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
+Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for digging deeper.
+
+* link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)]
+
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference[Asciidoc Syntax Quick Reference]
+
+* link:https://asciidoctor.org/docs/asciidoc-writers-guide/[Asciidoctor Writer's Guide]
+
+* link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
 
 
 
@@ -41,27 +51,23 @@ Use the following guides to publish our documentation to multiple end points.
 * link:wiki/publishing-to-master-branches-on-github-pages[Publishing to Master Branches on Github Pages]
 
 
-== SUSE Manager for Retail
-[SUSE Manager for Retail Documentation](SUSE-Manager-for-Retail-Documentation) - Background Information and TOC of the 'Getting Started with SUSE Manager for Retail' Guide
+
+== Projects
+
+* link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
 
 
 
-=== SUSE Manager Information Architecture Overhaul
-[SUSE Manager IA Overhaul](SUSE-Manager-IA-Overhaul) - Planning and research for the IA project.
+== Resources
+
+* link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for each project__
+
+* link:http://yaml.org/[YAML Documentation]
+
+* link:https://docs.travis-ci.com/user/getting-started/[TravisCI Documentation]
+
+* link:https://www.algolia.com/doc/[Algolia Documenation]
 
 
 
-== Contribute via Asciidoc
-[Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](Asciidoc-getting-started)
-[Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
-[Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
-[Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)
 
-
-
-== Guides for Our Technical Stack
-
-[Setup Algolia Search with Antora](https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora)
-[Official YAML Documentation](http://yaml.org/) - Salt and Web Presence Backend structure
-[Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/) - Continuous Integration "Used for publication and automation"
-[Official Algolia Search Documentation](https://www.algolia.com/doc/) - Context Based Search "Under review"
