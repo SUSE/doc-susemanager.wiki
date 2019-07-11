@@ -20,12 +20,11 @@ endif::[]
 
 We produce documentation sources for two additional endpoints using **Github Pages**.
 
-Uyuni::
- {productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
-+
+{productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
+
 link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
 
-SUSE Manager::
+
 {productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Docs]
-+
+
 link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
