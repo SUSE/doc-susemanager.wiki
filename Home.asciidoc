@@ -34,11 +34,11 @@ You can select common topics from the **Quicklinks in the sidebar** to the right
 
 Use the following guides to publish our documentation to multiple end points.
 
-* link:wiki/publishing-to-obs.asciidoc[Publishing to OBS]
+* link:wiki/publishing-to-obs[Publishing to OBS]
 
-* link:wiki/publishing-to-enterprise-endpoints.asciidoc[Publishing to Enterprise Endpoints]
+* link:wiki/publishing-to-enterprise-endpoints[Publishing to Enterprise Endpoints]
 
-* link:wiki/publishing-to-master-branches-on-github-pages.asciidoc[Publishing to Master Branches on Github Pages]
+* link:wiki/publishing-to-master-branches-on-github-pages[Publishing to Master Branches on Github Pages]
 
 
 == SUSE Manager for Retail
