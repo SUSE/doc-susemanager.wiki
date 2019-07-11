@@ -45,11 +45,11 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 We use a combination of the following tools to publish and build our documentation:
 
-link:https://asciidoctor.org/[Asciidoctor] A fast text processor and publishing toolchain for converting AsciiDoc to HTML5, DocBook and more. Installed via a Ruby gem and rbenv.
+link:https://asciidoctor.org/[Asciidoctor] A fast text processor and publishing toolchain for converting AsciiDoc to HTML5, DocBook and more. **Installed via a Ruby gem and rbenv**.
 
-link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] Asciidoctor PDF is a native PDF converter for AsciiDoc. Installed via a Ruby gem and rbenv.
+link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] Asciidoctor PDF is a native PDF converter for AsciiDoc. **Installed via a Ruby gem and rbenv**.
 
-link:https://antora.org/[Antora] The multi-repository documentation site generator. We use the official Antora docker container as it simplifies your requirements.
+link:https://antora.org/[Antora] The multi-repository documentation site generator. **We use the official Antora docker container as it simplifies your requirements.**
 
 
 
