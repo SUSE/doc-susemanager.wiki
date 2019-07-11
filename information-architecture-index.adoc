@@ -1,3 +1,4 @@
+// tag::info-arch[]
 = Information Architecture
 :doctype: book
 

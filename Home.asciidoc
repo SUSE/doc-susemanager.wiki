@@ -1,5 +1,5 @@
 = SUSE Manager Documentation Wiki
-
+:doctype: book
 
 
 == Introduction
@@ -18,7 +18,7 @@ UPDATE IN PROGRESS !! Testing.
 
 ==== Documentation Process (IA)
 
-<<information-architecture-index.asciidoc#information-architecture-index, Information Architecture Rework Plan>>
+include::information-architecture-index.adoc[tag=info-arch]
 
 ----
 [Information Plan](SUMA-IA-Review---Information-Plan)
