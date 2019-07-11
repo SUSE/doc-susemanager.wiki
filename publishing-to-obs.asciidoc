@@ -20,7 +20,7 @@ endif::[]
 
 We package our documentation in **RPM format using OBS**. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
 
-link:configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
+link:configuring-obs-for-packaging[How to Configure OBS for Packaging on a Local Machine]
 
 link:Docs-Package-Update[How to Update SUMA Packages on OBS]
 
