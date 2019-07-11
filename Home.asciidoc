@@ -26,11 +26,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 == Projects
 
-
-
-=== Information Architecture Rework
-
-link:wiki/information-architecture-index[Information Architecture Rework Index __2018 - 2019__]
+link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
 
 
 
