@@ -26,9 +26,9 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 === Documentation Process (IA - 2018 - 2019)
 
-****
+
 link:wiki/information-architecture-index[Information Architecture Index]
-****
+
 
 
 === Content Publishing Guides
@@ -37,26 +37,37 @@ Use the following guides to publish our documents for our various end points.
 
 ==== Publishing to OBS (SUMA and Uyuni)
 
+We package our documentation in RPM format using OBS. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
+
 link:wiki/Docs-Package-Update[How to Update SUMA/Uyuni Packages on OBS]
 
 
 ==== Publishing to (www.suse.com/documentation/suse-manager-4)
 
-****
+The following documents will walk you through publishing to our corporate endpoint. This process will change in the coming months.
+
+[IMPORTANT]
+====
+Keep an eye on this section, we will need to update once we have our own server.
+====
+
 link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
 
 link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Documentation]
 
 link:wiki/Publishing-Release-Notes[How to Publish Release Notes for YaST and SUSE Corporate Docs]
-****
+
 
 ==== Publishing to Github Pages (SUMA and Uyuni)
 
-****
+We produce documentation sources for two additional endpoints using Github Pages.
+The first is our open source project {productname2} located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
+The second is for {productname1} located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Documentation Repository]
+
 link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
 
 link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
-****
+
 
 
 === SUSE Manager for Retail
