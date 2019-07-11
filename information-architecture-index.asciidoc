@@ -1,9 +1,9 @@
 [information-architecture]
 = Information Architecture
 
-<<SUMA-IA-Review---Information-Plan.asciidoc,Information Plan>>
+<<SUMA-IA-Review---Information-Plan.asciidoc#information-plan,Information Plan>>
 
-<<SUMA-IA-Review---Content-Specification.asciidoc#content-specification,Content Specification>>
+<<SUMA-IA-Review---Content-Specification.asciidoc#content-specification, Content Specification>>
 
 <<SUMA-IA-Review---Implementation.asciidoc,Implementation>>
 

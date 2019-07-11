@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/SUMA-IA-Review---Content-Specification.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SUMA-IA-Review---Content-Specification.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SUMA-IA-Review---Implementation.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SUMA-IA-Review---Implementation.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SUMA-IA-Review---Information-Plan.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SUMA-IA-Review---Information-Plan.asciidoc" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/information-architecture-index.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/information-architecture-index.asciidoc" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
@@ -44,8 +45,20 @@
         <entry file="file://$PROJECT_DIR$/information-architecture-index.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="90">
-                <caret line="5" column="71" selection-start-line="5" selection-start-column="71" selection-end-line="5" selection-end-column="71" />
+              <first_editor relative-caret-position="54">
+                <caret line="3" column="44" lean-forward="true" selection-start-line="3" selection-start-column="44" selection-end-line="3" selection-end-column="44" />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/SUMA-IA-Review---Information-Plan.asciidoc">
+          <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+            <state split_layout="SPLIT">
+              <first_editor>
+                <caret column="17" selection-start-column="1" selection-end-column="17" />
               </first_editor>
               <second_editor />
             </state>
@@ -56,8 +69,8 @@
         <entry file="file://$PROJECT_DIR$/SUMA-IA-Review---Content-Specification.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor>
-                <caret column="22" selection-start-column="1" selection-end-column="22" />
+              <first_editor relative-caret-position="54">
+                <caret line="3" column="4" selection-start-line="3" selection-start-column="4" selection-end-line="3" selection-end-column="4" />
               </first_editor>
               <second_editor />
             </state>
@@ -77,6 +90,8 @@
         <option value="$PROJECT_DIR$/information-architecture-index.adoc" />
         <option value="$PROJECT_DIR$/Home.asciidoc" />
         <option value="$PROJECT_DIR$/SUMA-IA-Review---Content-Specification.asciidoc" />
+        <option value="$PROJECT_DIR$/SUMA-IA-Review---Implementation.asciidoc" />
+        <option value="$PROJECT_DIR$/SUMA-IA-Review---Information-Plan.asciidoc" />
         <option value="$PROJECT_DIR$/information-architecture-index.asciidoc" />
       </list>
     </option>
@@ -134,12 +149,12 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1562775318128</updated>
-      <workItem from="1562775319765" duration="3697000" />
+      <workItem from="1562775319765" duration="4182000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="3697000" />
+    <option name="totallyTimeSpent" value="4182000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -202,8 +217,28 @@
     <entry file="file://$PROJECT_DIR$/SUMA-IA-Review---Content-Specification.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
+          <first_editor relative-caret-position="54">
+            <caret line="3" column="4" selection-start-line="3" selection-start-column="4" selection-end-line="3" selection-end-column="4" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/SUMA-IA-Review---Implementation.asciidoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="270">
+            <caret line="13" column="13" lean-forward="true" selection-start-line="13" selection-start-column="13" selection-end-line="13" selection-end-column="13" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/SUMA-IA-Review---Information-Plan.asciidoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
           <first_editor>
-            <caret column="22" selection-start-column="1" selection-end-column="22" />
+            <caret column="17" selection-start-column="1" selection-end-column="17" />
           </first_editor>
           <second_editor />
         </state>
@@ -212,8 +247,8 @@
     <entry file="file://$PROJECT_DIR$/information-architecture-index.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="90">
-            <caret line="5" column="71" selection-start-line="5" selection-start-column="71" selection-end-line="5" selection-end-column="71" />
+          <first_editor relative-caret-position="54">
+            <caret line="3" column="44" lean-forward="true" selection-start-line="3" selection-start-column="44" selection-end-line="3" selection-end-column="44" />
           </first_editor>
           <second_editor />
         </state>
