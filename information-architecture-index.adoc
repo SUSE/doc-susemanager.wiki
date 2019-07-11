@@ -1,10 +1,10 @@
-// tag::info-arch[]
+// tag::info-base[]
 = Information Architecture
-:doctype: book
+
 
 testing
 
-include::suma-ia-review-information-plan.adoc[Information Architecture]
+<<suma-ia-review-information-plan.adoc,Information Architecture>>
 
 <<suma-ia-review-content-specification.asciidoc#content-specification, Content Specification>>
 

@@ -16,7 +16,12 @@ UPDATE IN PROGRESS !! Testing.
 
 ==== Documentation Process (IA)
 
-link:information-architecture-index.adoc[Information Architecture Index]
+.Rendered cross reference using the ID of the target section
+====
+include::information-architecture-index.adoc[tag=info-base]
+====
+
+xref:information-architecture-index.adoc[Information Architecture Index]
 
 ----
 [Information Plan](SUMA-IA-Review---Information-Plan)
