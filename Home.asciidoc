@@ -15,12 +15,9 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 ==== Documentation Process (IA)
 
-.Rendered cross reference using the ID of the target section
-====
-include::_includes/information-architecture-index.adoc[tag=info-base]
-====
 
-xref:information-architecture-index.adoc[Information Architecture Index]
+link:https://github.com/SUSE/doc-susemanager/wiki/information-architecture-index.asciidoc[Information Architecture Index]
+
 
 ----
 [Information Plan](SUMA-IA-Review---Information-Plan)
