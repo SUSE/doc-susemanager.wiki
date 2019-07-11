@@ -55,7 +55,7 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 === Setup the Toolchain
 
-If you would like to help improve our documentation the following guides will get your development environment up and running:
+Want to help improve our documentation? The following guides will get your development environment up and running:
 
 .Procedure: Setup The Toolchain
 . link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv]
