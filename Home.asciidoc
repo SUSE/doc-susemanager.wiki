@@ -54,7 +54,8 @@ Updating Uyuni RPM Packages::
 
 The following documents will walk you through publishing to our Enterprise endpoint.
 
-Enterprise Endpoint:: This endpoint is located as suse.com link:https://www.suse.com/documentation/suse-manager-4/index.html[www.suse.com]
+Enterprise Endpoint::
+This endpoint is located at: link:https://www.suse.com/documentation/suse-manager-4/index.html[www.suse.com].
 
 * link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
 
