@@ -67,7 +67,7 @@ If you would like to help improve our documentation the following guides will ge
 
 
 
-=== A Word on Gotchas
+=== Having Trouble?
 
 link:wiki/troubleshooting-common-errors[Troubleshooting Common Errors]
 
