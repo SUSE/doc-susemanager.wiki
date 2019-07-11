@@ -40,7 +40,11 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 == Configuring Our Toolchain
 
-We use a combination of **Asciidoctor**, **Asciidoctor PDF**, and **Antora** the static site generator to publish and build our documentation. If you
+We use a combination of link:https://asciidoctor.org/[Asciidoctor] (A fast text processor & publishing toolchain for converting AsciiDoc to HTML5, DocBook & more.), link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] (Asciidoctor PDF is a native PDF converter for AsciiDoc.), and link:https://antora.org/[Antora] (The multi-repository documentation site generator) to publish and build our documentation. If you are interested in helping these guides will get you up and running.
+
+If you are interested in building documentation locally via *Antora* then we recommend following the docker setup guide.
+
+If you are interested in publishing asciidoctor-pdf or building Asciidoctor sources locally then follow the *Asciidoctor Configuration Guide*
 
 == Publishing Content
 
