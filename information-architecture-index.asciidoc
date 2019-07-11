@@ -3,7 +3,7 @@
 
 <<SUMA-IA-Review---Information-Plan.asciidoc,Information Plan>>
 
-<<SUMA-IA-Review---Content-Specification.asciidoc,Content Specification>>
+<<SUMA-IA-Review---Content-Specification.asciidoc#content-specification,Content Specification>>
 
 <<SUMA-IA-Review---Implementation.asciidoc,Implementation>>
 
