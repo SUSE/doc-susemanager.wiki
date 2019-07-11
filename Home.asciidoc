@@ -34,57 +34,11 @@ You can select common topics from the **Quicklinks in the sidebar** to the right
 
 Use the following guides to publish our documentation to multiple end points.
 
+* link:wiki/publishing-to-obs.asciidoc[Publishing to OBS]
 
+* link:wiki/publishing-to-enterprise-endpoints.asciidoc[Publishing to Enterprise Endpoints]
 
-=== Publishing to OBS
-
-We package our documentation in **RPM format using OBS**. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
-
-Configure OBS::
-* link:wiki/configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
-
-Updating SUMA RPM Packages::
-* link:wiki/Docs-Package-Update[How to Update SUMA Packages on OBS]
-
-Updating Uyuni RPM Packages::
-* link:wiki/Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]
-
-
-=== Publishing to Enterprise Endpoints
-
-The following documents will walk you through publishing to our Enterprise endpoint.
-
-Enterprise Endpoint::
-This endpoint is located at: link:https://www.suse.com/documentation/suse-manager-4/index.html[www.suse.com].
-
-Online Documentation::
-* link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
-
-API Documentation::
-* link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Documentation]
-
-
-Release Notes::
-* link:wiki/Publishing-Release-Notes[How to Publish Release Notes (Uyuni/SUMA)]
-
-
-
-=== Publishing Our Master Branches to Github Pages
-
-We produce documentation sources for two additional endpoints using **Github Pages**.
-
-Uyuni::
- {productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
-+
-* link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
-
-SUSE Manager::
-{productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Docs]
-+
-* link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
-
-
-
+* link:wiki/publishing-to-master-branches-on-github-pages.asciidoc[Publishing to Master Branches on Github Pages]
 
 
 == SUSE Manager for Retail
