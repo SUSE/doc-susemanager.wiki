@@ -49,11 +49,6 @@ We package our documentation in RPM format using OBS. You will need to have OBS 
 
 The following documents will walk you through publishing to our corporate endpoint. This process will change in the coming months.
 
-[IMPORTANT]
-====
-Keep an eye on this section, we will need to update once we have our own server.
-====
-
 * link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
 
 * link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Documentation]
