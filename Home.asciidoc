@@ -20,7 +20,7 @@ endif::[]
 
 This is the official wiki for SUSE Manager documentation.
 
-Browse topics from the Quicklink section below or the sidebar to the right.
+You can select common topics from the **Quicklinks in the sidebar** to the right.
 
 
 
@@ -32,13 +32,13 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 == Content Publishing Guides
 
-Use the following guides to publish our documents for our various end points.
+Use the following guides to publish our documentation to multiple end points.
 
 
 
 === Publishing to OBS (SUMA and Uyuni)
 
-We package our documentation in RPM format using OBS. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
+We package our documentation in **RPM format using OBS**. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
 
 * link:wiki/configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
 
@@ -51,6 +51,8 @@ We package our documentation in RPM format using OBS. You will need to have OBS 
 
 The following documents will walk you through publishing to our Enterprise endpoint.
 
+Enterprise Endpoint:: This endpoint is located as suse.com link:https://www.suse.com/documentation/suse-manager-4/index.html[www.suse.com]
+
 * link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
 
 * link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Documentation]
@@ -61,13 +63,19 @@ The following documents will walk you through publishing to our Enterprise endpo
 
 === Publishing to Github Pages (SUMA and Uyuni)
 
-We produce documentation sources for two additional endpoints using Github Pages.
-The first is our open source project {productname2} located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
-The second is for {productname1} located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Documentation Repository]
+We produce documentation sources for two additional endpoints using **Github Pages**.
+
+Uyuni::
+ {productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
+
+* link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
+
+SUSE Manager::
+{productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Docs]
 
 * link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
 
-* link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
+
 
 
 
