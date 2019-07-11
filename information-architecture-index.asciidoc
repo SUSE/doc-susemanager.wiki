@@ -1,12 +1,27 @@
+[information-arch]
 = Information Architecture
 
-link:suma-ia-review-information-plan[Information Plan]
+[process-and-planning]
+== Process and Planning
 
-link:suma-ia-review-content-specification[Content Specification]
+link:IA-Project---Phase-I---Information-Plan[Phase I Information Plan ]
 
-link:suma-ia-review-implementation[Implementation]
+link:IA-Project---Phase-II---Content-Specification[Phase II Content Specification]
 
-link:suma-ia-review-production[Production]
+link:IA-Project---Phase-III---Development[Phase III Development]
 
-link:suma-ia-review-evaluation[Evaluation]
+link:IA-Project---Phase-IV---Implementation[Phase IV Implementation]
+
+link:IA-Project---Phase-V---Evaluation[Phase V Evaluation]
+
+
+[interviews]
+== Interviews with SME's
+
+link:IA-Project---Interviews---Interview-1[Interview 1]
+
+link:IA-Project---Interviews---Interview-2[Interview 2]
+
+link:IA-Project---Interviews---Interview-3[Interview 3]
+
 
