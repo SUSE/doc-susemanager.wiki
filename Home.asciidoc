@@ -64,10 +64,7 @@ Using _rbenv_ will allow you to easily manage multiple ruby versions and gems(Ru
 
 We use a link:https://hub.docker.com/r/antora/antora[Docker Container] from docker hub to simplify building a static development site from our sources with Antora.
 
-
-
-
-
+==== Install Asciidoctor and Asciidoctor PDF
 
 To build PDF documents locally via *asciidoctor-pdf* or to build *asciidoctor* sources locally then follow the Asciidoctor Configuration Guide
 
