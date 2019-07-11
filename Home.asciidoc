@@ -45,15 +45,15 @@ We package our documentation in RPM format using OBS. You will need to have OBS 
 * link:wiki/Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]
 
 
-=== Publishing to (www.suse.com/documentation/suse-manager-4)
+=== Publishing to Enterprise Endpoints
 
-The following documents will walk you through publishing to our corporate endpoint. This process will change in the coming months.
+The following documents will walk you through publishing to our Enterprise endpoint. This process will change in the coming months.
 
 * link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
 
 * link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Documentation]
 
-* link:wiki/Publishing-Release-Notes[How to Publish Release Notes for YaST and SUSE Corporate Docs]
+* link:wiki/Publishing-Release-Notes[How to Publish Release Notes (Uyuni/SUMA)]
 
 
 
