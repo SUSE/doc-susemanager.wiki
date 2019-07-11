@@ -26,7 +26,7 @@ This is the official wiki for SUSE Manager documentation.
 
 == Want to Help?
 
-Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for digging deeper. Have a look at the next section for guidance on **Configuring our Toolchain**.
+Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for digging deeper. Have a look at the next section for guidance on **Our Toolchain**.
 
 * link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)]
 
@@ -38,7 +38,7 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 
 
-== Configuring Our Toolchain
+== Our Toolchain
 
 
 === Introduction
@@ -53,11 +53,11 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 
 
-=== Setup and Configure Our Toolchain
+=== Setup the Toolchain
 
 If you would like to help improve our documentation the following guides will get your development environment up and running:
 
-.Procedure: Setup and Configure
+.Procedure: Setup The Toolchain
 . link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv]
 
 . link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF Gems]
