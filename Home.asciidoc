@@ -16,7 +16,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 ==== Documentation Process (IA)
 
 
-link:https://github.com/SUSE/doc-susemanager/wiki/information-architecture-index.asciidoc[Information Architecture Index]
+link:wiki/information-architecture-index[Information Architecture Index]
 
 
 ----
