@@ -1,0 +1,3 @@
+= Setup Docker for Antora
+
+We use a link:https://hub.docker.com/r/antora/antora[Docker Container] from docker hub to simplify building a static development site from our sources with Antora.

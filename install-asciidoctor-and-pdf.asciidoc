@@ -1,0 +1,3 @@
+= Install Asciidoctor and Asciidoctor PDF Gems
+
+This guide will help you install the gems required to build documents from *adoc* sources in a local environment via *asciidoctor* or to build PDF documents from local sources via the *asciidoctor-pdf* gem.

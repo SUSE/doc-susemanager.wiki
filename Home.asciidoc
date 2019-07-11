@@ -53,22 +53,27 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 
 
-=== Setup and Configure the Toolchain
-If you would like to help improve our documentation the following guides will get you up and running:
+=== Setup and Configure Our Toolchain
 
-==== Ruby and rbenv setup
-If you would like to use the full capabilities of our toolchain you need to install and configure Ruby. The easiest way to get Ruby up and running is to follow our *rbenv* guide.
-Using _rbenv_ will allow you to easily manage multiple ruby versions and gems(Ruby software packages) without __affecting your system libraries__.
+If you would like to help improve our documentation the following guides will get your development environment up and running:
 
-==== Docker Setup and Installation
+. link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv]
 
-We use a link:https://hub.docker.com/r/antora/antora[Docker Container] from docker hub to simplify building a static development site from our sources with Antora.
+. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF Gems]
 
-==== Install Asciidoctor and Asciidoctor PDF
+. link:wiki/setup-docker-for-antora[Setup Docker for Antora]
 
-To build PDF documents locally via *asciidoctor-pdf* or to build *asciidoctor* sources locally then follow the Asciidoctor Configuration Guide
+. link:wiki/building-for-the-first-time[Building Documentation]
 
-== Publishing Content
+
+
+=== A Word on Gotchas
+
+link:wiki/troubleshooting-common-errors[Troubleshooting Common Errors]
+
+
+
+=== Publishing Content
 
 Publish documentation to our end points.
 

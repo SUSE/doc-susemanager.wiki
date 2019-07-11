@@ -1,0 +1,4 @@
+= Setup Ruby and rbenv
+
+If you would like to use the full capabilities of our toolchain you need to install and configure Ruby. The easiest way to get Ruby up and running is to follow our *rbenv* guide.
+Using _rbenv_ will allow you to easily manage multiple ruby versions and gems(Ruby software packages) without __affecting your system libraries__.
