@@ -18,9 +18,10 @@ endif::[]
 
 == Evaluation
 
-----
+[quote]
+____
 The project wrap-up report should be a complete record of the project milestones as they were actually achieved in comparison with how the were planned.
-----
+____
 
 === What Went Right
 

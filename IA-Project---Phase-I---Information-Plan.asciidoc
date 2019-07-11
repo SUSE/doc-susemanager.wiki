@@ -18,9 +18,10 @@ endif::[]
 
 == Information Plan
 
-----
+[quote]
+____
 The Information Plan ... is the primary document you will use to plan how to manage the publications project, providing the basis for your preliminary estimates of the schedule and budget needed to complete the project.
-----
+____
 
 === Goals and Objectives of the Development Project
 
@@ -182,4 +183,3 @@ There are no localisation or translation planned for this project.
 
 * After completion, this documentation suite will form the main bnody of documentation for SUSE Manager and Uyuni, and as such maintenance will become the primary focus of this team.
 
- 
