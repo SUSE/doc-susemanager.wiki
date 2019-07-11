@@ -1,6 +1,8 @@
 [information-architecture]
 = Information Architecture
 
+test
+
 <<suma-ia-review-information-plan.asciidoc#information-plan,Information Plan>>
 
 <<suma-ia-review-content-specification.asciidoc#content-specification, Content Specification>>
