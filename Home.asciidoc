@@ -42,7 +42,7 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 == Content Publishing Guides
 
-Use the following guides to publish our documentation to multiple end points.
+Publish documentation to our end points.
 
 * link:wiki/publishing-to-obs[Publishing to OBS]
 
