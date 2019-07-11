@@ -36,14 +36,16 @@ Use the following guides to publish our documentation to multiple end points.
 
 
 
-=== Publishing to OBS (SUMA and Uyuni)
+=== Publishing to OBS
 
 We package our documentation in **RPM format using OBS**. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
 
 * link:wiki/configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
 
+.Updating SUMA Packages
 * link:wiki/Docs-Package-Update[How to Update SUMA Packages on OBS]
 
+.Updating Uyuni Packages
 * link:wiki/Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]
 
 
