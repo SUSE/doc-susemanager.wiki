@@ -61,7 +61,7 @@ Enterprise Endpoint:: This endpoint is located as suse.com link:https://www.suse
 
 
 
-=== Publishing Projects to Github Pages
+=== Publishing Our Master Branches to Github Pages
 
 We produce documentation sources for two additional endpoints using **Github Pages**.
 
