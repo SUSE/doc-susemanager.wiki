@@ -13,3 +13,5 @@ testing
 <<suma-ia-review-production.asciidoc,Production>>
 
 <<suma-ia-review-evaluation.asciidoc,Evaluation>>
+
+// end::info-base[]
