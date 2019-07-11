@@ -18,19 +18,9 @@ UPDATE IN PROGRESS !! Testing.
 
 ==== Documentation Process (IA)
 
-<<information-architecture-index.asciidoc#information-architecture, Information Architecture Rework Plan>>
+<<information-architecture-index.asciidoc#information-architecture-index, Information Architecture Rework Plan>>
 
 ----
-xref:SUMA-IA-Review---Information-Plan.asciidoc[Information Plan]
-
-xref:SUMA-IA-Review---Content-Specification.asciidoc[Content Specification]
-
-xref:SUMA-IA-Review---Implementation.asciidoc[Implementation]
-
-xref:SUMA-IA-Review---Production.asciidoc[Production]
-
-xref:SUMA-IA-Review---Evaluation.asciidoc[Evaluation]
-
 [Information Plan](SUMA-IA-Review---Information-Plan)
 [Content Specification](SUMA-IA-Review---Content-Specification)
 [Implementation](SUMA-IA-Review---Implementation)

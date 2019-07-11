@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="" />
+    <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/Home.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/information-architecture-index.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/information-architecture-index.asciidoc" afterDir="false" />
+    </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
     <ignored path="$PROJECT_DIR$/tmp/" />
@@ -29,8 +32,8 @@
         <entry file="file://$PROJECT_DIR$/Home.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="162">
-                <caret line="9" column="14" lean-forward="true" selection-start-line="9" selection-start-column="14" selection-end-line="9" selection-end-column="14" />
+              <first_editor relative-caret-position="118">
+                <caret line="19" lean-forward="true" selection-start-line="19" selection-end-line="19" />
               </first_editor>
               <second_editor />
             </state>
@@ -60,11 +63,11 @@
         <option value="$PROJECT_DIR$/information-architechture-index.asciidoc" />
         <option value="$PROJECT_DIR$/Home.md" />
         <option value="$PROJECT_DIR$/information-architecture-index.adoc" />
-        <option value="$PROJECT_DIR$/Home.asciidoc" />
         <option value="$PROJECT_DIR$/SUMA-IA-Review---Content-Specification.asciidoc" />
         <option value="$PROJECT_DIR$/SUMA-IA-Review---Implementation.asciidoc" />
         <option value="$PROJECT_DIR$/SUMA-IA-Review---Information-Plan.asciidoc" />
         <option value="$PROJECT_DIR$/information-architecture-index.asciidoc" />
+        <option value="$PROJECT_DIR$/Home.asciidoc" />
       </list>
     </option>
   </component>
@@ -121,12 +124,12 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1562775318128</updated>
-      <workItem from="1562775319765" duration="4798000" />
+      <workItem from="1562775319765" duration="5059000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="4798000" />
+    <option name="totallyTimeSpent" value="5059000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -209,8 +212,8 @@
     <entry file="file://$PROJECT_DIR$/Home.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="162">
-            <caret line="9" column="14" lean-forward="true" selection-start-line="9" selection-start-column="14" selection-end-line="9" selection-end-column="14" />
+          <first_editor relative-caret-position="118">
+            <caret line="19" lean-forward="true" selection-start-line="19" selection-end-line="19" />
           </first_editor>
           <second_editor />
         </state>

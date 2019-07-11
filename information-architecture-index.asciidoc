@@ -1,4 +1,4 @@
-[information-architecture]
+[information-architecture-index]
 = Information Architecture
 
 test
