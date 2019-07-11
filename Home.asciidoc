@@ -38,13 +38,34 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 * link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
 
+
+
 == Configuring Our Toolchain
 
-We use a combination of link:https://asciidoctor.org/[Asciidoctor] (A fast text processor & publishing toolchain for converting AsciiDoc to HTML5, DocBook & more.), link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] (Asciidoctor PDF is a native PDF converter for AsciiDoc.), and link:https://antora.org/[Antora] (The multi-repository documentation site generator) to publish and build our documentation. If you are interested in helping these guides will get you up and running.
 
-If you are interested in building documentation locally via *Antora* then we recommend following the docker setup guide.
+=== Introduction
 
-If you are interested in publishing asciidoctor-pdf or building Asciidoctor sources locally then follow the *Asciidoctor Configuration Guide*
+We use a combination of the following tools to publish and build our documentation:
+
+* link:https://asciidoctor.org/[Asciidoctor] (A fast text processor & publishing toolchain for converting AsciiDoc to HTML5, DocBook & more.)
+* link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] (Asciidoctor PDF is a native PDF converter for AsciiDoc.)
+* link:https://antora.org/[Antora] (The multi-repository documentation site generator)
+
+
+
+=== Setup and Configure the Toolchain
+If you would like to help improve our documentation the following guides will get you up and running:
+
+==== Ruby and rbenv setup
+Our toolchain requires Ruby. The easiest way to get Ruby up and running is to follow our *rbenv* guide.
+Using _rbenv_ will allow you to easily manage multiple ruby versions and gems(applications) without affecting your system libraries. If you are using *OpenSUSE* as your primary distribution (Or any other distribution for that matter) _rbenv_ greatly simplifies your development environment.
+
+
+
+
+To build documentation locally via *Antora* then we recommend following the docker setup guide.
+
+To build PDF documents locally via *asciidoctor-pdf* or to build *asciidoctor* sources locally then follow the Asciidoctor Configuration Guide
 
 == Publishing Content
 
@@ -58,7 +79,7 @@ Publish documentation to our end points.
 
 
 
-== Our Latest Projects
+== Latest Projects
 
 * link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
 
