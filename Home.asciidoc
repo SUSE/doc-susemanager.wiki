@@ -41,13 +41,13 @@ Use the following guides to publish our documentation to multiple end points.
 We package our documentation in **RPM format using OBS**. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
 
 Configure OBS::
-link:wiki/configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
+* link:wiki/configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
 
 Updating SUMA RPM Packages::
-link:wiki/Docs-Package-Update[How to Update SUMA Packages on OBS]
+* link:wiki/Docs-Package-Update[How to Update SUMA Packages on OBS]
 
 Updating Uyuni RPM Packages::
-link:wiki/Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]
+* link:wiki/Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]
 
 
 === Publishing to Enterprise Endpoints
@@ -71,12 +71,12 @@ We produce documentation sources for two additional endpoints using **Github Pag
 Uyuni::
  {productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
 +
-link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
+* link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
 
 SUSE Manager::
 {productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Docs]
 +
-link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
+* link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
 
 
 
