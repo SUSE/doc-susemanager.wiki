@@ -63,7 +63,7 @@ If you would like to help improve our documentation the following guides will ge
 
 . link:wiki/setup-docker-for-antora[Setup Docker for Antora]
 
-. link:wiki/building-for-the-first-time[Building Documentation]
+. link:wiki/building-documentation[Building Documentation]
 
 
 
