@@ -4,7 +4,7 @@
 
 testing
 
-include::suma-ia-review-information-plan.adoc[tag=info-plan]
+include::suma-ia-review-information-plan.adoc[Information Architecture]
 
 <<suma-ia-review-content-specification.asciidoc#content-specification, Content Specification>>
 
