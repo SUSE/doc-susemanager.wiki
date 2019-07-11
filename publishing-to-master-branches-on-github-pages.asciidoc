@@ -20,10 +20,13 @@ endif::[]
 
 We produce documentation sources for two additional endpoints using **Github Pages**.
 
+== How to Update Github Pages for Uyuni
+
 {productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
 
 link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
 
+== How to Update Github Pages for SUSE Manager
 
 {productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[SUSE Manager Docs]
 
