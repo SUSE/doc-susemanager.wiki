@@ -1,6 +1,6 @@
 = Information Architecture
 
-link:wiki/suma-ia-review-information-plan[Information Architecture]
+link:wiki/suma-ia-review-information-plan[Information Plan]
 
 link:wiki/suma-ia-review-content-specification[Content Specification]
 
