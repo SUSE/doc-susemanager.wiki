@@ -1,4 +1,4 @@
-[information-plan]
+// tag::info-plan[]
 = Information Plan
 
 [quote]

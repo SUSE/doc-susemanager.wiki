@@ -1,9 +1,9 @@
-[information-architecture-index]
 = Information Architecture
+:doctype: book
 
 testing
 
-<<suma-ia-review-information-plan.asciidoc#information-plan,Information Plan>>
+include::suma-ia-review-information-plan.adoc[tag=info-plan]
 
 <<suma-ia-review-content-specification.asciidoc#content-specification, Content Specification>>
 
