@@ -1,5 +1,6 @@
 = SUSE Manager Documentation Wiki
 
+
 == Introduction
 
 This is the official wiki for SUSE Manager documentation.
@@ -16,7 +17,7 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 .Rendered cross reference using the ID of the target section
 ====
-include::information-architecture-index.adoc[tag=info-base]
+include::_includes/information-architecture-index.adoc[tag=info-base]
 ====
 
 xref:information-architecture-index.adoc[Information Architecture Index]
