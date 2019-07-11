@@ -28,7 +28,7 @@ This is the official wiki for SUSE Manager documentation.
 
 Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for digging deeper. Have a look at the next section for guidance on **Our Toolchain**.
 
-* link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)]
+* link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)] __Update coming soon! July 11, 2019__
 
 * link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference[Asciidoc Syntax Quick Reference]
 
