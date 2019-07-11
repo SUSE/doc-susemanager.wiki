@@ -28,7 +28,7 @@ You can select common topics from the **Quicklinks in the sidebar** to the right
 
 == Want to Help?
 
-Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for digging deeper.
+Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for digging deeper. Have a look at the next section for guidance on **Configuring our Toolchain**.
 
 * link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)]
 
@@ -38,9 +38,11 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 * link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
 
+== Configuring Our Toolchain
 
+We use a combination of **Asciidoctor**, **Asciidoctor PDF**, and **Antora** the static site generator to publish and build our documentation. If you
 
-== Content Publishing Guides
+== Publishing Content
 
 Publish documentation to our end points.
 
@@ -52,7 +54,7 @@ Publish documentation to our end points.
 
 
 
-== Projects
+== Our Latest Projects
 
 * link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
 
