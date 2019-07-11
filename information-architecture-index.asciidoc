@@ -1,19 +1,12 @@
-// tag::info-base[]
 = Information Architecture
 
+link:https://github.com/SUSE/doc-susemanager/wiki/suma-ia-review-information-plan.adoc[Information Architecture]
 
-Hello world!
+link:https://github.com/SUSE/doc-susemanager/wiki/suma-ia-review-content-specification.asciidoc[Content Specification]
 
+link:https://github.com/SUSE/doc-susemanager/wiki/suma-ia-review-implementation.asciidoc[Implementation]
 
+link:https://github.com/SUSE/doc-susemanager/wiki/suma-ia-review-production.asciidoc[Production]
 
-<<suma-ia-review-information-plan.adoc,Information Architecture>>
+link:https://github.com/SUSE/doc-susemanager/wiki/suma-ia-review-evaluation.asciidoc[Evaluation]
 
-<<suma-ia-review-content-specification.asciidoc#content-specification, Content Specification>>
-
-<<suma-ia-review-implementation.asciidoc,Implementation>>
-
-<<suma-ia-review-production.asciidoc,Production>>
-
-<<suma-ia-review-evaluation.asciidoc,Evaluation>>
-
-// end::info-base[]
