@@ -40,6 +40,8 @@ Use the following guides to publish our documents for our various end points.
 
 We package our documentation in RPM format using OBS. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
 
+* link:wiki/configuring-obs-for-packaging[How to Configure OBS for Packing on Your Local Machine]
+
 * link:wiki/Docs-Package-Update[How to Update SUMA Packages on OBS]
 
 * link:wiki/Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]
@@ -47,7 +49,7 @@ We package our documentation in RPM format using OBS. You will need to have OBS 
 
 === Publishing to Enterprise Endpoints
 
-The following documents will walk you through publishing to our Enterprise endpoint. This process will change in the coming months.
+The following documents will walk you through publishing to our Enterprise endpoint.
 
 * link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
 
