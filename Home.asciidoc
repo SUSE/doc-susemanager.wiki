@@ -24,25 +24,28 @@ Browse topics from the Quicklink section below or the sidebar to the right.
 
 
 
-=== Documentation Process (IA - 2018 - 2019)
+== Projects
+
+=== Information Architecture Rework
+
+__2018 - 2019__
+
+link:wiki/information-architecture-index[Information Architecture Rework Index]
 
 
-link:wiki/information-architecture-index[Information Architecture Index]
 
-
-
-=== Content Publishing Guides
+== Content Publishing Guides
 
 Use the following guides to publish our documents for our various end points.
 
-==== Publishing to OBS (SUMA and Uyuni)
+=== Publishing to OBS (SUMA and Uyuni)
 
 We package our documentation in RPM format using OBS. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
 
 link:wiki/Docs-Package-Update[How to Update SUMA/Uyuni Packages on OBS]
 
 
-==== Publishing to (www.suse.com/documentation/suse-manager-4)
+=== Publishing to (www.suse.com/documentation/suse-manager-4)
 
 The following documents will walk you through publishing to our corporate endpoint. This process will change in the coming months.
 
@@ -58,7 +61,7 @@ link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Doc
 link:wiki/Publishing-Release-Notes[How to Publish Release Notes for YaST and SUSE Corporate Docs]
 
 
-==== Publishing to Github Pages (SUMA and Uyuni)
+=== Publishing to Github Pages (SUMA and Uyuni)
 
 We produce documentation sources for two additional endpoints using Github Pages.
 The first is our open source project {productname2} located at link:https://github.com/uyuni-project/uyuni-docs[Uyuni Project Docs].
@@ -70,12 +73,12 @@ link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github 
 
 
 
-=== SUSE Manager for Retail
+== SUSE Manager for Retail
 [SUSE Manager for Retail Documentation](SUSE-Manager-for-Retail-Documentation) - Background Information and TOC of the 'Getting Started with SUSE Manager for Retail' Guide
 
 
 
-==== SUSE Manager Information Architecture Overhaul
+=== SUSE Manager Information Architecture Overhaul
 [SUSE Manager IA Overhaul](SUSE-Manager-IA-Overhaul) - Planning and research for the IA project.
 
 
