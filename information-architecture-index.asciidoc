@@ -1,12 +1,12 @@
 [information-architecture]
 = Information Architecture
 
-<<SUMA-IA-Review---Information-Plan.asciidoc#information-plan,Information Plan>>
+<<suma-ia-review-information-plan.asciidoc#information-plan,Information Plan>>
 
-<<SUMA-IA-Review---Content-Specification.asciidoc#content-specification, Content Specification>>
+<<suma-ia-review-content-specification.asciidoc#content-specification, Content Specification>>
 
-<<SUMA-IA-Review---Implementation.asciidoc,Implementation>>
+<<suma-ia-review-implementation.asciidoc,Implementation>>
 
-<<SUMA-IA-Review---Production.asciidoc,Production>>
+<<suma-ia-review-production.asciidoc,Production>>
 
-<<SUMA-IA-Review---Evaluation.asciidoc,Evaluation>>
+<<suma-ia-review-evaluation.asciidoc,Evaluation>>
