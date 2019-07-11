@@ -57,6 +57,7 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 If you would like to help improve our documentation the following guides will get your development environment up and running:
 
+.Procedure: Setup and Configure
 . link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv]
 
 . link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF Gems]
