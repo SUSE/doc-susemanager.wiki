@@ -2,7 +2,7 @@
 = Information Architecture
 
 
-testing
+testing testing
 
 <<suma-ia-review-information-plan.adoc,Information Architecture>>
 
