@@ -18,11 +18,9 @@ endif::[]
 
 
 
-== Introduction
+== Welcome!
 
 This is the official wiki for SUSE Manager documentation.
-
-You can select common topics from the **Quicklinks in the sidebar** to the right.
 
 
 
