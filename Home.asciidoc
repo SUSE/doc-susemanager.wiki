@@ -70,7 +70,7 @@ Want to help improve our documentation? The following guides will get your devel
 
 === Having Trouble?
 
-link:wiki/troubleshooting-common-errors[Troubleshooting Common Errors]
+* link:wiki/troubleshooting-common-errors[Troubleshooting Common Errors]
 
 
 
