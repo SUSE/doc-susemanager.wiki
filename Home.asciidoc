@@ -80,9 +80,9 @@ Publish documentation to our end points.
 
 * link:wiki/publishing-to-obs[Publishing to OBS]
 
-* link:wiki/publishing-to-enterprise-endpoints[Publishing to Enterprise Endpoints]
+* link:wiki/publishing-to-enterprise-endpoints[Publishing Enterprise Documentation]
 
-* link:wiki/publishing-to-master-branches-on-github-pages[Publishing to Master Branches on Github Pages]
+* link:wiki/publishing-to-master-branches-on-github-pages[Publishing on Github Pages]
 
 
 
