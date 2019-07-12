@@ -1,5 +1,11 @@
 [Home](home) 
 
+**Setup The Toolchain**    
+1. [Setup Ruby and rbenv](setup-ruby-and-rbenv)    
+2. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)        
+3. [Setup Docker for Antora](setup-docker-for-antora)    
+4. [How to Build Docs](building-documentation)    
+
 **How to Publish**  
 [Publishing Product Docs](Docs-Package-Update)  
 [Publishing Online Docs](Online-Documentation-Update)  
@@ -22,4 +28,3 @@
 [Daps Github](https://github.com/openSUSE/daps)  
 [Daps Official Site](https://opensuse.github.io/daps/)  
 [openSUSE XSLT Stylesheets](https://github.com/openSUSE/suse-xsl)  
- 
