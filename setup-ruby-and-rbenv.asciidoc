@@ -17,7 +17,8 @@ These requirements should be the same for most versions of OpenSUSE. If you come
 . Install rbenv build prerequisites:
 +
 ----
-sudo zypper install automake gdbm-devel libyaml-devel ncurses-devel readline-devel zlib-devel git
+sudo zypper install automake gdbm-devel libyaml-devel \
+ncurses-devel readline-devel zlib-devel git
 ----
 
 . Once the prerequisites have finished installing open a terminal (You should be in your home directory). Clone the *rbenv* git repository:
