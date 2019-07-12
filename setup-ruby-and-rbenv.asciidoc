@@ -28,6 +28,7 @@ This setup guide has been tested on __OpenSUSE Leap versions *15.1* and *15.0*._
 These requirements should be the same for most versions of OpenSUSE. If you come across any bugs please report them as a github issue at: link:https://github.com/SUSE/doc-susemanager/issues[doc-susemanager Issues]
 ====
 
+.**Procedure: Installing rbenv**
 . Install rbenv build prerequisites:
 +
 ----
@@ -117,7 +118,7 @@ See `rbenv help <command>' for information on a specific command.
 For full documentation, see: https://github.com/rbenv/rbenv#readme
 ----
 
-At this point, you have both rbenv and ruby-build installed. Let's install Ruby next.
+At this point, you have both rbenv and ruby-build successfully installed. Let's install Ruby next.
 
 == Installing a Ruby Version
 
