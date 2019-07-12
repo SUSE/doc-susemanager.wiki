@@ -31,6 +31,7 @@ These requirements should be the same for most versions of OpenSUSE. If you come
 .**Procedure: Installing rbenv**
 . Install rbenv build prerequisites:
 +
+
 ----
 sudo zypper install automake gdbm-devel libyaml-devel sqlite3-devel \
 ncurses-devel readline-devel zlib-devel git gcc libopenssl-devel
@@ -38,36 +39,43 @@ ncurses-devel readline-devel zlib-devel git gcc libopenssl-devel
 
 . Once the prerequisites have finished installing open a terminal (You should be in your home directory). Clone the *rbenv* git repository:
 +
+
 ----
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 ----
 
 . Next, add `~/.rbenv/bin` to your *$PATH* so that you can use the __rbenv command line utility__. Do this by altering your `~/.bashrc file` so that it affects future login sessions:
 +
+
 ----
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 ----
 
 . Then add the command `eval "$(rbenv init -)"` to your `~/.bashrc` file so rbenv loads automatically:
 +
+
 ----
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 ----
 
 . Next, apply the changes you made to your `~/.bashrc` file to your current shell session:
 +
+
 ----
 source ~/.bashrc
 ----
 
 . *Verify* that rbenv is set up properly by using the **type command**, which will display more information about the rbenv command:
 +
+
 ----
 type rbenv
 ----
 +
+
 You terminal window will display the following:
 +
+
 ----
 rbenv is a function
 rbenv ()
@@ -90,12 +98,14 @@ rbenv ()
 
 . Next, install the ruby-build, plugin. This plugin adds the **rbenv install** command, which simplifies the installation process for new versions of Ruby:
 +
+
 ----
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 ----
 
 . Test that your installation is successful by typing `rbenv` on the command line. You should see the following output:
 +
+
 ----
 guides@linux-059r:~> rbenv
 rbenv 1.1.2-2-g4e92322
@@ -125,6 +135,7 @@ At this point, you have both rbenv and ruby-build successfully installed. Let's 
 With the ruby-build plugin now installed, you can install multiple and any versions of Ruby you may need through a simple command.
 
 . First, let's list all the available versions of Ruby:
++
 
 ----
 rbenv install -l
@@ -132,6 +143,38 @@ rbenv install -l
 
 . The output of that command should be a long list of versions that you can choose to install. Scroll to the top or pipe the command through less to see a page at a time `rbenv install -l | less`.
 
-. For our purposes we need to install **Ruby 2.6.3** __the latest stable version__.
+. For our purposes we need to install **Ruby 2.6.3** __the latest stable version__:
++
 
+----
+rbenv install 2.6.3
+----
 
+. To set this specific version of ruby as your *global* version run the following command:
++
+
+----
+rbenv global 2.6.3
+----
+
+. Verify that Ruby was properly installed by checking its version number:
++
+
+----
+ruby -v
+----
++
+
+If you installed version *2.6.3* of Ruby, your output to the above command should look something like this:
++
+
+----
+guides@linux-059r:~> ruby -v
+ruby 2.6.3p62 (2019-04-16 revision 67580) [x86_64-linux]
+----
+
+To install and use a different version of Ruby, run the rbenv commands with a different version number, as in `rbenv install 2.5.0` and `rbenv global 2.5.0`.
+
+You now have at least one version of Ruby installed and have set your default Ruby version. Next, we will set up **asciidoctor** and **asciidoctor-pdf**.
+
+Continue to link:install-asciidoctor-and-asciidoctor-pdf[Install Asciidoctor and Asciidoctor PDF]
