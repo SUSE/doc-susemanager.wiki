@@ -73,3 +73,4 @@ You should see something similar to the following output:
 image::images/docker-pull.png[]
 
 
+Now that Docker and Antora are setup lets get to link:building-documentation[building the docs]!

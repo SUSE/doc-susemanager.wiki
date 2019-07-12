@@ -28,6 +28,8 @@ This is the official wiki for SUSE Manager documentation.
 
 __A development update of this section is in progress! jcayouette July 11, 2019__
 
+
+
 === Introduction
 
 We use a combination of the following tools to publish and build our documentation:
@@ -71,6 +73,8 @@ Publish documentation to our end points.
 
 * link:wiki/publishing-to-master-branches-on-github-pages[Publishing on Github Pages]
 
+
+
 == Want to Help?
 
 Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for those interested in digging a little deeper.
@@ -84,15 +88,15 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 * link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
 
 
+
 == Latest Projects
 
 * link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
 * link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for uyuni/suma/susecom__
 
 
+
 == Resources
-
-
 
 * link:http://yaml.org/[YAML Documentation]
 
