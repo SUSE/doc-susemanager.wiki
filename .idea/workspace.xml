@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="" />
+    <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" afterDir="false" />
+    </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
     <ignored path="$PROJECT_DIR$/tmp/" />
@@ -38,23 +40,11 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/setup-ruby-and-rbenv.asciidoc">
+        <entry file="file://$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="1129">
-                <caret line="179" column="96" selection-start-line="179" selection-start-column="96" selection-end-line="179" selection-end-column="96" />
-              </first_editor>
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/troubleshooting-common-errors.asciidoc">
-          <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-            <state split_layout="SPLIT">
-              <first_editor>
-                <caret column="31" selection-start-column="31" selection-end-column="31" />
+              <first_editor relative-caret-position="612">
+                <caret line="32" column="106" lean-forward="true" selection-start-line="32" selection-start-column="106" selection-end-line="32" selection-end-column="106" />
               </first_editor>
               <second_editor />
             </state>
@@ -90,12 +80,12 @@
         <option value="$PROJECT_DIR$/publishing-to-master-branches-on-github-pages.asciidoc" />
         <option value="$PROJECT_DIR$/Docs-Package-Update-Uyuni.asciidoc" />
         <option value="$PROJECT_DIR$/setup-docker-for-antora.asciidoc" />
-        <option value="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" />
         <option value="$PROJECT_DIR$/building-for-the-first-time.asciidoc" />
         <option value="$PROJECT_DIR$/troubleshooting-common-errors.asciidoc" />
         <option value="$PROJECT_DIR$/publishing-to-obs.asciidoc" />
         <option value="$PROJECT_DIR$/Home.asciidoc" />
         <option value="$PROJECT_DIR$/setup-ruby-and-rbenv.asciidoc" />
+        <option value="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" />
       </list>
     </option>
   </component>
@@ -158,22 +148,23 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1562775318128</updated>
-      <workItem from="1562775319765" duration="27614000" />
+      <workItem from="1562775319765" duration="30324000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="27614000" />
+    <option name="totallyTimeSpent" value="30324000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
+    <editor active="true" />
     <layout>
       <window_info id="Favorites" side_tool="true" />
-      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.15937997" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.15937997" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info anchor="bottom" id="Docker" show_stripe_button="false" />
       <window_info anchor="bottom" id="Version Control" />
-      <window_info active="true" anchor="bottom" id="Terminal" visible="true" weight="0.12605043" />
+      <window_info anchor="bottom" id="Terminal" visible="true" weight="0.12605043" />
       <window_info anchor="bottom" id="Event Log" side_tool="true" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" />
@@ -420,16 +411,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="72">
-            <caret line="3" lean-forward="true" selection-start-line="3" selection-end-line="3" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/building-documentation.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
@@ -460,6 +441,16 @@
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/setup-ruby-and-rbenv.asciidoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="1075">
+            <caret line="180" lean-forward="true" selection-start-line="180" selection-end-line="180" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
     <entry file="file://$PROJECT_DIR$/Home.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
@@ -470,11 +461,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/setup-ruby-and-rbenv.asciidoc">
+    <entry file="file://$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="1129">
-            <caret line="179" column="96" selection-start-line="179" selection-start-column="96" selection-end-line="179" selection-end-column="96" />
+          <first_editor relative-caret-position="612">
+            <caret line="32" column="106" lean-forward="true" selection-start-line="32" selection-start-column="106" selection-end-line="32" selection-end-column="106" />
           </first_editor>
           <second_editor />
         </state>

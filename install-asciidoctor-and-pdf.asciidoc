@@ -1,3 +1,40 @@
 = Install Asciidoctor and Asciidoctor PDF Gems
 
 This guide will help you install the gems required to build documents from *adoc* sources in a local environment via *asciidoctor* or to build PDF documents from local sources via the *asciidoctor-pdf* gem.
+
+.**Installing Asciidoctor and Asciidoctor PDF Gems**
+
+Now that you have rbenv configured and ruby you can install **asciidoctor** and **asciidoctor-pdf** with the follow commands. __we have included a few support packages for various syntax highlighting options__:
+
+
+.Asciidoctor, Asciidoctor PDF and Support Files
+. Install Asciidoctor:
++
+
+----
+gem install asciidoctor
+----
++
+
+. Install Asciidoctor PDF:
++
+
+----
+gem install asciidoctor-pdf -v 1.5.0.alpha.18
+----
+
+. Install the support packages:
++
+
+----
+gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
+----
+
+Now that the primary build tools are installed lets setup link:setup-docker-for-antora[Docker for Antora].
+
+
+
+
+
+
+
