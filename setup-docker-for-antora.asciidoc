@@ -47,10 +47,7 @@ docker images
 The following output should be displayed in your terminal:
 +
 
-----
-~> docker images
-REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
-----
+image::images/docker-images.png[]
 
 Docker is now setup on your system.
 In the next section you will learn how to build documentation using our custom container.
@@ -73,11 +70,6 @@ docker images
 You should see the following output:
 +
 
-[small]
-----
-guides@linux-059r:~> docker images
-REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
-antora/antora       latest              1493c665c78f        6 months ago        87.4MB
-----
+image::images/docker-pull.png[]
 
 
