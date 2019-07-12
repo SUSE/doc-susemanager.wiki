@@ -44,7 +44,7 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 Want to help improve our documentation? The following guides will get your development environment up and running:
 
-.Procedure: Setup The Toolchain
+.**Procedure: Setup The Toolchain**
 . link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv]
 
 . link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF Gems]
