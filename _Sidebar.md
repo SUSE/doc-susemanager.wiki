@@ -4,7 +4,7 @@
 1. [Setup Ruby and rbenv](setup-ruby-and-rbenv)    
 2. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)        
 3. [Setup Docker for Antora](setup-docker-for-antora)    
-4. [How to Build Docs](building-documentation)    
+4. [Building the Docs](building-documentation)    
 
 **How to Publish**      
 [Publish to OBS](publishing-to-obs)    
