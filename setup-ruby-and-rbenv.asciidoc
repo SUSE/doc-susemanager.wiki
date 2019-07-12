@@ -32,8 +32,8 @@ These requirements should be the same for most versions of OpenSUSE. If you come
 . Install rbenv build prerequisites:
 +
 ----
-sudo zypper install automake gdbm-devel libyaml-devel \
-ncurses-devel readline-devel zlib-devel git
+sudo zypper install automake gdbm-devel libyaml-devel sqlite3-devel \
+ncurses-devel readline-devel zlib-devel git gcc libopenssl-devel
 ----
 
 . Once the prerequisites have finished installing open a terminal (You should be in your home directory). Clone the *rbenv* git repository:
@@ -120,6 +120,18 @@ For full documentation, see: https://github.com/rbenv/rbenv#readme
 
 At this point, you have both rbenv and ruby-build successfully installed. Let's install Ruby next.
 
-== Installing a Ruby Version
+== Installing a Ruby Version with ruby-build
+
+With the ruby-build plugin now installed, you can install multiple and any versions of Ruby you may need through a simple command.
+
+. First, let's list all the available versions of Ruby:
+
+----
+rbenv install -l
+----
+
+. The output of that command should be a long list of versions that you can choose to install. Scroll to the top or pipe the command through less to see a page at a time `rbenv install -l | less`.
+
+. For our purposes we need to install **Ruby 2.6.3** __the latest stable version__.
 
 
