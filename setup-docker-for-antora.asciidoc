@@ -73,7 +73,7 @@ docker images
 You should see the following output:
 +
 
-[source-autofit]
+[small]
 ----
 guides@linux-059r:~> docker images
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
