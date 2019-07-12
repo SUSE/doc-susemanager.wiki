@@ -18,7 +18,7 @@ endif::[]
 
 This guide will help you install the gems required to build documents from *adoc* sources in a local environment via *asciidoctor* or to build PDF documents from local sources via the *asciidoctor-pdf* gem.
 
-Now that you have link:setup-ruby-and-rbenv[rbenv configured and ruby] you can install **asciidoctor** and **asciidoctor-pdf**. __We have also included support packages for various syntax highlighting options__:
+Now that you have link:setup-ruby-and-rbenv[Ruby and rbev installed] you can proceed with installation of **asciidoctor** and **asciidoctor-pdf**. __We have also included support packages for various syntax highlighting options__:
 
 == Installing Asciidoctor Gem
 
