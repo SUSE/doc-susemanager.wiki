@@ -67,7 +67,7 @@ docker images
 ----
 +
 
-You should see the following output:
+You should see something similar to the following output:
 +
 
 image::images/docker-pull.png[]
