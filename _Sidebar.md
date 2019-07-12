@@ -6,12 +6,11 @@
 3. [Setup Docker for Antora](setup-docker-for-antora)    
 4. [How to Build Docs](building-documentation)    
 
-**How to Publish**  
-[Publishing Product Docs](Docs-Package-Update)  
-[Publishing Online Docs](Online-Documentation-Update)  
-[Publishing Online API](Publishing-API-Documentation-Online)  
-[Publishing Release Notes](Publishing-Release-Notes)   
-
+**How to Publish**      
+[Publishing to OBS](publishing-to-obs)    
+[Publishing Enterprise Documentation](publishing-to-enterprise-endpoints)    
+[Publishing on Github Pages](publishing-to-master-branches-on-github-pages)    
+   
 **Contribution via Asciidoc**    
 [Get Started with Asciidoc](asciidoc-getting-started)        
 [Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
