@@ -7,9 +7,9 @@
 4. [How to Build Docs](building-documentation)    
 
 **How to Publish**      
-[Publishing to OBS](publishing-to-obs)    
-[Publishing Enterprise Documentation](publishing-to-enterprise-endpoints)    
-[Publishing on Github Pages](publishing-to-master-branches-on-github-pages)    
+[Publish to OBS](publishing-to-obs)    
+[Publish Enterprise Docs](publishing-to-enterprise-endpoints)    
+[Publishing to Github Pages](publishing-to-master-branches-on-github-pages)    
    
 **Contribution via Asciidoc**    
 [Get Started with Asciidoc](asciidoc-getting-started)        
