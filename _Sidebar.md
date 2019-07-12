@@ -18,7 +18,7 @@
 [Algolia Search Documentation](https://www.algolia.com/doc/)    
 
 
-**Doc Tools**    
+**SUSE Doc Tools**    
 [Daps Github](https://github.com/openSUSE/daps)  
 [Daps Official Site](https://opensuse.github.io/daps/)  
 [openSUSE XSLT Stylesheets](https://github.com/openSUSE/suse-xsl)  
