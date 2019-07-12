@@ -7,7 +7,7 @@ This guide will help you install the gems required to build documents from *adoc
 Now that you have rbenv configured and ruby you can install **asciidoctor** and **asciidoctor-pdf** with the follow commands. __we have included a few support packages for various syntax highlighting options__:
 
 
-.**Procedure: Install Asciidoctor, Asciidoctor PDF and Support Files**
+.**Procedure: Install Asciidoctor, Asciidoctor PDF and Support Packages**
 . Install Asciidoctor:
 +
 
