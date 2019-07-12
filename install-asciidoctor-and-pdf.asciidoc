@@ -2,7 +2,7 @@
 
 This guide will help you install the gems required to build documents from *adoc* sources in a local environment via *asciidoctor* or to build PDF documents from local sources via the *asciidoctor-pdf* gem.
 
-.**Installing Asciidoctor and Asciidoctor PDF Gems**
+== Installing Asciidoctor and Asciidoctor PDF Gems
 
 Now that you have rbenv configured and ruby you can install **asciidoctor** and **asciidoctor-pdf** with the follow commands. __we have included a few support packages for various syntax highlighting options__:
 
