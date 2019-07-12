@@ -11,13 +11,18 @@
 [Publish Enterprise Docs](publishing-to-enterprise-endpoints)    
 [Publishing to Github Pages](publishing-to-master-branches-on-github-pages)    
    
-**Contribution via Asciidoc**    
+**Want to Help?**    
 [Get Started with Asciidoc](asciidoc-getting-started)        
 [Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
 [Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)        
 [Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
+
+
+**Latest Projects**    
+[IA Rework](information-architecture-index)    
+[Setup Algolia Search](https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora)    
    
-**Tech Stack Guides**    
+**Resources**    
 [YAML Documentation](http://yaml.org/)     
 [TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)    
 [Algolia Search Documentation](https://www.algolia.com/doc/)    
