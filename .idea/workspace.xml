@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/Home.asciidoc" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
@@ -27,24 +27,24 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="false">
+      <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/Home.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="18">
-                <caret line="1" selection-start-line="1" selection-end-line="16" selection-end-column="11" />
+              <first_editor relative-caret-position="846">
+                <caret line="75" column="153" selection-start-line="75" selection-start-column="153" selection-end-line="75" selection-end-column="153" />
               </first_editor>
               <second_editor />
             </state>
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="378">
-                <caret line="20" column="43" selection-start-line="20" selection-start-column="43" selection-end-line="20" selection-end-column="43" />
+              <first_editor relative-caret-position="396">
+                <caret line="20" column="145" selection-start-line="20" selection-start-column="145" selection-end-line="20" selection-end-column="145" />
               </first_editor>
               <second_editor />
             </state>
@@ -83,9 +83,9 @@
         <option value="$PROJECT_DIR$/building-for-the-first-time.asciidoc" />
         <option value="$PROJECT_DIR$/troubleshooting-common-errors.asciidoc" />
         <option value="$PROJECT_DIR$/publishing-to-obs.asciidoc" />
-        <option value="$PROJECT_DIR$/Home.asciidoc" />
         <option value="$PROJECT_DIR$/setup-ruby-and-rbenv.asciidoc" />
         <option value="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" />
+        <option value="$PROJECT_DIR$/Home.asciidoc" />
       </list>
     </option>
   </component>
@@ -148,12 +148,12 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1562775318128</updated>
-      <workItem from="1562775319765" duration="30771000" />
+      <workItem from="1562775319765" duration="31043000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="30771000" />
+    <option name="totallyTimeSpent" value="31043000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -451,21 +451,21 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Home.asciidoc">
+    <entry file="file://$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="18">
-            <caret line="1" selection-start-line="1" selection-end-line="16" selection-end-column="11" />
+          <first_editor relative-caret-position="396">
+            <caret line="20" column="145" selection-start-line="20" selection-start-column="145" selection-end-line="20" selection-end-column="145" />
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc">
+    <entry file="file://$PROJECT_DIR$/Home.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="378">
-            <caret line="20" column="43" selection-start-line="20" selection-start-column="43" selection-end-line="20" selection-end-column="43" />
+          <first_editor relative-caret-position="846">
+            <caret line="75" column="153" selection-start-line="75" selection-start-column="153" selection-end-line="75" selection-end-column="153" />
           </first_editor>
           <second_editor />
         </state>
