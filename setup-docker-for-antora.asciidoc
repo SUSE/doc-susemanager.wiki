@@ -57,7 +57,7 @@ In the next section you will learn how to build documentation using our custom c
 . To pull in the latest *Antora* image enter the following into your terminal:
 +
 ----
-docker pull antora/antora
+docker pull antora/antora:latest
 ----
 
 . Check that you have the image:
