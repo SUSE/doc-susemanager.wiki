@@ -1,4 +1,20 @@
 = Install Asciidoctor and Asciidoctor PDF Gems
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+
 
 This guide will help you install the gems required to build documents from *adoc* sources in a local environment via *asciidoctor* or to build PDF documents from local sources via the *asciidoctor-pdf* gem.
 
