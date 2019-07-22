@@ -36,4 +36,4 @@ daps --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" \
 Then create a bug (Classification: Doc Tools, Product: Doc Production,
 Component: SUSE Manager) and ask to update
 suse.com/documentation/suse-manager-3 accordingly.  As an example, see
-https://bugzilla.suse.com/show_bug.cgi?id=976225 .
+https://bugzilla.suse.com/show_bug.cgi?id=1142365.
