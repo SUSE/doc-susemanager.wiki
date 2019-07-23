@@ -1,0 +1,72 @@
+= SUSE Manager and Uyuni Branding
+
+This project aims to cleanup the collection of UIs we have accumulated from our multiple outputs.
+This cleanup will reduce our maintenance efforts and limit the redundancy that was generated during development.
+
+The following two goals should be met:
+
+* A base default UI that works across all of our outputs (antora-default)
+
+* Supplemental UI configurations that can be called in our Antora site.yml files (Uyuni and SUMA) for each output
+
+
+.**Default Antora UI**
+* branding/default-ui/antora-default.zip
++
+Use the default Antora-ui for base configuration
+
+.**SUMA Supplemental UI Configurations**
+* branding/supplemental-ui/suma/**suma-susecom**
++
+Used for SUSE.com documentation (__Frozen and tagged doc release__)
+
+* branding/supplemental-ui/suma/**suma-product**
++
+Used for SUSE Manager WebUI with **Lunr.js enabled for local search**. (__Frozen and tagged doc release__)
+
+
+* branding/supplemental-ui/suma/**suma-github**
++
+Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head__)
+
+
+
+.**Uyuni Supplemental UI Configurations**
+* branding/supplimental-ui/uyuni/**uyuni-github**
++
+__Master branch uyuni-project published to gh-pages__
+
+* branding/supplemental-ui/uyuni/**uyuni-product**
++
+__Master branch uyuni-project published to Uyuni WebUI__
+
+
+.**Folder Structure as follows:**
+----
++ branding/                                 # Branding for Projects
+    |
+    + supplemental-ui/                      # Supplemental UI DIR
+    |               |
+    |               + uyuni/                # UYUNI UI Configs
+    |               |     |
+    |               |     uyuni-github/
+    |               |     uyuni-webui/
+    |               |
+    |               + suma/                 # SUMA UI Configs
+    |                     |
+    |                     suma-github/
+    |                     suma-webui/
+    |                     suma-susecom/
+    + default-ui/                           # Default Antora UI
+    |          |
+    |          antora-default.zip
+    |
+    + pdf-resources/                        # Asciidoctor-pdf Resources
+               |
+               + fonts/                     # Fonts Used for Building PDFs
+               + themes/
+                     + images/              # PDF Cover Images and Branding
+                     | suma-theme.yml       # SUMA Theme Config File
+                     | uyuni-theme.yml      # UYUNI Theme Config File
+                     | entities.adoc        # Entities Used by Ascidoctor-pdf (see: module/<BOOKNAME>/nav-* scroll down to pdf section)
+----
