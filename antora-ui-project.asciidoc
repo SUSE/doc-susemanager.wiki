@@ -5,33 +5,33 @@ This cleanup will reduce our maintenance efforts and limit the redundancy.
 
 == Branding Folder Structure
 ----
-+ branding/                              # Branding for Projects
++ branding/                             # Branding for Projects
     |
-    + supplemental-ui/                   # Supplemental UI DIR
-    |          |
-    |          + uyuni/                  # UYUNI UI Configs
-    |          |     |
-    |          |     uyuni-github/
-    |          |     uyuni-webui/
-    |          |
-    |          + suma/                   # SUMA UI Configs
-    |                |
-    |                suma-github/
-    |                suma-webui/
-    |                suma-susecom/
-    + default-ui/                        # Default Antora UI
-    |          |
-    |          antora-default.zip
+    + supplemental-ui/                  # Supplemental UI DIR
+    |         |
+    |         + uyuni/                  # UYUNI UI Configs
+    |         |     |
+    |         |     uyuni-github/
+    |         |     uyuni-webui/
+    |         |
+    |         + suma/                   # SUMA UI Configs
+    |               |
+    |               suma-github/
+    |               suma-webui/
+    |               suma-susecom/
+    + default-ui/                       # Default Antora UI
+    |         |
+    |         antora-default.zip
     |
-    + pdf-resources/                     # Asciidoctor-pdf Resources
-               |
-               + fonts/                  # Fonts Used for Building PDFs
-               + themes/
-                     + images/           # PDF Cover Images and Branding
-                     | suma-theme.yml    # SUMA Theme Config File
-                     | uyuni-theme.yml   # UYUNI Theme Config File
-                     | entities.adoc     # Entities Used by Ascidoctor-pdf
-                                         # module/<BOOKNAME>/nav-* (scroll to pdf block)
+    + pdf-resources/                    # Asciidoctor-pdf Resources
+              |
+              + fonts/                  # Fonts Used for Building PDFs
+              + themes/
+                    + images/           # PDF Cover Images and Branding
+                    | suma-theme.yml    # SUMA Theme Config File
+                    | uyuni-theme.yml   # UYUNI Theme Config File
+                    | entities.adoc     # Entities Used by Ascidoctor-pdf
+                                        # module/<BOOKNAME>/nav-* scroll to pdf block
 ----
 
 The following two goals should be met:
