@@ -58,19 +58,19 @@ Located at: `branding/default-ui/antora-default.zip`
 uyuni-github::
 Master branch uyuni-project published to gh-pages
 +
-`branding/supplimental-ui/uyuni/uyuni-github`
+Located at: `branding/supplimental-ui/uyuni/uyuni-github`
 
 uyuni-webui::
 Master branch uyuni-project published to Uyuni WebUI
 +
-`branding/supplemental-ui/uyuni/uyuni-webui`
+Located at: `branding/supplemental-ui/uyuni/uyuni-webui`
 
 == SUMA Supplemental UI Configurations
 
 suma-github::
 Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head__)
 +
-`branding/supplemental-ui/suma/suma-github`
+Located at: `branding/supplemental-ui/suma/suma-github`
 
 suma-webui::
 Used for SUSE Manager WebUI with **Lunr.js enabled for local search**. (__Frozen and tagged doc release__)
