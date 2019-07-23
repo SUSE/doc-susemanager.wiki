@@ -18,7 +18,8 @@
 [Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
 
 
-**Latest Projects**    
+**Latest Projects**
+[Branding Guide](antora-ui-project)    
 [IA Rework](information-architecture-index)    
 [Setup Algolia Search](https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora)    
    
