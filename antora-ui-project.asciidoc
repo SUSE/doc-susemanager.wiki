@@ -46,17 +46,17 @@ __Master branch uyuni-project published to Uyuni WebUI__
 + branding/                                 # Branding for Projects
     |
     + supplemental-ui/                      # Supplemental UI DIR
-    |               |
-    |               + uyuni/                # UYUNI UI Configs
-    |               |     |
-    |               |     uyuni-github/
-    |               |     uyuni-webui/
-    |               |
-    |               + suma/                 # SUMA UI Configs
-    |                     |
-    |                     suma-github/
-    |                     suma-webui/
-    |                     suma-susecom/
+    |          |
+    |          + uyuni/                     # UYUNI UI Configs
+    |          |     |
+    |          |     uyuni-github/
+    |          |     uyuni-webui/
+    |          |
+    |          + suma/                      # SUMA UI Configs
+    |                |
+    |                suma-github/
+    |                suma-webui/
+    |                suma-susecom/
     + default-ui/                           # Default Antora UI
     |          |
     |          antora-default.zip
@@ -68,5 +68,5 @@ __Master branch uyuni-project published to Uyuni WebUI__
                      + images/              # PDF Cover Images and Branding
                      | suma-theme.yml       # SUMA Theme Config File
                      | uyuni-theme.yml      # UYUNI Theme Config File
-                     | entities.adoc        # Entities Used by Ascidoctor-pdf (see: module/<BOOKNAME>/nav-* scroll down to pdf section)
+                     | entities.adoc        # Entities Used by Ascidoctor-pdf (module/<BOOKNAME>/nav-* scroll to pdf)
 ----
