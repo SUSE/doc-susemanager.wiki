@@ -38,7 +38,7 @@ The following two goals should be met:
 
 * A base default UI that works across all of our outputs (antora-default)
 
-* Supplemental UI configurations that can be called in our Antora site.yml files (Uyuni and SUMA) for each output
+* Supplemental UI configurations that can be called in our Antora **uyuni-site.yml** and **suma-site.yml** files for our endpoints
 
 
 
