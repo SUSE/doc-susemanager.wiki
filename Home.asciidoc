@@ -91,9 +91,10 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 
 == Latest Projects
 
+* link:wiki/antora-ui-project[Branding Guide - In progress July 23, 2019]
 * link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
 * link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for uyuni/suma/susecom__
-* link:wiki/antora-ui-project[Antora UI Organization]
+
 
 
 
