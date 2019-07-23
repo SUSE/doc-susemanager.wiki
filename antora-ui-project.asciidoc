@@ -30,7 +30,8 @@ This cleanup will reduce our maintenance efforts and limit the redundancy.
                      + images/              # PDF Cover Images and Branding
                      | suma-theme.yml       # SUMA Theme Config File
                      | uyuni-theme.yml      # UYUNI Theme Config File
-                     | entities.adoc        # Entities Used by Ascidoctor-pdf (module/<BOOKNAME>/nav-* scroll to pdf)
+                     | entities.adoc        # Entities Used by Ascidoctor-pdf
+                                            # module/<BOOKNAME>/nav-* (scroll to pdf block)
 ----
 
 The following two goals should be met:
