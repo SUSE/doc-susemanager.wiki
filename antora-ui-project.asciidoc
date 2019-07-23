@@ -73,7 +73,7 @@ Used for publishing the master branch of **doc-susemanager** published to gh-pag
 Located at: `branding/supplemental-ui/suma/suma-github`
 
 suma-webui::
-Used for SUSE Manager WebUI with **Lunr.js enabled for local search**. (__Frozen and tagged doc release__)
+Used for SUSE Manager WebUI with **lunr.js enabled for local search**. (__Frozen and tagged doc release__)
 +
 Located at: `branding/supplemental-ui/suma/suma-webui`
 
