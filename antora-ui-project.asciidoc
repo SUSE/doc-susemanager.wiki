@@ -1,47 +1,9 @@
 = SUSE Manager and Uyuni Branding
 
-This project aims to cleanup the collection of UIs we have accumulated from our multiple outputs.
-This cleanup will reduce our maintenance efforts and limit the redundancy that was generated during development.
+This project aims to cleanup the collection of UIs that accumulated during development of our outputs.
+This cleanup will reduce our maintenance efforts and limit the redundancy.
 
-The following two goals should be met:
-
-* A base default UI that works across all of our outputs (antora-default)
-
-* Supplemental UI configurations that can be called in our Antora site.yml files (Uyuni and SUMA) for each output
-
-
-.**Default Antora UI**
-* branding/default-ui/antora-default.zip
-+
-Use the default Antora-ui for base configuration
-
-.**SUMA Supplemental UI Configurations**
-* branding/supplemental-ui/suma/**suma-susecom**
-+
-Used for SUSE.com documentation (__Frozen and tagged doc release__)
-
-* branding/supplemental-ui/suma/**suma-product**
-+
-Used for SUSE Manager WebUI with **Lunr.js enabled for local search**. (__Frozen and tagged doc release__)
-
-
-* branding/supplemental-ui/suma/**suma-github**
-+
-Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head__)
-
-
-
-.**Uyuni Supplemental UI Configurations**
-* branding/supplimental-ui/uyuni/**uyuni-github**
-+
-__Master branch uyuni-project published to gh-pages__
-
-* branding/supplemental-ui/uyuni/**uyuni-product**
-+
-__Master branch uyuni-project published to Uyuni WebUI__
-
-
-.**Folder Structure as follows:**
+== Branding Folder Structure
 ----
 + branding/                                 # Branding for Projects
     |
@@ -70,3 +32,65 @@ __Master branch uyuni-project published to Uyuni WebUI__
                      | uyuni-theme.yml      # UYUNI Theme Config File
                      | entities.adoc        # Entities Used by Ascidoctor-pdf (module/<BOOKNAME>/nav-* scroll to pdf)
 ----
+
+The following two goals should be met:
+
+* A base default UI that works across all of our outputs (antora-default)
+
+* Supplemental UI configurations that can be called in our Antora site.yml files (Uyuni and SUMA) for each output
+
+
+
+== Default Antora UI
+
+
+
+antora-default::
+Use the default Antora-ui for base configuration
++
+Located at: `branding/default-ui/antora-default.zip`
+
+
+
+== Uyuni Supplemental UI Configurations
+
+uyuni-github::
+Master branch uyuni-project published to gh-pages
++
+`branding/supplimental-ui/uyuni/uyuni-github`
+
+uyuni-webui::
+Master branch uyuni-project published to Uyuni WebUI
++
+`branding/supplemental-ui/uyuni/uyuni-webui`
+
+== SUMA Supplemental UI Configurations
+
+suma-github::
+Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head__)
++
+`branding/supplemental-ui/suma/suma-github`
+
+suma-webui::
+Used for SUSE Manager WebUI with **Lunr.js enabled for local search**. (__Frozen and tagged doc release__)
++
+Located at: `branding/supplemental-ui/suma/suma-webui`
+
+suma-susecom::
+Used for SUSE.com documentation (__Frozen and tagged doc release__)
++
+Located at: `branding/supplemental-ui/suma/suma-susecom`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
