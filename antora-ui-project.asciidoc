@@ -31,7 +31,7 @@ This cleanup will reduce our maintenance efforts and limit the redundancy.
                     | suma-theme.yml    # SUMA Theme Config File
                     | uyuni-theme.yml   # UYUNI Theme Config File
                     | entities.adoc     # Entities Used by Ascidoctor-pdf
-                                        # module/<BOOKNAME>/nav-* scroll to pdf block
+                                        # module/<BOOKNAME>/nav-* (pdf block)
 ----
 
 The following two goals should be met:
