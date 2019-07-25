@@ -94,10 +94,10 @@ UYUNI user interface configurations these include:
  * `uyuni-webui/` Master branch uyuni-project published to Uyuni WebUI
  * `uyuni-depreciated/` Master branch uyuni-project published to gh-pages will be depreciated in favor of the new UI. **should be used until landing page update**
 
-.uyuni-default.zip (based on antora-default ui) with uyuni-depreciated supplemental files
+Using **uyuni-default.zip** (based on the antora-default ui) with **uyuni-depreciated** supplemental files should provide you with the following theme:
+
+.Expected Output for Uyuni Branding
 image::uyuni-default.png[]
-
-
 
 
 
@@ -119,6 +119,12 @@ For example:::
 # Specify the supplemental UI here
 supplemental_files: ./branding/supplemental-ui/suma/suma-webui
 ----
+
+
+Using **suma-susecom.zip** (based on the antora-default ui) with **suma-susecom** supplemental files will provide you with the following theme:
+
+.Expected Output for SUSE.com Branding
+image::susecom-branding.png[]
 
 Make the required changes for the production output **only in your suma-site.yml or uyuni-site.yml** file then push to master. Antora will build off the remote repository and create a sitemap.xml file for our search.
 
