@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/images/uyuni-default.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/antora-ui-project.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/antora-ui-project.asciidoc" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
@@ -32,8 +31,8 @@
         <entry file="file://$PROJECT_DIR$/antora-ui-project.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="522">
-                <caret line="92" column="162" lean-forward="true" selection-start-line="92" selection-start-column="162" selection-end-line="92" selection-end-column="162" />
+              <first_editor relative-caret-position="666">
+                <caret line="110" column="155" selection-start-line="110" selection-start-column="155" selection-end-line="110" selection-end-column="155" />
               </first_editor>
               <second_editor />
             </state>
@@ -174,12 +173,12 @@
       <workItem from="1562775319765" duration="37210000" />
       <workItem from="1563780632501" duration="599000" />
       <workItem from="1563813294072" duration="599000" />
-      <workItem from="1563904254077" duration="11648000" />
+      <workItem from="1563904254077" duration="12104000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="50056000" />
+    <option name="totallyTimeSpent" value="50512000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -488,8 +487,8 @@
     <entry file="file://$PROJECT_DIR$/antora-ui-project.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="522">
-            <caret line="92" column="162" lean-forward="true" selection-start-line="92" selection-start-column="162" selection-end-line="92" selection-end-column="162" />
+          <first_editor relative-caret-position="666">
+            <caret line="110" column="155" selection-start-line="110" selection-start-column="155" selection-end-line="110" selection-end-column="155" />
           </first_editor>
           <second_editor />
         </state>

@@ -108,7 +108,7 @@ You need to specify a SUMA user interface Configuration **value** before buildin
 
 available configurations:
 
-* `suma-github/` Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head__)
+* `suma-github/` Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head with draft watermark__)
 * `suma-webui/` Used for SUSE Manager WebUI with **lunr.js enabled for local search**. (__Frozen and tagged doc release__)
 * `suma-susecom/` Used for SUSE.com documentation (__Frozen and tagged doc release__)
 
