@@ -34,11 +34,11 @@ Branding contains all files and configurations for our documentation outputs.
 branding/default-ui/::
 Default base Antora user interface. Use one of the following depending on your end point:
 
-branding/default-ui/suma/:::
+suma/:::
 * suma-susecom.zip
 * suma-product.zip
 
-branding/default-ui/uyuni/:::
+uyuni/:::
 * uyuni-default.zip
 * uyuni-primary.zip
 
@@ -61,20 +61,20 @@ ui:
 branding/pdf/::
 Asciidoctor-pdf theme resources. This directory contains the configurations for our pdf outputs.
 
-branding/pdf/entities.adoc:::
+entities.adoc:::
 SUSE entities used by Ascidoctor-pdf during the build process.
 
-branding/pdf/fonts/:::
+fonts/:::
 Fonts Used when building PDF's. Fonts are specified in our **theme.yml** files along with other block specific settings.
 
-branding/pdf/themes/:::
+themes/:::
 
 * **suma-theme.yml** __SUMA PDF theme configuration file__
 * **suma-draft-theme.yml** __SUMA draft PDF theme configuration file__
 * **uyuni-theme.yml** __UYUNI PDF theme configuration file__
 * **uyuni-draft-theme.yml** __UYUNI draft PDF theme configuration file__
 
-branding/pdf/images/:::
+images/:::
 PDF cover images and logos for branding.
 
 
@@ -82,16 +82,20 @@ PDF cover images and logos for branding.
 branding/supplemental-ui/::
 Contains user interface configurations for our various antora outputs.
 
-=== Uyuni Supplemental UI Configuration
-branding/supplemental/uyuni/::
+
+
+==== Uyuni Supplemental UI Configuration
+uyuni/::
 UYUNI user interface configurations these include:
 
  * `uyuni-github/` Master branch uyuni-project published to gh-pages
  * `uyuni-webui/` Master branch uyuni-project published to Uyuni WebUI
 
-=== SUMA Supplemental UI Configuration
 
-branding/supplemental/suma/::
+
+==== SUMA Supplemental UI Configuration
+
+suma/::
 You need to specify a SUMA user interface Configuration **value** before building in **suma-site.yml** under the **supplemental_files** key.
 
 available configurations:
