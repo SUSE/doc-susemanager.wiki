@@ -7,7 +7,7 @@
 :experimental: true
 
 This project aims to cleanup the collection of UIs that accumulated during development of our outputs.
-This cleanup will reduce our maintenance efforts and limit the redundancy.
+This cleanup will reduce our maintenance efforts and remove redundancy.
 
 Disclaimer:: This is a work in progress. Theoretically you should see this move from pure chaos to a thing of beauty.
 
