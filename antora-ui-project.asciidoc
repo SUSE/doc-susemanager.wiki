@@ -88,7 +88,8 @@ Contains user interface configurations for our various antora outputs.
 
 ==== Uyuni Supplemental UI Configuration
 uyuni/::
-UYUNI user interface configurations these include:
+You need to specify a Uyuni user interface Configuration **value** before building in **uyuni-site.yml** under the **supplemental_files** key.
+The following Uyuni user interface configurations are available:
 
  * `uyuni-github/` Master branch uyuni-project published to gh-pages
  * `uyuni-webui/` Master branch uyuni-project published to Uyuni WebUI
@@ -107,8 +108,7 @@ supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-depreciated
 
 suma/::
 You need to specify a SUMA user interface Configuration **value** before building in **suma-site.yml** under the **supplemental_files** key.
-
-available configurations:
+The following SUMA user interface configurations are available:
 
 * `suma-github/` Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head with draft watermark__)
 * `suma-webui/` Used for SUSE Manager WebUI with **lunr.js enabled for local search**. (__Frozen and tagged doc release__)
