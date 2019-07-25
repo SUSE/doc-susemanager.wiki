@@ -32,7 +32,7 @@ Branding contains all files and configurations for our documentation outputs.
 === Default Antora UI
 
 branding/default-ui/::
-Default base Antora user interface. Use one of the following depending on your end point:
+Default base Antora user interface. Use one of the following depending on your end point in **suma-site.yml** for SUSE Manager or in **uyuni-site.yml** for Uyuni:
 
 suma/:::
 * suma-susecom.zip
