@@ -6,8 +6,7 @@ This project aims to cleanup the collection of UIs that accumulated during devel
 This cleanup will reduce our maintenance efforts and limit the redundancy.
 
 
-The following diagram represents the current structure.
-
+.**The current Directory Structure**
 image::branding-dirs.png[]
 
 == Branding Folder Structure
