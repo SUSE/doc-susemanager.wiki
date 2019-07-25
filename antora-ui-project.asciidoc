@@ -1,38 +1,69 @@
 = SUSE Manager and Uyuni Branding
+:toc:
+:imagesdir: images
 
 This project aims to cleanup the collection of UIs that accumulated during development of our outputs.
 This cleanup will reduce our maintenance efforts and limit the redundancy.
 
+
+The following diagram represents the current structure.
+
+image::branding-dirs.png[]
+
 == Branding Folder Structure
-----
-+ branding/                             # Branding for Projects
-    |
-    + supplemental-ui/                  # Supplemental UI DIR
-    |         |
-    |         + uyuni/                  # UYUNI UI Configs
-    |         |     |
-    |         |     uyuni-github/
-    |         |     uyuni-webui/
-    |         |
-    |         + suma/                   # SUMA UI Configs
-    |               |
-    |               suma-github/
-    |               suma-webui/
-    |               suma-susecom/
-    + default-ui/                       # Default Antora UI
-    |         |
-    |         antora-default.zip
-    |
-    + pdf-resources/                    # Asciidoctor-pdf Resources
-              |
-              + fonts/                  # Fonts Used for Building PDFs
-              + themes/
-                    + images/           # PDF Cover Images and Branding
-                    | suma-theme.yml    # SUMA Theme Config File
-                    | uyuni-theme.yml   # UYUNI Theme Config File
-                    | entities.adoc     # Entities Used by Ascidoctor-pdf
-                                        # module/<BOOKNAME>/nav-* (pdf block)
-----
+
+branding/::
+Branding contains all files and configurations for our documentation outputs.
+
+default-ui/:::
+Default base Antora user interface. Use one of the following depending on your end point:
+
+suma/::::
+* suma-susecom.zip
+* suma-product.zip
+
+uyuni/::::
+* uyuni-default.zip
+* uyuni-primary.zip
+
+pdf/:::
+Asciidoctor-pdf theme resources. This directory contains the configurations for our pdf outputs.
+
+entities.adoc::::
+SUSE entities used by Ascidoctor-pdf during the build process.
+
+fonts/::::
+Fonts Used when building PDF's. Fonts are specified in our **theme.yml** files along with other block specific settings.
+
+themes/::::
+
+* **suma-theme.yml** __SUMA PDF theme configuration file__
+* **suma-draft-theme.yml** __SUMA draft PDF theme configuration file__
+* **uyuni-theme.yml** __UYUNI PDF theme configuration file__
+* **uyuni-draft-theme.yml** __UYUNI draft PDF theme configuration file__
+
+images/::::
+PDF cover images and logos for branding.
+
+supplemenetal-ui/:::
+Contains user interface configurations for our various antora outputs.
++
+
+uyuni/::::
+UYUNI user interface configurations these include:
+ * `uyuni-github/`
+ * `uyuni-webui/`
++
+
+suma/::::
+SUMA user interface Configurations, these include:
+* `suma-github/`
+* `suma-webui/`
+* `suma-susecom/`
+
+
+
+== Goals
 
 The following two goals should be met:
 
