@@ -1,6 +1,10 @@
 = SUSE Manager and Uyuni Branding
 :toc:
 :imagesdir: images
+:linkattrs: true
+:sectlinks: true
+:icons: font
+:experimental: true
 
 This project aims to cleanup the collection of UIs that accumulated during development of our outputs.
 This cleanup will reduce our maintenance efforts and limit the redundancy.
