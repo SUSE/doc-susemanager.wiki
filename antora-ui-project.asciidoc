@@ -56,7 +56,7 @@ ui:
 
 
 
-=== Asciidoctor PDF Branding
+=== PDF Branding
 
 branding/pdf/::
 Asciidoctor-pdf theme resources. This directory contains the configurations for our pdf outputs.
@@ -78,7 +78,7 @@ images/:::
 PDF cover images and logos for branding.
 
 
-=== Supplemental UI configurations
+=== Supplemental UI  Product Configurations
 branding/supplemental-ui/::
 Contains user interface configurations for our various antora outputs.
 
