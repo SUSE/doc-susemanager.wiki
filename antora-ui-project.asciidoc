@@ -90,6 +90,12 @@ UYUNI user interface configurations these include:
 
  * `uyuni-github/` Master branch uyuni-project published to gh-pages
  * `uyuni-webui/` Master branch uyuni-project published to Uyuni WebUI
+ * `uyuni-depreciated/` Master branch uyuni-project published to gh-pages will be depreciated in favor of the new UI. **should be used until landing page update**
+
+.uyuni-depreciated with uyuni-default.zip
+image::uyuni-default.png[]
+
+
 
 
 
