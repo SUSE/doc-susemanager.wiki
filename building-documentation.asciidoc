@@ -63,10 +63,12 @@ make antora-uyuni
 ----
 
 
-== Build All PDF Documents
+== Building PDF Documents
 
 
-== Building Single PDF Documents
+=== Building Single PDF Documents
+
+=== Building All PDF Documents
 
 
 
@@ -86,9 +88,9 @@ make antora-uyuni
 
 === Publishing to Github Pages (Develop Docs)
 
-==== Publishing SUMA gh-pages (Develop)
+==== Publishing SUMA gh-pages
 
-==== Publishing Uyuni gh-pages (Develop)
+==== Publishing Uyuni gh-pages
 
 
 

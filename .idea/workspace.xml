@@ -32,7 +32,7 @@
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="609">
-                <caret line="87" selection-start-line="87" selection-end-line="87" />
+                <caret line="76" lean-forward="true" selection-start-line="76" selection-end-line="76" />
               </first_editor>
               <second_editor />
             </state>
@@ -205,12 +205,12 @@
       <workItem from="1563813294072" duration="599000" />
       <workItem from="1563904254077" duration="23167000" />
       <workItem from="1565168382762" duration="599000" />
-      <workItem from="1565171895640" duration="8566000" />
+      <workItem from="1565171895640" duration="8701000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="70740000" />
+    <option name="totallyTimeSpent" value="70875000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -558,7 +558,7 @@
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="609">
-            <caret line="87" selection-start-line="87" selection-end-line="87" />
+            <caret line="76" lean-forward="true" selection-start-line="76" selection-end-line="76" />
           </first_editor>
           <second_editor />
         </state>
