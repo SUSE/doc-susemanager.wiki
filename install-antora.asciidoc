@@ -33,14 +33,14 @@ antora version
 
 == Install antora-site-generator-lunr
 
-This module is maintained by upstream __Dan Allen__ and __Guillaume Grossetie__. When you run **make antora-suma** this module builds a lunrjs index for use with search.
-
-To generate a search index you will need to install the lunr module it is called from our Makefile:
+When you run **make antora-suma** or **make antora-uyuni** this module builds a lunrjs index for use with search along side the static site that is generated.
 
 ----
 npm i -g antora-site-generator-lunr
 ----
 
+
+This module is maintained by upstream __Dan Allen__ and __Guillaume Grossetie__.
 For more information:
 
 * https://github.com/Mogztter/antora-site-generator-lunr
