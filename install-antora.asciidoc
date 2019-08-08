@@ -6,7 +6,7 @@ To generate and publish documentation sites with Antora, you need the Antora com
 
 Assumptions:
 
-* You’ve installed an active Node LTS release on your Linux, Windows, or macOS machine.
+* You’ve installed an active Node LTS release on your Linux, Windows, or macOS machine using NVM.
 
 On this page, you’ll learn:
 
