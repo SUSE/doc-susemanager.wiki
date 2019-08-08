@@ -1,0 +1,40 @@
+= Install Antora
+
+__Excerpts from Antora docs__
+
+To generate and publish documentation sites with Antora, you need the Antora command line interface (CLI) and an Antora site generator pipeline.
+
+Assumptions:
+
+* You’ve installed an active Node LTS release on your Linux, Windows, or macOS machine.
+
+On this page, you’ll learn:
+
+* How to install Antora globally. with the *-g* option. (recommended)
+
+* How to install the Antora CLI
+
+* How to install the site generator. (**You will install the antora-site-generator-lunr**) This generator will create a lunr.js index for use with search and generate the antora site simultaneously.
+
+
+== Install Antora globally using npm
+
+To install the Antora CLI and the default site generator packages globally, open a terminal and type:
+
+----
+npm i -g @antora/cli@2.0 @antora/site-generator-default@2.0
+----
+
+Verify the antora command is available on your PATH by running:
+
+----
+antora version
+----
+
+== Install antora-site-generator-lunr
+
+The default site generator was installed above. You want to generate a search index so you will need to install the lunr module:
+
+----
+npm i -g antora-site-generator-lunr
+----

@@ -42,20 +42,31 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 
 
-=== Setup the Toolchain
+=== Setup the Toolchain (Manual Method - Default)
 
 Want to help improve our documentation? The following guides will get your development environment up and running:
 
 .**Procedure: Setup The Toolchain**
-. link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv]
+. link:wiki/setup-ruby-and-rbenv[Setup Ruby and rbenv] - Easily manage your Ruby versions
 
-. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF Gems]
+. link:wiki/install-nvm[Install Node Version Manager] - Easily manage your node package versions. Useful for updates to antora.
 
-. link:wiki/setup-docker-for-antora[Setup Docker for Antora]
+. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF Gems] - Upstream gems for our adoc and pdf outputs.
+
+. link:wiki/install-antora[Install Antora the Static Site Generator] - Upstream  tool for generating our static HTML documentation pages.
+
+. link:wiki/install-antora-site-generator-lunr[Install the antora-site-generator-lunr Node Module] - This module is maintained by upstream Dan Allen and Guillaume Grossetie. When calling a for a new build this module builds a lunrjs index for use with search.
 
 . link:wiki/building-documentation[How to Build Docs]
 
+==== Alternative Method (Docker - Coming soon)
 
+You can skip the above installation path and use docker.
+This simplifies setup but this option will remain unavailable until lunrjs is integrated into the upstream docker containers. Coming soon! (I do not want to maintain containers.)
+For the docker installation you only need docker and the upstream **antora** and **asciidoctor** images pulled from docker hub.
+
+.**Procedure: Configuring Docker with Antora and Asciidoctor**
+. link:wiki/setup-docker-for-antora[Setup Docker for Antora]
 
 === Having Trouble?
 
