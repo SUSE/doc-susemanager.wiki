@@ -47,3 +47,5 @@ For more information:
 
 * https://github.com/Mogztter/antora-lunr
 
+
+Continue by installing link:install-asciidoctor-and-pdf[Asciidoctor and Asciidoctor PDF]
