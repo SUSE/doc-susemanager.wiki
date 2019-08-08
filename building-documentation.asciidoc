@@ -79,25 +79,24 @@ make antora-uyuni
 === Uyuni OBS Packages
 
 
+== Publishing Documentation
 
-== Publishing for documentation.suse.com (docserv)
-
-
-== Publishing SUMA gh-pages (Develop)
+=== Publishing for documentation.suse.com (docserv)
 
 
+=== Publishing to Github Pages (Develop Docs)
 
-== Publishing Uyuni gh-pages (Develop)
+==== Publishing SUMA gh-pages (Develop)
 
-
-
-== Publishing API
-
-
-=== SUMA API
+==== Publishing Uyuni gh-pages (Develop)
 
 
-=== Uyuni API
+
+=== Publishing API
+
+==== SUMA API
+
+==== Uyuni API
 
 
 
