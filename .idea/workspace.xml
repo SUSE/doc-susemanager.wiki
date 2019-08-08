@@ -3,6 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/Home.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/install-antora.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/install-antora.asciidoc" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
@@ -15,24 +16,24 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/Home.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="468">
-                <caret line="55" column="70" selection-start-line="55" selection-start-column="70" selection-end-line="55" selection-end-column="70" />
+              <first_editor relative-caret-position="684">
+                <caret line="67" selection-start-line="67" selection-end-line="67" />
               </first_editor>
               <second_editor />
             </state>
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="false">
+      <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/install-antora.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="756">
-                <caret line="40" lean-forward="true" selection-start-line="40" selection-end-line="40" />
+              <first_editor relative-caret-position="720">
+                <caret line="37" column="98" selection-start-line="37" selection-start-column="98" selection-end-line="37" selection-end-column="98" />
               </first_editor>
               <second_editor />
             </state>
@@ -124,8 +125,8 @@
         <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/antora-ui-project.asciidoc" />
         <option value="$PROJECT_DIR$/install-nvm.asciidoc" />
-        <option value="$PROJECT_DIR$/install-antora.asciidoc" />
         <option value="$PROJECT_DIR$/Home.asciidoc" />
+        <option value="$PROJECT_DIR$/install-antora.asciidoc" />
       </list>
     </option>
   </component>
@@ -199,12 +200,12 @@
       <workItem from="1563813294072" duration="599000" />
       <workItem from="1563904254077" duration="23167000" />
       <workItem from="1565168382762" duration="599000" />
-      <workItem from="1565171895640" duration="4817000" />
+      <workItem from="1565171895640" duration="5071000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="66991000" />
+    <option name="totallyTimeSpent" value="67245000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -538,21 +539,21 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/install-antora.asciidoc">
+    <entry file="file://$PROJECT_DIR$/Home.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="756">
-            <caret line="40" lean-forward="true" selection-start-line="40" selection-end-line="40" />
+          <first_editor relative-caret-position="684">
+            <caret line="67" selection-start-line="67" selection-end-line="67" />
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Home.asciidoc">
+    <entry file="file://$PROJECT_DIR$/install-antora.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="468">
-            <caret line="55" column="70" selection-start-line="55" selection-start-column="70" selection-end-line="55" selection-end-column="70" />
+          <first_editor relative-caret-position="720">
+            <caret line="37" column="98" selection-start-line="37" selection-start-column="98" selection-end-line="37" selection-end-column="98" />
           </first_editor>
           <second_editor />
         </state>
