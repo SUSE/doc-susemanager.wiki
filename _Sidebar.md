@@ -1,6 +1,6 @@
 [Home](home) 
 
-**Setup The Toolchain**    
+**Setup and Build**    
 1. [Setup rbenv and Ruby](setup-ruby-and-rbenv)    
 2. [Install nvm](install-nvm)
 3. [Install Antora](install-antora)

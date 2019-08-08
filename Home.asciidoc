@@ -42,7 +42,7 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 
 
-=== Setup the Toolchain (Manual Method - Default)
+=== Setup and Build (Manual Method - Default)
 
 Want to help improve our documentation? The following guides will get your development environment up and running:
 
@@ -67,7 +67,7 @@ Upstream gems for our adoc and pdf outputs.
 +
 How to build our docs, tips and some gotchas.
 
-=== Alternative Method (Docker - Coming soon)
+=== Setup and Build Alternative Method (Coming soon)
 
 You can skip the above installation path and use docker.
 This simplifies setup but this option will remain unavailable until lunrjs is integrated into the upstream docker containers. Coming soon! (I do not want to maintain containers.)
