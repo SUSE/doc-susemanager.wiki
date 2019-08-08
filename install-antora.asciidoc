@@ -4,11 +4,11 @@ __Excerpts from Antora docs__
 
 To generate and publish documentation sites with Antora, you need the Antora command line interface (CLI) and an Antora site generator pipeline.
 
-Assumptions:
+Assumptions::
 
 * You’ve installed an active Node LTS release on your Linux, Windows, or macOS machine using NVM.
 
-On this page, you’ll learn:
+On this page, you’ll learn::
 
 * How to install Antora globally. with the *-g* option. (recommended)
 
