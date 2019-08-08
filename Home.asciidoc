@@ -59,7 +59,7 @@ Want to help improve our documentation? The following guides will get your devel
 
 . link:wiki/building-documentation[How to Build Docs]
 
-==== Alternative Method (Docker - Coming soon)
+=== Alternative Method (Docker - Coming soon)
 
 You can skip the above installation path and use docker.
 This simplifies setup but this option will remain unavailable until lunrjs is integrated into the upstream docker containers. Coming soon! (I do not want to maintain containers.)
