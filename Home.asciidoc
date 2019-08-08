@@ -53,21 +53,23 @@ Easily manage your Ruby versions and gems with rbenv
 
 . link:wiki/install-nvm[Install NVM]
 +
-Easily manage your node package versions. Useful for updates to antora.
-
-. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor Gems]
-+
-Upstream gems for our adoc and pdf outputs.
+Easily manage your node package versions with the Node Version Manager.
 
 . link:wiki/install-antora[Install Antora]
 +
 Upstream  tool for generating our static HTML documentation pages.
+
+. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor Gems]
++
+Upstream gems for our adoc and pdf outputs.
 
 . link:wiki/install-antora-site-generator-lunr[Install the Lunr Module]
 +
 This module is maintained by upstream __Dan Allen__ and __Guillaume Grossetie__. When you run **make antora-suma** this module builds a lunrjs index for use with search.
 
 . link:wiki/building-documentation[How to Build Docs]
++
+How to build our docs, tips and some gotchas.
 
 === Alternative Method (Docker - Coming soon)
 
