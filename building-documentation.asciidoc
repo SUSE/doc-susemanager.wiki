@@ -1,2 +1,72 @@
 = Building Documentation
+Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+Assumptions::
+* You have followed the steps to setup our toolchain
+* You have cloned the doc-susemanager repository
+
+
+
+== Building SUSE Manager Documentation
+
+.**Procedure: Building SUMA Docs**
+. From your local git repo run the following command to see all available build options:
++
+
+----
+make help
+----
++
+
+image::make-help.png[]
+
+. To build the suma static HTML pages and PDF documents run:
++
+----
+make antora-suma
+----
+
+
+
+== Building Uyuni Documetnation
+
+.**Procedure: Building UYUNI Docs**
+. From your local git repo run the following command to see all available build options:
++
+
+----
+make help
+----
++
+
+image::make-help.png[]
+
+. To build the Uyuni static HTML pages and PDF documents run:
++
+----
+make antora-uyuni
+----
+
+
+
+== Building Single PDF Documents
+
+== Building OBS Packages
+
+
 
