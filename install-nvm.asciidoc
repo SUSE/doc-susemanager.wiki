@@ -7,10 +7,13 @@ To use Antora you will need Node. The easiest way to obtain the correct node ver
 To install or update NVM, you can use the install script using cURL or Wget:
 
 .**Using Curl**
-* `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
-
+----
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+----
 .**Using Wget**
-* `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
+----
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+----
 
 
 
