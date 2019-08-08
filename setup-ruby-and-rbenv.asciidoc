@@ -177,4 +177,4 @@ To install and use a different version of Ruby, run the rbenv commands with a di
 
 You now have at least one version of Ruby installed and have set your default Ruby version. Next, we will set up **asciidoctor** and **asciidoctor-pdf**.
 
-Continue to link:install-asciidoctor-and-pdf[Install Asciidoctor and Asciidoctor PDF]
+Continue to link:install-nvm[Install nvm]
