@@ -46,7 +46,7 @@ make antora-suma
 == Building Uyuni Documetnation
 
 .**Procedure: Building UYUNI Docs**
-. From your local git repo run the following command to see all available build options:
+. From your local git checkout run the following command to see all available build options:
 +
 
 ----
