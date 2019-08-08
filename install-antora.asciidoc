@@ -14,7 +14,7 @@ On this page, you’ll learn::
 
 * How to install the Antora CLI
 
-* How to install the site generator. (**You will install the antora-site-generator-lunr**) This generator will create a lunr.js index for use with search and generate the antora site simultaneously.
+* How to install the **antora-site-generator-lunr**. This generator will simultaneously create a lunr.js index for use with search and generate the HTML pages for our docs.
 
 
 == Install Antora globally using npm
