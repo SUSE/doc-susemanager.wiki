@@ -80,14 +80,14 @@ make antora-uyuni
 
 
 
-== Publishing for SUSE.com
+== Publishing for documentation.suse.com (docserv)
 
 
-== Publishing SUMA gh-pages
+== Publishing SUMA gh-pages (Develop)
 
 
 
-== Publishing Uyuni gh-pages
+== Publishing Uyuni gh-pages (Develop)
 
 
 
