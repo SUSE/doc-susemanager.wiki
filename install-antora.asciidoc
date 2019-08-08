@@ -1,4 +1,4 @@
-= Install Antora
+= Assumptions and Goals
 
 __Excerpts from Antora docs__
 
