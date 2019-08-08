@@ -46,7 +46,7 @@ gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
 ----
 
 
-Now that the primary build tools are installed and setup lets build the docs. link:building-documentation[Building the Docs!].
+Now that the primary build tools are installed and setup lets build the docs. link:building-documentation[Building the Docs!]
 
 
 
