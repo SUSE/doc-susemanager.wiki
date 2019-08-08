@@ -63,10 +63,43 @@ make antora-uyuni
 ----
 
 
+== Build All PDF Documents
+
 
 == Building Single PDF Documents
 
+
+
 == Building OBS Packages
+
+
+=== SUMA OBS Packages
+
+
+=== Uyuni OBS Packages
+
+
+
+== Publishing for SUSE.com
+
+
+== Publishing SUMA gh-pages
+
+
+
+== Publishing Uyuni gh-pages
+
+
+
+== Publishing API
+
+
+=== SUMA API
+
+
+=== Uyuni API
+
+
 
 
 
