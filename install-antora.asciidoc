@@ -1,4 +1,4 @@
-= Assumptions and Goals
+= Assumptions
 
 __Excerpts from Antora docs__
 
