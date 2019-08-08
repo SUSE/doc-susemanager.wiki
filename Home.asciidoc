@@ -65,7 +65,7 @@ Upstream  tool for generating our static HTML documentation pages.
 
 . link:wiki/install-antora-site-generator-lunr[Install the Lunr Module]
 +
-This module is maintained by upstream __Dan Allen__ and __Guillaume Grossetie__. When calling a for a new build this module builds a lunrjs index for use with search.
+This module is maintained by upstream __Dan Allen__ and __Guillaume Grossetie__. When you run **make antora-suma** this module builds a lunrjs index for use with search.
 
 . link:wiki/building-documentation[How to Build Docs]
 
