@@ -25,7 +25,7 @@ Assumptions::
 == Building SUSE Manager Documentation
 
 .**Procedure: Building SUMA Docs**
-. From your local git repo run the following command to see all available build options:
+. From your local git checkout run the following command to see all available build options:
 +
 
 ----
