@@ -1,10 +1,11 @@
 [Home](home) 
 
 **Setup The Toolchain**    
-1. [Setup Ruby and rbenv](setup-ruby-and-rbenv)    
-2. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)        
-3. [Setup Docker for Antora](setup-docker-for-antora)    
-4. [Building the Docs](building-documentation)    
+1. [Setup rbenv and Ruby](setup-ruby-and-rbenv)    
+2. [Install nvm](install-nvm)
+3. [Install Antora](install-antora)
+4. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)           
+5. [Building the Docs](building-documentation)    
 
 **How to Publish**      
 [Publish to OBS](publishing-to-obs)    
