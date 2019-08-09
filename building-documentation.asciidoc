@@ -22,7 +22,7 @@ Assumptions::
 
 
 
-== Building SUSE Manager Documentation
+== Building SUSE Manager Docs
 
 .**Procedure: Building SUMA Docs**
 . From your local git checkout run the following command to see all available build options:
@@ -43,7 +43,7 @@ make antora-suma
 
 
 
-== Building Uyuni Documetnation
+== Building Uyuni Docs
 
 .**Procedure: Building UYUNI Docs**
 . From your local git checkout run the following command to see all available build options:
@@ -63,13 +63,20 @@ make antora-uyuni
 ----
 
 
-== Building PDF Documents
+== Building PDF Docs
 
 
-=== Building Single PDF Documents
+=== Building Single PDF Docs
 
-=== Building All PDF Documents
+==== Single SUMA PDF Docs
 
+==== Single Uyuni PDF Docs
+
+=== Building All PDF Docs
+
+==== All SUMA PDF Docs
+
+==== All Uyuni PDF Docs
 
 
 == Building OBS Packages
