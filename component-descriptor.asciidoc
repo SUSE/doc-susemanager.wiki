@@ -16,6 +16,7 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
+== Introduction
 
 When Antora builds a static site from one of our playbooks it uses an additional file to specify the location of all documentation sources(modules), which page it should start on etc. This file is called:
 
@@ -23,8 +24,8 @@ When Antora builds a static site from one of our playbooks it uses an additional
 
 It is also known as the **component descriptor**.
 
+== Our antora.yml file
 
-.antora.yml (For SUSE Manager and Uyuni)
 [source, yaml]
 ----
 # Uncomment name and title to build for SUMA
