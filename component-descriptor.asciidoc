@@ -81,9 +81,11 @@ nav: <5>
 [IMPORTANT]
 .**Building for a Product**
 ====
-You **cannot have both uyuni keys and suma keys set at the same time**. **You must comment out one or the other**.
+You cannot have **both uyuni keys and suma keys set at the same time**. You must comment out one or the other.
 
 This replacement should happen automatically when building via our Makefile however I have seen it comment out both keys and then fail a build. "**FIX ME, check with Karl on SED replacement!**"
+
+If this occurs check the antora.yml file. Comment out the product you do not want to build for and uncomment the desired keys for your target output.
 ====
 
 [#name-key]
