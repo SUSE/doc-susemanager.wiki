@@ -27,22 +27,23 @@ It is also known as the **component descriptor**.
 .antora.yml (For SUSE Manager and Uyuni)
 [source, yaml]
 ----
-name: suse-manager
-title: SUSE Manager
+# Uncomment name and title to build for SUMA
+name: suse-manager <1>
+title: SUSE Manager <2>
 
 # Uncomment name and title to build for Uyuni
 #name: uyuni
 #title: Uyuni
 
-# Default should always be MASTER Otherwise the branch will be added to the URL slug.
-version: master
+# Default should always be MASTER Otherwise the branch will be added to the URL slug
+version: master <3>
 
 # Uncomment one of the following home pages depending on your target (SUMA or Uyuni)
-start_page: ROOT:index-suma
+start_page: ROOT:index-suma <4>
 #start_page: ROOT:index-uyuni
 
-nav:
-  # ROOT Modules (release notes, introduction and resource links)
+nav: <5>
+  # ROOT Modules (release notes, license, index pages and resource links)
   - modules/ROOT/nav.adoc
 
   # Installation Guide
@@ -68,23 +69,98 @@ nav:
 
   # Architecture
   #- modules/architecture/nav-architecture-components-guide.adoc
+----
+<1> Name Key
+<2> Title Key
+<3> Version Key
+<4> Start Page Key
+<5> Nav Key
 
+
+[#name-key]
+== name
+
+The value of the `name` key is the component name that is used when the component is referenced in a xref:asciidoc:page-to-page-xref.adoc#page-id-cname-def[cross reference].
+The value can contain letter, number, underscore (`+_+`), hyphen (`-`), and period (`.`) characters.
+The component name *does not* have to be the same as the name of the repository it lives in.
+
+== title
+
+The value of the `title` key is the display name for the component.
+It's used anywhere in the UI that the component is identified.
+//(or its super type, domain)
+This includes:
+
+* xref:navigation:index.adoc#component-menu[component navigation menu]
+* xref:navigation:index.adoc#component-dropdown[component version selector]
+* first breadcrumb position
+
+The component title *does not* have to be the same as the component name.
+
+[#version-key]
+== version
+
+The value of the `version` key is both the display name and version coordinate.
+This includes:
+
+* page ID and cross references (xref:asciidoc:page-to-page-xref.adoc#page-id-vname-def[version@])
+* xref:navigation:index.adoc#component-menu[component navigation menu]
+* xref:navigation:index.adoc#component-dropdown[component version selector]
+* xref:navigation:index.adoc#page-dropdown[page version selector]
+* edit page URI (not visible)
+
+The value can contain letter, number, period (`.`), underscore (`+_+`), and hyphen (`-`) characters.
+If the value starts with a number, it must be contained within a set of single quote marks (`'`).
+
+.Example version key values
+* '1.0'
+* v2.0-beta
+* latest
+
+The version key value isn't related to a xref:component-versions.adoc[repository branch name or tag] in any way.
+Instead, the value should be useable by the documentation writers and useful to the readers.
+
+[#start-page-key]
+== start_page
+
+Our start page looks for a file named [.path]_index-suma.adoc_ or [.path]_index-uyuni.adoc_ in the ROOT module to use as the start page.
+
+
+
+.Start page value examples
+[source,yaml]
+----
+start_page: ROOT:index-suma
+
+# or
+
+start_page: ROOT:index-uyuni
 ----
 
 
+[#nav-key]
+== nav
+
+The nav key accepts a list of navigation files.
+Each value specifies the path to a navigation file (e.g., [.path]_modules/module-name/nav.adoc_).
+
+The order of the values listed in the nav key dictates the order the contents of the navigation files are assembled in the published component menu (**left navigation bar**).
+
+[NOTE]
+.Disabling Books
+====
+It is possible to disable books from publishing by commenting out the nav that leads to any book module in question. For example:
 
 
+[source,yaml]
+----
+nav:
+  # Retail Books
+  - modules/retail/nav-retail.adoc
 
+  # Architecture
+  #- modules/architecture/nav-architecture-components-guide.adoc
+----
+====
 
-
-
-
-
-
-
-
-
-
-
-
-For more information see the official Antora documentation link:https://docs.antora.org/antora/2.0/component-descriptor/[Component descriptor].
+For more information see the official Antora documentation on the link:https://docs.antora.org/antora/2.0/component-descriptor/[Component descriptor].
