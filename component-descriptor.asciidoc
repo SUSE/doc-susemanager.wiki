@@ -24,7 +24,7 @@ When Antora builds a static site from one of our playbooks it uses an additional
 
 It is also known as the **component descriptor**.
 
-== Our antora.yml file
+== Our Component Descriptor (antora.yml)
 
 [source, yaml]
 ----
