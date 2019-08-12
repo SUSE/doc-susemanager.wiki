@@ -87,20 +87,15 @@ You cannot have both uyuni keys and suma keys set at the same time. **You must c
 [#name-key]
 == name
 
-The value of the `name` key is the component name that is used when the component is referenced in a cross reference.
-
-In our case it will always be either **suse-manager** or *uyuni*. Notice letter case, its easy to get these mixed up and wonder why your site will not build.
+This value will always be either **suse-manager** or *uyuni*. Notice letter case, its easy to get these mixed up and wonder why your site will not build.
 
 
 == title
 
-The value of the `title` key is the display name for the component.
-It's used anywhere in the UI that the component is identified.
-
-In our case it will always be either **SUSE Manager** or *Uyuni*.
+This value will always be either **SUSE Manager** or *Uyuni*.
 
 //(or its super type, domain)
-This includes:
+It affects the following UI components:
 
 * component navigation menu
 * component version selector
@@ -112,8 +107,6 @@ The component title *does not* have to be the same as the component name.
 
 [#version-key]
 == version
-
-The value of the `version` key is both the display name and version coordinate.
 
 The default for our purposes should always be *master*
 
