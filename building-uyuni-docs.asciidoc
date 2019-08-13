@@ -1,0 +1,60 @@
+= Building Uyuni Docs
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+
+== Building antora-uyuni
+
+.**Procedure: Building UYUNI Docs**
+. From your local git checkout run the following command to see all available build options:
++
+
+----
+make help
+----
++
+
+image::make-help.png[]
+
+. To build the Uyuni static HTML pages and PDF documents run:
++
+----
+make antora-uyuni
+----
+
+
+
+== Building PDF Documents
+
+
+=== Build Single Uyuni PDF Documents
+
+
+=== Build the Uyuni PDF Collection
+
+
+
+== Building Uyuni OBS Packages
+
+
+== Publishing Uyuni Documentation
+
+
+=== Publishing Uyuni to gh-pages
+
+
+=== Publishing Uyuni API Docs

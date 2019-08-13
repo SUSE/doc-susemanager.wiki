@@ -31,117 +31,16 @@ From this page you will find resources for building all of our outputs.
 You will also find our antora quickstart guide for understanding the build process.
 You will also find a troubleshooting guide for common gotchas when working with antora or our toolchain.
 
-== Our Playbook Files
+== Building a Foundation
 
-We use two files to configure our products (SUMA or Uyuni):
+. link:antora-playbook[Intro to our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
 
-* *suma-site.yml*
-* *uyuni-site.yml*
+. link:component-descriptor[Intro to our Component Descriptor] - (antora.yml)
 
-These are called **antora playbook** files. For more information see link:antora-playbook[Antora playbook files].
+. link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, Publishing)
 
-To produce an output for either SUMA or Uyuni you will call one of these two files using our *Makefile* for example:
+. link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, Publishing)
 
-----
-make antora-suma
-----
-
-----
-make antora-uyuni
-----
-
-== Our Component Descriptor (antora.yml)
-
-
-
-For more information see link:component-descriptor[Component descriptor].
-
-== Building SUSE Manager Docs
-
-.**Procedure: Building SUMA Docs**
-. From your local git checkout run the following command to see all available build options:
-+
-
-----
-make help
-----
-+
-
-image::make-help.png[]
-
-. To build the suma static HTML pages and PDF documents run:
-+
-----
-make antora-suma
-----
-
-
-
-== Building Uyuni Docs
-
-.**Procedure: Building UYUNI Docs**
-. From your local git checkout run the following command to see all available build options:
-+
-
-----
-make help
-----
-+
-
-image::make-help.png[]
-
-. To build the Uyuni static HTML pages and PDF documents run:
-+
-----
-make antora-uyuni
-----
-
-
-== Building PDF Docs
-
-
-=== Building Single PDF Docs
-
-==== Single SUMA PDF Docs
-
-==== Single Uyuni PDF Docs
-
-=== Building All PDF Docs
-
-==== All SUMA PDF Docs
-
-==== All Uyuni PDF Docs
-
-
-== Building OBS Packages
-
-
-=== SUMA OBS Packages
-
-
-=== Uyuni OBS Packages
-
-
-== Publishing Documentation
-
-=== Publishing for suse.com (Microfocus)
-
-=== Publishing for documentation.suse.com (docserv)
-
-
-=== Publishing to Github Pages (Develop Docs)
-
-==== Publishing SUMA gh-pages
-
-==== Publishing Uyuni gh-pages
-
-
-
-=== Publishing API
-
-==== SUMA API
-
-==== Uyuni API
 
 
 

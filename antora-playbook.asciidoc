@@ -16,7 +16,24 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
+== Our Playbook Files
 
+We use two files to configure our products (SUMA or Uyuni):
+
+* *suma-site.yml*
+* *uyuni-site.yml*
+
+These are called **antora playbook** files. For more information see link:antora-playbook[Antora playbook files].
+
+To produce an output for either SUMA or Uyuni you will call one of these two files using our *Makefile* for example:
+
+----
+make antora-suma
+----
+
+----
+make antora-uyuni
+----
 
 == What is an Antora Playbook?
 __Content modified from antora.org__
