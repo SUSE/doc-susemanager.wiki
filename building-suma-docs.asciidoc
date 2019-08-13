@@ -172,12 +172,10 @@ cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 
 I usually make the changes to one then copy them to the other file. They must have the same timestamps see the examples below:
 +
-
 ----
 osc vc susemanager-docs_en.changes
 ----
 +
-
 .*susemanager-docs_en.changes*
 ----
 
@@ -194,8 +192,8 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
 -------------------------------------------------------------------
 
 ----
-
-. Make an exact copy of your changes above including white space and add them to the doc indexes.
++
+Make an exact copy of your changes above including white space and add them to the doc indexes.
 +
 ----
 osc vc susemanager-doc-indexes.changes
