@@ -20,7 +20,7 @@ endif::[]
 
 [NOTE]
 ====
-This page is in progress. It will be divided up into documents soon. Keep an eye on it!
+These pages are in progress. Keep an eye on them!
 ====
 
 Assumptions::
