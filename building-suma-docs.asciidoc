@@ -105,7 +105,7 @@ content:
 ----
 +
 
-. Depending on your output select the correct *ui.bundle* key and *ui.supplemental_files* key. For example when building for *suse.com* you would set the following :
+. Select the correct *ui.bundle* key and *ui.supplemental_files* key. For example when building for *OBS* you would set the following :
 +
 [source, yaml]
 ----
@@ -116,14 +116,14 @@ ui:
     # - suma-product.zip (no search no draft watermark use for OBS)
 
     # local git repo bundle for development
-    url: ./branding/default-ui/suma/suma-susecom.zip
+    url: ./branding/default-ui/suma/suma-product.zip
     snapshot: true
 
   # Choose a UI for your publishing endpoint
   # - suma-webui (product ui on OBS)
   # - suma-ghpages (for publishing to gh-pages)
   # - susecom (suse.com/documentation publishing and docserv)
-  supplemental_files: ./branding/supplemental-ui/suma/susecom
+  supplemental_files: ./branding/supplemental-ui/suma/suma-webui
 ----
 
 . Build the OBS packages:
