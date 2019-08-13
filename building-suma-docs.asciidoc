@@ -168,8 +168,11 @@ cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
 
 . Make a new version change before checkin. You need to have the exact same changes in two files:
-* *susemanager-docs_en.changes*
-* *susemanager-doc-indexes.changes*
++
+----
+susemanager-docs_en.changes
+susemanager-doc-indexes.changes
+----
 +
 
 I usually make the changes to one then copy them to the other file. They must have the same timestamps see the examples below:
