@@ -43,7 +43,7 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 
 
-=== Setup and Build (Manual Method - Default)
+=== Setup and Build (Manual Method)
 
 Want to help improve our documentation? The following guides will get your development environment up and running:
 
@@ -67,6 +67,8 @@ Upstream gems for our adoc and pdf outputs.
 . link:wiki/building-documentation[How to Build Docs]
 +
 How to build our docs, tips and some gotchas.
+
+
 
 ifeval::[{develop} == true]
 === Setup and Build Alternative Method (Coming soon)
