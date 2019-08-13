@@ -24,8 +24,8 @@ These pages are in progress. Keep an eye on them!
 ====
 
 Assumptions::
-* __You have setup our toolchain__
-* __You have cloned the doc-susemanager repository__
+* **You have setup our toolchain**
+* **You have cloned the doc-susemanager repository**
 
 
 From this page you will find an overview of our build process and resources for building and publishing our outputs.
