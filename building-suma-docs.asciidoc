@@ -112,7 +112,6 @@ ui:
     # Choose a default-ui to use
     # - suma-susecom.zip (suse.com branding theme)
     # - suma-product.zip (no search no draft watermark use for OBS)
-    # - suma-gh-pages.zip (With algolia search, and product branding)
 
     # local git repo bundle for development
     url: ./branding/default-ui/suma/suma-susecom.zip
@@ -127,14 +126,12 @@ ui:
 
 . Build the OBS packages:
 +
-
 ----
 make obs-packages-suma
 ----
 
 . Now that you have the packages built configure your environment variables for OBS on the CLI:
 +
-
 ----
 OBS_USER=keichwa
 OBS_USER=jcayouette
@@ -143,7 +140,6 @@ OBS_USER=lbrindley
 
 . Add the target repo, in most cases this will be Head:
 +
-
 ----
 Add for Head:
 OBS_REPO=Devel:Galaxy:Manager:Head
@@ -157,7 +153,6 @@ OBS_REPO=Devel:Galaxy:Manager:3.1
 
 . Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build):
 +
-
 ----
 osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
 ----
@@ -166,7 +161,6 @@ osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
 
 . Change into the OBS checkout dir:
 +
-
 ----
 cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
@@ -200,9 +194,9 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
 -------------------------------------------------------------------
 
 ----
+
 . Make an exact copy of your changes above including white space and add them to the doc indexes.
 +
-
 ----
 osc vc susemanager-doc-indexes.changes
 ----
@@ -210,6 +204,7 @@ osc vc susemanager-doc-indexes.changes
 
 .*susemanager-doc-indexes.changes*
 ----
+
 -------------------------------------------------------------------
 Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
 
@@ -221,21 +216,29 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
 - Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
 
 -------------------------------------------------------------------
+
 ----
 +
 
 . Checkin the changes:
 +
-
 ----
 osc ci -m "update"
 ----
 
-# check results; e.g. with:
+. You can check the build results in your home project; e.g. with:
++
+----
 osc pr
+----
 
+. Once you are certain doc packages are building properly on OBS submit an service request to Julio (If everything looks good he will accept and the docs will be included in the new RPM's.):
++
+----
 osc sr -m 'update'
 ----
+
+This completes publishing on OBS.
 
 
 == Publishing Documentation
