@@ -30,15 +30,15 @@ Assumptions::
 
 From this page you will find an overview of our build process and resources for building and publishing our outputs.
 
-== Building a Foundation
+== Overview and Guides
 
-. link:antora-playbook[Intro to our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
+* link:antora-playbook[Intro to our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
 
-. link:component-descriptor[Intro to our Component Descriptor] - (antora.yml)
+* link:component-descriptor[Intro to our Component Descriptor] - (antora.yml)
 
-. link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, API, Publishing)
+* link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, API, Publishing)
 
-. link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, API, Publishing)
+* link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, API, Publishing)
 
 
 
