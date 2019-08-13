@@ -60,6 +60,8 @@ For more information on setting up OBS see link:configuring-obs-for-packaging[Se
 
 === Preparing to Package
 
+.**Procedure: Packaging SUMA Docs**
+
 . From your local git checkout of doc-susemanager *modify* your suma-site.yml file. Disable the *site.url* key with a comment when building for the product UI since the files are stored locally.
 +
 [source, yaml]
