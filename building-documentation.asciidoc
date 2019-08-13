@@ -18,6 +18,11 @@ endif::[]
 
 == Introduction
 
+[NOTE]
+====
+This page is in progress. It will be divided up into documents soon. Keep an eye on it!
+====
+
 Assumptions::
 * __You have setup our toolchain__
 * __You have cloned the doc-susemanager repository__
