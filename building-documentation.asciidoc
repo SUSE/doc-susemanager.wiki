@@ -32,9 +32,9 @@ From this page you will find an overview of our build process and resources for 
 
 == Overview and Guides
 
-* link:antora-playbook[Intro to our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
+* link:antora-playbook[Our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
 
-* link:component-descriptor[Intro to our Component Descriptor] - (antora.yml)
+* link:component-descriptor[Our Component Descriptor] - (antora.yml)
 
 * link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, API, Publishing)
 
