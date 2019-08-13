@@ -69,7 +69,7 @@ Upstream gems for our adoc and pdf outputs.
 How to build our docs, tips and some gotchas.
 
 
-
+// Commented out this block until lunrjs is included in upstream.
 ifeval::[{develop} == true]
 === Setup and Build Alternative Method (Coming soon)
 
