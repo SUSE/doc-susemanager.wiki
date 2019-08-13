@@ -37,9 +37,9 @@ You will also find a troubleshooting guide for common gotchas when working with 
 
 . link:component-descriptor[Intro to our Component Descriptor] - (antora.yml)
 
-. link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, Publishing)
+. link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, API, Publishing)
 
-. link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, Publishing)
+. link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, API, Publishing)
 
 
 
