@@ -60,7 +60,7 @@ For more information on setting up OBS see link:configuring-obs-for-packaging[Se
 
 === Preparing to Package
 
-. From your local git checkout of doc-susemanager *modify* your suma-site.yml file. You need to set the *site.url* key to *localhost* when building for the product UI since the files are stored locally.
+. From your local git checkout of doc-susemanager *modify* your suma-site.yml file. You need to set the *site.url* key to empty when building for the product UI since the files are stored locally.
 +
 [source, yaml]
 ----
@@ -79,7 +79,7 @@ site:
   # - (docteam) Docserv Development https://documentation.provo.novell.com/external-tree/en-us/suma/4.0/suse-manager
   # - (docteam) Docserv Production https://documentation.suse.com/external-tree/en-us/suma/4.0/suse-manager
 
-  url: localhost
+  url:
 ----
 
 +
