@@ -27,9 +27,8 @@ Assumptions::
 * __You have setup our toolchain__
 * __You have cloned the doc-susemanager repository__
 
-From this page you will find resources for building all of our outputs.
-You will also find our antora quickstart guide for understanding the build process.
-You will also find a troubleshooting guide for common gotchas when working with antora or our toolchain.
+
+From this page you will find an overview of our build process and resources for building and publishing our outputs.
 
 == Building a Foundation
 
