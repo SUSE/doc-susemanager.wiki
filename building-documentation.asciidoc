@@ -27,7 +27,7 @@ From this page you will find an overview of our build process and resources for 
 
 Starting Assumptions::
 * **You have setup our toolchain**
-* **You have cloned the doc-susemanager repository**
+* **You have cloned the doc-susemanager repository (master branch)**
 
 
 
