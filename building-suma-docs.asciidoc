@@ -60,7 +60,7 @@ For more information on setting up OBS see link:configuring-obs-for-packaging[Se
 
 === Preparing to Package
 
-. From your local git checkout of doc-susemanager *modify* your suma-site.yml file. You need to set the *site.url* key to empty when building for the product UI since the files are stored locally.
+. From your local git checkout of doc-susemanager *modify* your suma-site.yml file. Disable the *site.url* key with a comment when building for the product UI since the files are stored locally.
 +
 [source, yaml]
 ----
@@ -79,20 +79,72 @@ site:
   # - (docteam) Docserv Development https://documentation.provo.novell.com/external-tree/en-us/suma/4.0/suse-manager
   # - (docteam) Docserv Production https://documentation.suse.com/external-tree/en-us/suma/4.0/suse-manager
 
-  url:
+  #url:
+----
++
+
+. Under the *content.sources* key comment out the local key, you want to build from the remote:
++
+
+[source, yaml]
+----
+content:
+  sources:
+
+  # Uncomment to build from your local git clone
+  #- url: .
+
+  # Uncomment to build from the remote github repository.
+  - url: https://github.com/SUSE/doc-susemanager.git
+
+    # To build locally ensure you have your current local branch listed.
+    branches:
+    - 'master'
+----
++
+
+. Depending on your output select the correct *ui.bundle* key and *ui.supplemental_files* key. For example when building for *suse.com* you would set the following :
++
+[source, yaml]
+----
+ui:
+  bundle:
+    # Choose a default-ui to use
+    # - suma-susecom.zip (suse.com branding theme)
+    # - suma-product.zip (no search no draft watermark use for OBS)
+    # - suma-gh-pages.zip (With algolia search, and product branding)
+
+    # local git repo bundle for development
+    url: ./branding/default-ui/suma/suma-susecom.zip
+    snapshot: true
+
+  # Choose a UI for your publishing endpoint
+  # - suma-webui (product ui on OBS)
+  # - suma-ghpages (for publishing to gh-pages)
+  # - susecom (suse.com/documentation publishing and docserv)
+  supplemental_files: ./branding/supplemental-ui/suma/susecom
 ----
 
+. Build the OBS packages:
 +
+
 ----
 make obs-packages-suma
 ----
 
-
+. Now that you have the packages built configure your environment variables for OBS on the CLI:
++
 
 ----
 OBS_USER=keichwa
 OBS_USER=jcayouette
+OBS_USER=lbrindley
+----
 
+. Add the target repo, in most cases this will be Head:
++
+
+----
 Add for Head:
 OBS_REPO=Devel:Galaxy:Manager:Head
 
@@ -101,18 +153,83 @@ OBS_REPO=Devel:Galaxy:Manager:3.0
 
 Add for 3.1
 OBS_REPO=Devel:Galaxy:Manager:3.1
+----
 
-daps -d DC-create-all package-src --set-date=$(date --iso) \
-     --def-file DEF-susemanager-docs
+. Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build):
++
 
-# save old checkout
-old home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
-
+----
 osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
+----
+
+. Copy the two new packages located in *build/packages* into *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
+
+. Change into the OBS checkout dir:
++
+
+----
 cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
-cp ../../build/create-all/package/create-all_en_src_set.tar.bz2 .
-osc vc -m "Update text and image files."
+----
+
+. Make a new version change before checkin. You need to have the exact same changes in two files:
+* *susemanager-docs_en.changes*
+* *susemanager-doc-indexes.changes*
++
+
+I usually make the changes to one then copy them to the other file. They must have the same timestamps see the examples below:
++
+
+----
+osc vc susemanager-docs_en.changes
+----
++
+
+.*susemanager-docs_en.changes*
+----
+
+-------------------------------------------------------------------
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
+
+- Updated wording for prometheus section
+- Jeos VM update
+- Port 8050 for graphical console display
+- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
+- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+
+-------------------------------------------------------------------
+
+----
+. Make an exact copy of your changes above including white space and add them to the doc indexes.
++
+
+----
+osc vc susemanager-doc-indexes.changes
+----
++
+
+.*susemanager-doc-indexes.changes*
+----
+-------------------------------------------------------------------
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
+
+- Updated wording for prometheus section
+- Jeos VM update
+- Port 8050 for graphical console display
+- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
+- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+
+-------------------------------------------------------------------
+----
++
+
+. Checkin the changes:
++
+
+----
 osc ci -m "update"
+----
 
 # check results; e.g. with:
 osc pr
