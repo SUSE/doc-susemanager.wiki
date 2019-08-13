@@ -55,8 +55,8 @@
         <entry file="file://$PROJECT_DIR$/building-suma-docs.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="411">
-                <caret line="63" lean-forward="true" selection-start-line="63" selection-end-line="63" />
+              <first_editor relative-caret-position="645">
+                <caret line="211" column="54" selection-start-line="211" selection-start-column="54" selection-end-line="211" selection-end-column="54" />
               </first_editor>
               <second_editor />
             </state>
@@ -204,12 +204,12 @@
       <workItem from="1563813294072" duration="599000" />
       <workItem from="1563904254077" duration="23167000" />
       <workItem from="1565168382762" duration="599000" />
-      <workItem from="1565171895640" duration="24879000" />
+      <workItem from="1565171895640" duration="25024000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="87053000" />
+    <option name="totallyTimeSpent" value="87198000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -596,8 +596,8 @@
     <entry file="file://$PROJECT_DIR$/building-suma-docs.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="411">
-            <caret line="63" lean-forward="true" selection-start-line="63" selection-end-line="63" />
+          <first_editor relative-caret-position="645">
+            <caret line="211" column="54" selection-start-line="211" selection-start-column="54" selection-end-line="211" selection-end-column="54" />
           </first_editor>
           <second_editor />
         </state>

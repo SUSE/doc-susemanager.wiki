@@ -185,7 +185,7 @@ osc vc susemanager-docs_en.changes
 ----
 
 -------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 
 - Updated wording for prometheus section
 - Jeos VM update
@@ -209,7 +209,7 @@ osc vc susemanager-doc-indexes.changes
 ----
 
 -------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <jcayouette@suse.com>
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 
 - Updated wording for prometheus section
 - Jeos VM update
