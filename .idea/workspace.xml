@@ -3,6 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/building-suma-docs.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/building-suma-docs.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/building-uyuni-docs.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/building-uyuni-docs.asciidoc" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
@@ -39,24 +40,24 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="false">
+      <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/building-uyuni-docs.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="897">
-                <caret line="59" column="29" selection-start-line="59" selection-start-column="29" selection-end-line="59" selection-end-column="29" />
+              <first_editor relative-caret-position="681">
+                <caret line="114" column="23" selection-start-line="114" selection-start-column="23" selection-end-line="114" selection-end-column="23" />
               </first_editor>
               <second_editor />
             </state>
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/building-suma-docs.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="573">
-                <caret line="115" column="6" selection-start-line="115" selection-start-column="6" selection-end-line="115" selection-end-column="6" />
+              <first_editor relative-caret-position="483">
+                <caret line="64" column="79" selection-start-line="64" selection-start-column="79" selection-end-line="64" selection-end-column="79" />
               </first_editor>
               <second_editor />
             </state>
@@ -127,10 +128,10 @@
         <option value="$PROJECT_DIR$/install-asciidoctor-and-pdf.asciidoc" />
         <option value="$PROJECT_DIR$/component-descriptor.asciidoc" />
         <option value="$PROJECT_DIR$/antora-playbook.asciidoc" />
-        <option value="$PROJECT_DIR$/building-uyuni-docs.asciidoc" />
         <option value="$PROJECT_DIR$/building-documentation.asciidoc" />
         <option value="$PROJECT_DIR$/Home.asciidoc" />
         <option value="$PROJECT_DIR$/building-suma-docs.asciidoc" />
+        <option value="$PROJECT_DIR$/building-uyuni-docs.asciidoc" />
       </list>
     </option>
   </component>
@@ -204,12 +205,12 @@
       <workItem from="1563813294072" duration="599000" />
       <workItem from="1563904254077" duration="23167000" />
       <workItem from="1565168382762" duration="599000" />
-      <workItem from="1565171895640" duration="25924000" />
+      <workItem from="1565171895640" duration="27287000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="88098000" />
+    <option name="totallyTimeSpent" value="89461000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
@@ -563,16 +564,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/building-uyuni-docs.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="897">
-            <caret line="59" column="29" selection-start-line="59" selection-start-column="29" selection-end-line="59" selection-end-column="29" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/building-documentation.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
@@ -596,8 +587,18 @@
     <entry file="file://$PROJECT_DIR$/building-suma-docs.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="573">
-            <caret line="115" column="6" selection-start-line="115" selection-start-column="6" selection-end-line="115" selection-end-column="6" />
+          <first_editor relative-caret-position="483">
+            <caret line="64" column="79" selection-start-line="64" selection-start-column="79" selection-end-line="64" selection-end-column="79" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/building-uyuni-docs.asciidoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="681">
+            <caret line="114" column="23" selection-start-line="114" selection-start-column="23" selection-end-line="114" selection-end-column="23" />
           </first_editor>
           <second_editor />
         </state>
