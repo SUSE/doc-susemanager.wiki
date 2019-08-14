@@ -67,7 +67,8 @@ Generate PDF version of the UYUNI Installation Guide
 +
 Generate PDF version of the UYUNI Client Configuration Guide
 
-* `make pdf-upgrade-uyuni`+
+* `make pdf-upgrade-uyuni`
++
 Generate PDF version of the UYUNI Upgrade Guide
 
 * `make pdf-reference-uyuni`
