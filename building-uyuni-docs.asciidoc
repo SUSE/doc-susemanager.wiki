@@ -58,7 +58,7 @@ If you are having troubles building a guide, check the *antora.yml* file to ensu
 
 Run *make* with one of the following build targets to build a single book.
 
-[stripes="none"]
+[stripe="none"]
 |===
 | Command | Output
 
