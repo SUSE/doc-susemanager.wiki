@@ -15,7 +15,7 @@ endif::[]
 :toclevels: 5
 :sectanchors:
 :sectlinks:
-
+:table-stripes: none
 
 == Building antora-uyuni
 
