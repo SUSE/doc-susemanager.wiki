@@ -66,56 +66,56 @@ a|
 make pdf-install-uyuni
 ----
 
-| UYUNI Installation Guide
+| Uyuni Installation Guide
 
 a|
 ----
 make pdf-client-config-uyuni
 ----
 
-| UYUNI Client Configuration Guide
+| Uyuni Client Configuration Guide
 
 a|
 ----
 make pdf-upgrade-uyuni
 ----
 
-| UYUNI Upgrade Guide
+| Uyuni Upgrade Guide
 
 a|
 ----
 make pdf-reference-uyuni
 ----
 
-| UYUNI Reference Manual
+| Uyuni Reference Manual
 
 a|
 ----
 make pdf-administration-uyuni
 ----
 
-| UYUNI Administration Guide
+| Uyuni Administration Guide
 
 a|
 ----
 make pdf-salt-uyuni
 ----
 
-| UYUNI Salt Guide
+| Uyuni Salt Guide
 
 a|
 ----
 make pdf-retail-uyuni
 ----
 
-| UYUNI Retail Guide
+| Uyuni Retail Guide
 
 a|
 ----
 make pdf-architecture-uyuni
 ----
 
-| UYUNI Architecture Guide
+| Uyuni Architecture Guide
 
 |===
 
