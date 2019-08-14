@@ -53,38 +53,67 @@ If you are having troubles building a guide, check the *antora.yml* file to ensu
 
 Run *make* with one of the following build targets to build a single book.
 
+[stripes=none]
+|===
+| Command | Output
 
-* `make pdf-install-suma`
-+
-Generate PDF version of the **SUMA Installation Guide**
+a|
+----
+make pdf-install-suma
+----
 
-* `make pdf-client-config-suma`
-+
-Generate PDF version of the **SUMA Client Configuration Guide**
+| SUMA Installation Guide
 
-* `make pdf-upgrade-suma`
-+
-Generate PDF version of the **SUMA Upgrade Guide**
+a|
+----
+make pdf-client-config-suma
+----
 
-* `make pdf-reference-suma`
-+
-Generate PDF version of the **SUMA Reference Manual**
+| SUMA Client Configuration Guide
 
-* `make pdf-administration-suma`
-+
-Generate PDF version of the **SUMA Administration Guide**
+a|
+----
+make pdf-upgrade-suma
+----
 
-* `make pdf-salt-suma`
-+
-Generate PDF version of the **SUMA Salt Guide**
+| SUMA Upgrade Guide
 
-* `make pdf-retail-suma`
-+
-Generate PDF version of the **SUMA Retail Guide**
+a|
+----
+make pdf-reference-suma
+----
 
-* `make pdf-architecture-suma`
-+
-Generate PDF version of the **SUMA Architecture Guide**
+| SUMA Reference Manual
+
+a|
+----
+make pdf-administration-suma
+----
+
+| SUMA Administration Guide
+
+a|
+----
+make pdf-salt-suma
+----
+
+| SUMA Salt Guide
+
+a|
+----
+make pdf-retail-suma
+----
+
+| SUMA Retail Guide
+
+a|
+----
+make pdf-architecture-suma
+----
+
+| SUMA Architecture Guide
+
+|===
 
 
 === Build the SUMA PDF Collection
