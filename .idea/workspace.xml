@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="" />
+    <list default="true" id="809df616-d3a9-4c30-b893-288f3d7a59dd" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/building-uyuni-docs.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/building-uyuni-docs.asciidoc" afterDir="false" />
+    </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
     <ignored path="$PROJECT_DIR$/tmp/" />
@@ -41,8 +43,8 @@
         <entry file="file://$PROJECT_DIR$/building-uyuni-docs.asciidoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="749">
-                <caret line="122" lean-forward="true" selection-start-line="122" selection-end-line="122" />
+              <first_editor relative-caret-position="497">
+                <caret line="60" column="13" selection-start-line="60" selection-start-column="13" selection-end-line="60" selection-end-column="13" />
               </first_editor>
               <second_editor />
             </state>
@@ -202,15 +204,16 @@
       <workItem from="1563813294072" duration="599000" />
       <workItem from="1563904254077" duration="23167000" />
       <workItem from="1565168382762" duration="599000" />
-      <workItem from="1565171895640" duration="29396000" />
+      <workItem from="1565171895640" duration="29605000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="91570000" />
+    <option name="totallyTimeSpent" value="91779000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="1920" y="27" width="2560" height="1573" extended-state="6" />
+    <editor active="true" />
     <layout>
       <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.16573927" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
@@ -593,8 +596,8 @@
     <entry file="file://$PROJECT_DIR$/building-uyuni-docs.asciidoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="749">
-            <caret line="122" lean-forward="true" selection-start-line="122" selection-end-line="122" />
+          <first_editor relative-caret-position="497">
+            <caret line="60" column="13" selection-start-line="60" selection-start-column="13" selection-end-line="60" selection-end-column="13" />
           </first_editor>
           <second_editor />
         </state>
