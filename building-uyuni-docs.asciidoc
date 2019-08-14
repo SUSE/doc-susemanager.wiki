@@ -58,38 +58,67 @@ If you are having troubles building a guide, check the *antora.yml* file to ensu
 
 Run *make* with one of the following build targets to build a single book.
 
+|===
+| Command | Output
 
-* `make pdf-install-uyuni`
-+
-Generate PDF version of the **UYUNI Installation Guide**
+a|
+----
+make pdf-install-uyuni
+----
 
-* `make pdf-client-config-uyuni`
-+
-Generate PDF version of the **UYUNI Client Configuration Guide**
+| UYUNI Installation Guide
 
-* `make pdf-upgrade-uyuni`
-+
-Generate PDF version of the **UYUNI Upgrade Guide**
+a|
+----
+make pdf-client-config-uyuni
+----
 
-* `make pdf-reference-uyuni`
-+
-Generate PDF version of the **UYUNI Reference Manual**
+| UYUNI Client Configuration Guide
 
-* `make pdf-administration-uyuni`
-+
-Generate PDF version of the **UYUNI Administration Guide**
+a|
+----
+make pdf-upgrade-uyuni
+----
 
-* `make pdf-salt-uyuni`
-+
-Generate PDF version of the **UYUNI Salt Guide**
+| UYUNI Upgrade Guide
 
-* `make pdf-retail-uyuni`
-+
-Generate PDF version of the **UYUNI Retail Guide**
+a|
+----
+make pdf-reference-uyuni
+----
 
-* `make pdf-architecture-uyuni`
-+
-Generate PDF version of the **UYUNI Architecture Guide**
+| UYUNI Reference Manual
+
+a|
+----
+make pdf-administration-uyuni
+----
+
+| UYUNI Administration Guide
+
+a|
+----
+make pdf-salt-uyuni
+----
+
+| UYUNI Salt Guide
+
+a|
+----
+make pdf-retail-uyuni
+----
+
+| UYUNI Retail Guide
+
+a|
+----
+make pdf-architecture-uyuni
+----
+
+| UYUNI Architecture Guide
+
+|===
+
 
 
 === Build the Uyuni PDF Collection
