@@ -118,7 +118,7 @@ make pdf-architecture-suma
 
 === Build the SUMA PDF Collection
 
-Run *make* with the following build target to build the SUMA PDF collection.
+Run *make* with the following build target to build the SUMA PDF collection. Keep in mind that by default when building with `make antora-suma` the entire PDF collection is built automatically.
 
 * `make pdf-all-suma`
 +
