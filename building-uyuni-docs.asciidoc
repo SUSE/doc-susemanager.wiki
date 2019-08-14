@@ -53,7 +53,7 @@ make antora-uyuni
 Starting Assumptions::
 You have the SUSE OBS tools setup on your local machine and you have an account at link:https://build.opensuse.org/[build.opensuse.org]
 
-For more information on setting up OBS see link:configuring-obs-for-packaging link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+For more information on setting up OBS see link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
 
 === Preparing to Package
