@@ -61,35 +61,35 @@ Run *make* with one of the following build targets to build a single book.
 
 * `make pdf-install-uyuni`
 +
-Generate PDF version of the UYUNI Installation Guide
+Generate PDF version of the UYUNI **Installation Guide**
 
 * `make pdf-client-config-uyuni`
 +
-Generate PDF version of the UYUNI Client Configuration Guide
+Generate PDF version of the UYUNI **Client Configuration Guide**
 
 * `make pdf-upgrade-uyuni`
 +
-Generate PDF version of the UYUNI Upgrade Guide
+Generate PDF version of the UYUNI **Upgrade Guide**
 
 * `make pdf-reference-uyuni`
 +
-Generate PDF version of the UYUNI Reference Manual
+Generate PDF version of the UYUNI **Reference Manual**
 
 * `make pdf-administration-uyuni`
 +
-Generate PDF version of the UYUNI Administration Guide
+Generate PDF version of the UYUNI **Administration Guide**
 
 * `make pdf-salt-uyuni`
 +
-Generate PDF version of the UYUNI Salt Guide
+Generate PDF version of the UYUNI **Salt Guide**
 
 * `make pdf-retail-uyuni`
 +
-Generate PDF version of the UYUNI Retail Guide
+Generate PDF version of the UYUNI **Retail Guide**
 
 * `make pdf-architecture-uyuni`
 +
-Generate PDF version of the UYUNI Architecture Guide
+Generate PDF version of the UYUNI **Architecture Guide**
 
 
 === Build the Uyuni PDF Collection
