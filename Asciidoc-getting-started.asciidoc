@@ -1,4 +1,11 @@
 = Getting Started with Asciidoc : Syntax
+
+[WARNING]
+====
+This page is out of date!
+====
+
+
 Joseph Cayouette
 v1.0, 2018-05-03
 ifdef::env-github[]
@@ -21,10 +28,7 @@ endif::[]
 :uri-firefox-addon: https://addons.mozilla.org/en/firefox/addon/asciidoctorjs-live-preview
 :uri-opera-extension: https://addons.opera.com/fr/extensions/details/asciidoctorjs-live-preview
 :experimental:
-[WARNING]
-====
-This page is out of date!
-====
+
 
 == Introduction
 
