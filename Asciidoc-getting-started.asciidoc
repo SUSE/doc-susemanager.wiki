@@ -2,13 +2,6 @@
 
 Joseph Cayouette
 v1.0, 2018-05-03
-
-[WARNING]
-====
-This page is out of date!
-====
-
-
 ifdef::env-github[]
 // Admonitions
 :tip-caption: :bulb:
@@ -16,6 +9,12 @@ ifdef::env-github[]
 :important-caption: :heavy_exclamation_mark:
 :caution-caption: :fire:
 :warning-caption: :warning:
+
+[WARNING]
+====
+This page is out of date!
+====
+
 // Table of contents
 :toc:
 // Section options
