@@ -1,13 +1,14 @@
 = Getting Started with Asciidoc : Syntax
 
+Joseph Cayouette
+v1.0, 2018-05-03
+
 [WARNING]
 ====
 This page is out of date!
 ====
 
 
-Joseph Cayouette
-v1.0, 2018-05-03
 ifdef::env-github[]
 // Admonitions
 :tip-caption: :bulb:
