@@ -43,7 +43,7 @@ This document contains a guide to our markup and syntax conventions.
 | Anything not covered under the above | [systemitem]\\``foo`` | [systemitem]``SLE-15-x86_64``
 | GUI nested menus      | \menu:foo[bar] and  \menu:foo[bar > bat] | menu:foo[bar] and menu:foo[bar > bat]
 | GUI buttons           | \btn:[foo]            | btn:[Save]
-| Components in a GUI that are not nested menus or buttons | \[guimenu]\``foo``  | [guimenu]\``System Details``
+| Components in a GUI that are not nested menus or buttons | [guimenu]\\``foo``  | [guimenu]\``System Details``
 | Keyboard key          | \kbd:[foo]            | kbd:[Enter]
 | Keyboard key combo    | \kbd:[foo + bar]      | kbd:[Ctrl + S] |
 |===
