@@ -1,4 +1,4 @@
-= Word Usage Guide
+= Style and Word Usage Guide
 
 Lana Brindley
 v1.0, 2019-08-23
@@ -23,3 +23,141 @@ endif::[]
 :uri-firefox-addon: https://addons.mozilla.org/en/firefox/addon/asciidoctorjs-live-preview
 :uri-opera-extension: https://addons.opera.com/fr/extensions/details/asciidoctorjs-live-preview
 :experimental:
+
+
+
+== Style
+
+This section contains information about the style and voice conventions we have adopted in SUSE Manager.
+Having a consistent style help us to create a SUSE Manager 'voice' across our documentation suite.
+This, in turn, helps readers to navigate and understand our documentation.
+
+
+
+=== Sources
+
+We use standard US English, with an emphasis on plain language.
+
+We rely on the American Heritage Dictionary: https://www.bookdepository.com/American-Heritage-Dictionary-Houghton-Mifflin-Company/9780553583229
+
+As a general rule, follow the SUSE Documentation team Style Guide: https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/
+
+We also rely heavily on the IBM Style Guide: https://www.bookdepository.com/IBM-Style-Guide-Jana-Jenkins/9780132101301
+
+For some conventions, we rely on the Chicago Manual of Style: https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201
+
+
+=== Headings
+
+.Title Case:
+
+Use title case for all headings:
+
+* Capitalize the first and last words
+* Capitalize all major words: nouns, pronouns, verbs, adjectives, adverbs
+* Lowercase articles (``the``, ``a``, ``an``)
+* Lowercase prepositions, unless they are used adverbially or adjectivally
+* Lowercase conjunctions (``and``, ``but``, ``for``, ``or``, ``nor``)
+* Always lowercase ``to``
+* Always lowercase ``as``
+
+For a complete list of examples, see 8.158 of the Chicago Manual of Style (16th edition).
+
+.Sentence Structure:
+
+Headings should be as simple as possible.
+
+For sections that contain a procedure, use the bare infinitive (base) form of the verb followed by the subject.
+For example: ``Install SUSE Manager``, or ``Configure the Client``.
+
+
+=== Procedures
+
+.Procedure Titles:
+
+Procedure titles should always begin with a gerund.
+For example, ``Installing SUSE Manager``, or ``Configuring the Client``.
+
+
+.Process or Procedure?
+
+A process contains a number of procedures.
+
+Often, the topic you are writing about will require more than one procedure.
+In this situation, it can be a good idea to have a process at the top of the section, which lists the procedures contained in the section.
+
+If you do this, ensure that the process uses the same sentence structure as the procedures to reduce confusion.
+
+For example:
+
+----
+To install ``foo``, you will need to:
+
+. Prepare your system
+. Install the packages
+. Clean up
+
+.Procedure: Preparing Your System
+
+. Step 1
+. Step 2
+
+.Procedure: Installing the Packages
+
+. Step 1
+. Step 2
+
+.Procedure: Cleaning up
+
+. Step 1
+. Step 2
+----
+
+.Steps
+
+Every step in a procedure must start with either a verb, or a location.
+
+For example:
+
+. Install ``foo`` with this command:
+
+or
+
+. At the command prompt, install ``foo`` with this command:
+
+
+Ensure that your steps are as atomic as possible.
+The most important aspect to this is to ensure that the result of an action stays with the action itself.
+
+For example:
+
+. Click btn:[Save] and wait for confirmation.
+
+
+
+
+== Word Usage
+
+// Keep this list in alphabetical order!
+
+
+.Contractions
+
+Do not use contractions.
+
+
+.Latin abbreviations
+
+Do not use Latin abbreviations.
+
+[cols="1,1", options="header"]
+|===
+| Latin abbreviation    | Use instead
+| eg                    | `For example`
+| ie                    | `That is`
+| cf                    | `For reference`
+| etc                   | Avoid if possible, or use `and similar`
+| sic                   | Do not use
+| ibid.                 | Do not use
+| et al.                | Do not use
+|===
