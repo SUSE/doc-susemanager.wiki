@@ -70,13 +70,6 @@ This is a new paragraph.
 This is the second sentence in the second paragraph.
 ----
 
-.Output:
-This is a sentence.
-This is also a sentence.
-
-This is a new paragraph.
-This is the second sentence in the second paragraph.
-
 
 
 === Whitespace
