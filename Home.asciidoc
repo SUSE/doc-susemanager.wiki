@@ -27,12 +27,6 @@ This is the official wiki for SUSE Manager documentation.
 
 == Our Toolchain
 
-__A development update of this section is in progress! jcayouette July 11, 2019__
-
-
-
-=== Introduction
-
 We use a combination of the following tools to publish and build our documentation:
 
 link:https://asciidoctor.org/[Asciidoctor] A fast text processor and publishing toolchain for converting AsciiDoc to HTML5, DocBook and more.
@@ -100,11 +94,17 @@ Publish documentation to our end points.
 
 
 
-== Want to Help?
+== Contributing
 
-Have a look at our syntax guide and expectations. We have also listed the official documentation for asciidoctor for those interested in digging a little deeper.
+.Word Usage Guide:
 
-* link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)] __Update coming soon! jcayouette July 11, 2019__
+* link:wiki/wug[Word Usage Guide] 
+
+.Markup and Syntax Guide:
+
+* link:wiki/Asciidoc-getting-started[Getting Started with Asciidoc - Syntax and Best practice for Contributors)]
+
+.AsciiDoctor Guides:
 
 * link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference[Asciidoc Syntax Quick Reference]
 
@@ -130,7 +130,3 @@ Have a look at our syntax guide and expectations. We have also listed the offici
 * link:https://docs.travis-ci.com/user/getting-started/[TravisCI Documentation]
 
 * link:https://www.algolia.com/doc/[Algolia Documenation]
-
-
-
-
