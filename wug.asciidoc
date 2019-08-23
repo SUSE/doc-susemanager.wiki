@@ -1,0 +1,25 @@
+= Word Usage Guide
+
+Lana Brindley
+v1.0, 2019-08-23
+
+ifdef::env-github[]
+// Admonitions
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+// Table of contents
+:toc:
+// Section options
+:sectlinks:
+:sectanchor:
+:imagesdir: images
+endif::[]
+:imagesdir: images
+:sourcedir: .
+:uri-chrome-extension: https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia
+:uri-firefox-addon: https://addons.mozilla.org/en/firefox/addon/asciidoctorjs-live-preview
+:uri-opera-extension: https://addons.opera.com/fr/extensions/details/asciidoctorjs-live-preview
+:experimental:
