@@ -49,7 +49,7 @@ For some conventions, we rely on the Chicago Manual of Style: https://www.bookde
 
 === Headings
 
-.Title Case:
+==== Title Case
 
 Use title case for all headings:
 
@@ -63,7 +63,7 @@ Use title case for all headings:
 
 For a complete list of examples, see 8.158 of the Chicago Manual of Style (16th edition).
 
-.Sentence Structure:
+==== Sentence Structure
 
 Headings should be as simple as possible.
 
@@ -73,13 +73,13 @@ For example: ``Install SUSE Manager``, or ``Configure the Client``.
 
 === Procedures
 
-.Procedure Titles:
+==== Procedure Titles
 
 Procedure titles should always begin with a gerund.
 For example, ``Installing SUSE Manager``, or ``Configuring the Client``.
 
 
-.Process or Procedure?
+==== Process or Procedure
 
 A process contains a number of procedures.
 
@@ -113,7 +113,7 @@ To install ``foo``, you will need to:
 . Step 2
 ----
 
-.Steps
+==== Steps
 
 Every step in a procedure must start with either a verb, or a location.
 
@@ -141,12 +141,12 @@ For example:
 // Keep this list in alphabetical order!
 
 
-.Contractions
+=== Contractions
 
 Do not use contractions.
 
 
-.Latin abbreviations
+=== Latin abbreviations
 
 Do not use Latin abbreviations.
 
