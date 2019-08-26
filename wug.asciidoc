@@ -1,4 +1,18 @@
 = Style and Word Usage Guide
+Lana Brindley <lbrindley@suse.com>; Joseph Cayouette <jcayouette@suse.de>; Karl Eichwalder <ke@suse.com>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
 
 Lana Brindley
 v1.0, 2019-08-23
