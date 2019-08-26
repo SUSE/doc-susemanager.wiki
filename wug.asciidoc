@@ -1,5 +1,5 @@
 = Style and Word Usage Guide
-Lana Brindley <lbrindley@suse.com>; Joseph Cayouette <jcayouette@suse.de>; Karl Eichwalder <ke@suse.com>
+Lana Brindley <lbrindley@suse.com>; Joseph Cayouette <jcayouette@suse.de>
 ifdef::env-github,backend-html5,backend-docbook5[]
 :note-caption: :information_source:
 :important-caption: :heavy_exclamation_mark:
