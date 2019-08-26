@@ -52,13 +52,13 @@ This, in turn, helps readers to navigate and understand our documentation.
 
 We use standard US English, with an emphasis on plain language.
 
-We rely on the American Heritage Dictionary: https://www.bookdepository.com/American-Heritage-Dictionary-Houghton-Mifflin-Company/9780553583229
+We rely on the American Heritage Dictionary: link:https://www.bookdepository.com/American-Heritage-Dictionary-Houghton-Mifflin-Company/9780553583229[American Heritage Dictionary]
 
-As a general rule, follow the SUSE Documentation team Style Guide: https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/
+As a general rule, follow the SUSE Documentation team Style Guide: link:https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/[OpenSUSE Style guide]
 
-We also rely heavily on the IBM Style Guide: https://www.bookdepository.com/IBM-Style-Guide-Jana-Jenkins/9780132101301
+We also rely heavily on the IBM Style Guide: link:https://www.bookdepository.com/IBM-Style-Guide-Jana-Jenkins/9780132101301[IBM Style Guide Jana Jenkins]
 
-For some conventions, we rely on the Chicago Manual of Style: https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201
+For some conventions, we rely on the Chicago Manual of Style: link:https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201[Chicago Manual of Style]
 
 
 === Headings
