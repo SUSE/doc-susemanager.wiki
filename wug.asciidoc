@@ -1,18 +1,4 @@
 = Style and Word Usage Guide
-Lana Brindley <lbrindley@suse.com>; Joseph Cayouette <jcayouette@suse.de>
-ifdef::env-github,backend-html5,backend-docbook5[]
-:note-caption: :information_source:
-:important-caption: :heavy_exclamation_mark:
-:warning-caption: :warning:
-endif::[]
-:toc:
-:datetime:
-:productname1: SUSE Manager
-:productname2: Uyuni
-:imagesdir: ./images/
-:toclevels: 5
-:sectanchors:
-:sectlinks:
 
 Lana Brindley
 v1.0, 2019-08-23
@@ -50,14 +36,12 @@ This, in turn, helps readers to navigate and understand our documentation.
 
 === Sources
 
-* As a general rule, follow the SUSE Documentation team Style Guide:
-link:https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/[]
- 
-* We also rely heavily on the IBM Style Guide:
-link:https://www.bookdepository.com/IBM-Style-Guide-Jana-Jenkins/9780132101301[]
+As a general rule, follow the SUSE Documentation team Style Guide: https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/
 
-* For some conventions, we rely on the Chicago Manual of Style :
-link:https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201[]
+We also rely heavily on the IBM Style Guide: https://www.bookdepository.com/IBM-Style-Guide-Jana-Jenkins/9780132101301
+
+For some conventions, we rely on the Chicago Manual of Style: https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201
+
 
 
 === Language
@@ -89,13 +73,11 @@ Grammar rules are tacit evolving conventions.
 They have no implicit value by themselves, they only gain value because everyone is doing it.
 
 There are no hard and fast rules about dangling participles, split infinitives, or ending sentences with prepositions.
-Obeying these rules can often make language clearer but, in some cases, it makes language more complicated.
+Obeying these rules can often make language clearer but, in some cases, they make language more complicated.
 In that case, ignore them.
 
 
 === Accessibility
-
-Always improve accessibility where possible.
 
 * Do not use directional language, like ``The command below``, or ``The earlier example``.
 This language makes a lot of assumptions: first, that your readers are seeing the document laid out as intended, that the layout has not changed since it was written, and that there isn't an inconvenient page break in a printed document.
@@ -109,8 +91,6 @@ Instead, use ``See the Example site link:http://example.com[].``
 
 === Headings
 
-==== Title Case
-
 Use title case for all headings:
 
 * Capitalize the first and last words
@@ -121,9 +101,7 @@ Use title case for all headings:
 * Always lowercase ``to``
 * Always lowercase ``as``
 
-For a complete list of examples, see 8.158 of the Chicago Manual of Style (16th edition).
-
-==== Sentence Structure
+For a complete list of examples, see section 8.158 of the Chicago Manual of Style (16th edition).
 
 Headings should be as simple as possible.
 
