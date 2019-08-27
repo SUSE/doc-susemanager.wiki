@@ -50,6 +50,7 @@ This, in turn, helps readers to navigate and understand our documentation.
 
 === Sources
 
+<<<<<<< Updated upstream
 We use standard US English, with an emphasis on plain language.
 
 * We rely on the American Heritage Dictionary:
@@ -62,9 +63,60 @@ link:https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentatio
 * We also rely heavily on the IBM Style Guide:
 link:https://www.bookdepository.com/IBM-Style-Guide-Jana-Jenkins/9780132101301[]
 
+=======
+As a general rule, follow the SUSE Documentation team Style Guide: https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/
+>>>>>>> Stashed changes
 
 * For some conventions, we rely on the Chicago Manual of Style :
 link:https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201[]
+
+
+
+
+=== Language
+
+We use standard US English, with an emphasis on plain (or classical) language.
+
+We rely on the American Heritage Dictionary: https://www.bookdepository.com/American-Heritage-Dictionary-Houghton-Mifflin-Company/9780553583229
+
+Preference the active voice where possible, but do not be afraid to use the passive voice if it serves a purpose.
+Always choose the simplest and clearest language, regardless of whether it's passive or active voice.
+
+Remember that the order of words is important in English.
+Put the most important part of a sentence first, this is usually the actor or the action.
+Use the second part of the sentence to give it a focus: what else should the reader notice?
+
+Readers are often in an agitated state by the time they get to our documentation.
+Stressed readers jump around in the text, skip words, steps, or paragraphs, and will quickly give up if things seem too complex.
+To ameliorate this, use short sentences, plain language, and a minimum number of eye-catching details such as admonitions.
+
+Never assume that because you've explained something earlier in a document, readers will know it later in the document.
+You can use cross-references to help guide readers to further information if they need it.
+
+And remember: words mean things.
+
+
+=== Grammar
+
+Grammar rules are tacit evolving conventions.
+They have no implicit value by themselves, they only gain value because everyone is doing it.
+
+There are no hard and fast rules about dangling participles, split infinitives, or ending sentences with prepositions.
+Obeying these rules can often make language clearer but, in some cases, it makes language more complicated.
+In that case, ignore them.
+
+
+=== Accessibility
+
+Always improve accessibility where possible.
+
+* Do not use directional language, like ``The command below``, or ``The earlier example``.
+This language makes a lot of assumptions: first, that your readers are seeing the document laid out as intended, that the layout has not changed since it was written, and that there isn't an inconvenient page break in a printed document.
+Try alternatives like ``Use this command``, or cross-reference to other content.
+* Do not mask URLs, like ``See the link link:http://example.com[here]``.
+Screen readers will read this as "See the link here", rather than giving the URL.
+This can also be problematic on printed documents, or in places where internet access is not available.
+Instead, use ``See the Example site link:http://example.com[].``
 
 
 
@@ -156,15 +208,58 @@ For example:
 
 
 
+=== Lists
+
+If a list only has two items, put it in prose.
+Use numbered lists only if the order is important, otherwise, use bullets.
+For serial lists, always use an Oxford comma.
+
+Always use a colon after a stem sentence.
+
+For bulleted lists, do not use punctuation at the end of the list items unless each list item is a full sentence.
+However, if you have one full sentence in a list, put a period at the end of every list item.
+
+
 
 == Word Usage
 
 // Keep this list in alphabetical order!
 
+=== Adverbs
+
+Don't use.
+Ever.
+
+=== And/Or
+
+Do not use.
+You can usually pick one.
+If you are not sure, pick ``and``.
+
+
+== Clients and Minions
+
+Use ``client`` to mean any client machine.
+Use ``Traditional client`` to mean a pre-3.2 client.
+Use ``Salt client`` to mean a client based on SaltStack.
+Do not use ``minion`` unless you are referring to an internal code element called that, like a minion ID.
+
 
 === Contractions
 
 Do not use contractions.
+
+
+=== File system
+
+Two words.
+
+
+=== For ... See
+
+When linking or cross-referencing, use this sentence construction:
+
+``For more information on [topic], see xref:examplebook:topic.adoc[].``
 
 
 === Latin abbreviations
@@ -182,3 +277,32 @@ Do not use Latin abbreviations.
 | ibid.                 | Do not use
 | et al.                | Do not use
 |===
+
+While not an abbreviation, the Latin word ``via`` should be avoided where possible.
+There is usually a more accurate English word, like ``through``, ``with``, or ``using``.
+
+
+=== Proxy Server
+
+Do not use.
+Use ``proxy`` or ``SUSE Manager Proxy`` instead.
+
+While a proxy is technically a proxy server, it is much clearer to have a ``SUSE Manager Proxy`` and a ``SUSE Manager Server`` as two distinct things.
+
+
+=== Utilize
+
+Do not use.
+Use ``use`` instead.
+
+
+=== Verbs
+
+* ``Click`` a button in a graphical user interface using a mouse
+* ``Press`` a key or key combination on a keyboard
+* ``Type`` words or numbers using a keyboard
+* ``Check`` a checkbox
+* ``Uncheck`` a checkbox
+* ``Select`` an item in a menu
+* ``Deselect`` an item in a menu
+* ``Navigate`` to a page or location in a graphical user interface
