@@ -29,7 +29,7 @@ endif::[]
 == Style
 
 This section contains information about the style and voice conventions we have adopted in SUSE Manager.
-Having a consistent style help us to create a SUSE Manager 'voice' across our documentation suite.
+Having a consistent style help us to create a consistent voice across our documentation suite.
 This, in turn, helps readers to navigate and understand our documentation.
 
 
@@ -212,7 +212,7 @@ Do not use ``minion`` unless you are referring to an internal code element calle
 
 === Contractions
 
-Do not use contractions.
+Do not use.
 
 
 === File system
@@ -224,7 +224,9 @@ Two words.
 
 When linking or cross-referencing, use this sentence construction:
 
-``For more information on [topic], see xref:examplebook:topic.adoc[].``
+``For more information on <topic>, see \xref:examplebook:topic.adoc[].``
+
+Do not use a mask in the cross-reference syntax.
 
 
 === Latin abbreviations
