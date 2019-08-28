@@ -29,7 +29,7 @@ endif::[]
 == Style
 
 This section contains information about the style and voice conventions we have adopted in SUSE Manager.
-Having a consistent style help us to create a consistent voice across our documentation suite.
+Having a consistent style help us to create a familiar voice across our documentation suite.
 This, in turn, helps readers to navigate and understand our documentation.
 
 
@@ -52,6 +52,11 @@ We rely on the American Heritage Dictionary: https://www.bookdepository.com/Amer
 
 Preference the active voice where possible, but do not be afraid to use the passive voice if it serves a purpose.
 Always choose the simplest and clearest language, regardless of whether it's passive or active voice.
+
+.Example: Three Ways of Writing One Sentence
+* Natural English: ``In order to perform X installation process, please ensure that all of the following steps are done:``
+* Tech writer's English: ``To perform X installation process, verify you have done the subsequent steps:``
+* Plain English: ``To install X, do these steps:``
 
 Remember that the order of words is important in English.
 Put the most important part of a sentence first, this is usually the actor or the action.
@@ -202,7 +207,7 @@ You can usually pick one.
 If you are not sure, pick ``and``.
 
 
-== Clients and Minions
+=== Clients and Minions
 
 Use ``client`` to mean any client machine.
 Use ``Traditional client`` to mean a pre-3.2 client.
