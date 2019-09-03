@@ -62,6 +62,10 @@ Upstream gems for our adoc and pdf outputs.
 +
 How to build our docs, tips and some gotchas.
 
+. link:wiki/optional-tools[Optional Tools]
++ 
+List of optional tools that work with our toolchain.
+
 
 // Commented out this block until lunrjs is included in upstream.
 ifeval::[{develop} == true]
