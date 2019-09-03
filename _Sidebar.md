@@ -5,7 +5,8 @@
 2. [Install nvm](install-nvm)
 3. [Install Antora](install-antora)
 4. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)           
-5. [Building the Docs](building-documentation)    
+5. [Building the Docs](building-documentation)
+6. [Optional Tools](optional-tools)    
 
 **How to Publish**      
 [Publish to OBS](publishing-to-obs)    
