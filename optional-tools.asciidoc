@@ -26,6 +26,22 @@ Scans converted pages and navigation files for unresolved xrefs. If any unresolv
 
 The generator will output a report of unresolved xrefs by component version to stderr, if any are found, then terminate with a non-zero exit status. If no unresolved xrefs are found, it will exit normally without emitting any messages.
 
+
+== Installing the xref Validator
+
+. If you have followed our *NVM* installation guide for antora simply run:
++
+----
+npm install -g gitlab:antora/xref-validator
+----
+
+. The above command installs the *xref-validator* locally. To run validation:
++
+----
+make validate-suma
+----
++
+
 .Example Output
 ----
 make validate-suma 
