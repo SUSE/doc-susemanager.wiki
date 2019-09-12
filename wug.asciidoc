@@ -179,7 +179,7 @@ For example:
 ==== Results
 
 Result statements are often included as a stand-alone sentence after the procedure, like this:
-+
+
 ----
 ...
 4. Click btn:``Save``.
