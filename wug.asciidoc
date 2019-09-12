@@ -176,6 +176,29 @@ For example:
 
 . Click btn:[Save] and wait for confirmation.
 
+==== Results
+
+Result statements are often included as a stand-alone sentence after the procedure, like this:
++
+----
+...
+4. Click btn:``Save``.
+
+Now you have a new ``foo``.
+----
+
+If you are working through a procedure called ``Creating a Foo``, then you would expect to have a new ``foo`` at the end.
+In this case, there's no need to state it.
+
+If you are writing a series of procedures that are part of a larger process, with the result of each procedure flowing into the next, it can be a good idea to explain the transition between each to help orient your reader within the process.
+For example:
+
+----
+When you have saved your new ``foo``, you can use it to deploy a ``bar``.
+
+.Procedure: Deploying a ``bar``
+...
+----
 
 
 === Lists
