@@ -293,7 +293,8 @@ Use ``use`` instead.
 
 === Verbs
 
-* ``Click`` a button in a graphical user interface using a mouse
+* ``Click`` a button in a graphical user interface using a mouse.
+Do not ``Click on``.
 * ``Press`` a key or key combination on a keyboard
 * ``Type`` words or numbers using a keyboard
 * ``Check`` a checkbox
