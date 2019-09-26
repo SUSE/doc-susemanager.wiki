@@ -15,23 +15,9 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 ----
 
+Next, apply the changes that the nvm installer did to your ~/.bashrc file to your current shell session:
 
-
-
-[NOTE]
-====
-On Linux, after running the install script, if you get nvm: command not found or see no feedback from your terminal after you type:
-
-`command -v nvm`
-
-Simply close your current terminal, open a new terminal, and try verifying again.
-
-For more information see:
-
-https://github.com/nvm-sh/nvm#installation-and-update
-====
-
-
+source ~/.bashrc
 
 == Install Node using nvm
 
