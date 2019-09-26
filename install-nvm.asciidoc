@@ -16,9 +16,9 @@ wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 ----
 
 Next, apply the changes that the nvm installer did to your ~/.bashrc file to your current shell session:
-
+----
 source ~/.bashrc
-
+----
 == Install Node using nvm
 
 We recommend using the Node Version Manager (nvm) to manage your Node installations, especially if your package manager does not provide Node and npm (Or the correct versions).
