@@ -74,9 +74,11 @@ This is the second sentence in the second paragraph.
 
 === Whitespace
 
-Use three blank lines before a sub-heading.
+Use three blank lines before a heading or sub-heading, including procedures.
 
-Add one blank line between all other content blocks.
+Add one blank line between all other content blocks, including admonitions.
+
+Each sentence should start on a new line.
 
 ----
 This is an example of a stem sentence:
