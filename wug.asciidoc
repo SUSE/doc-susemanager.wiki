@@ -47,6 +47,7 @@ For some conventions, we rely on the Chicago Manual of Style: https://www.bookde
 === Language
 
 We use standard US English, with an emphasis on plain (or classical) language.
+We write in second person ("you"), but avoid using second-person pronouns too much, as they can become tiring to read when over used.
 
 We rely on the American Heritage Dictionary: https://www.bookdepository.com/American-Heritage-Dictionary-Houghton-Mifflin-Company/9780553583229
 
