@@ -108,7 +108,8 @@ Use title case for all headings:
 
 For a complete list of examples, see section 8.158 of the Chicago Manual of Style (16th edition).
 
-Headings should be as simple as possible.
+Headings should be as simple as possible, and should always be written simple present tense (the action is happening right now).
+Use declarative noun phrases as much as possible.
 
 For sections that contain a procedure, use the bare infinitive (base) form of the verb followed by the subject.
 For example: ``Install SUSE Manager``, or ``Configure the Client``.
@@ -120,6 +121,8 @@ For example: ``Install SUSE Manager``, or ``Configure the Client``.
 
 Procedure titles should always begin with a gerund.
 For example, ``Installing SUSE Manager``, or ``Configuring the Client``.
+
+Use present continuous tense for procedure titles (the action is happening now, and will continue into the future). 
 
 
 ==== Process or Procedure
