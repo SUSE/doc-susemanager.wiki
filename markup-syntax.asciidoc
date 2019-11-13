@@ -192,6 +192,48 @@ Also check the xref:wug[Word Usage Guide] for more on how to write processes and
 ... Sub-sub-step
 
 
+=== Block elements
+
+To include block elements in prose, leave a blank line before and after the block:
+
+----
+This is surrounding text
+
+\ ----
+rm -rf *
+\ ----
+
+----
+
+This is surrounding text
+
+----
+rm -rf *
+----
+
+
+To add a block element to a procedure, use the ``+`` sign to continue the numbering properly:
+
+----
+. This is the first step
+. This is the second step, with a code block:
++
+\ ----
+rm -rf *
+\ ----
+. This is the third step
+----
+
+. This is the first step
+. This is the second step, with a code block:
++
+----
+rm -rf *
+----
+. This is the third step
+
+
+
 === Images
 
 Put the image file (as a [path]``.png``) into the [path]``/assets/images`` directory of the book you want to add it to.
