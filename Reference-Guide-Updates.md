@@ -1,4 +1,5 @@
 = Phase I - Information Plan
+
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
 :note-caption: :information_source:
@@ -6,6 +7,7 @@ ifdef::env-github,backend-html5,backend-docbook5[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 endif::[]
+
 :toc:
 :datetime:
 :productname: SUSE Manager
