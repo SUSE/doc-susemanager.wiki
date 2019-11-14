@@ -88,9 +88,9 @@ This plan assumes an end-June 2020 release date.
 
 === Roles of Responsibilities of Team Members
 
-Joseph Cayouette: Tool-chain and production
-Lana Brindley: Writing and project management
-Karl Eichwalder: (80%) Writing assistance
+* Joseph Cayouette: Tool-chain and production
+* Lana Brindley: Writing and project management
+* Karl Eichwalder: (80%) Writing assistance
 
 Note that other documentation tasks are of greater importance than this project, and will always be prioritised.
 
