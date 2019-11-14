@@ -71,7 +71,6 @@ The project will require only the existing documentation team members.
 === Milestone Schedule
 
 [cols="1,1,1", options="header"]
-.Overview of Project Schedule and Major Milestones
 |===
 | Milestone  | Start       | End
 | Phase 1    | 18 Nov 19   | 6 Dec 19
