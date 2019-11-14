@@ -1,4 +1,4 @@
-= Phase I - Information Plan
+= Information Plan
 
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
