@@ -24,6 +24,7 @@ daps --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" \
 
 ### 3, 3.1, 3.2 (SLE 12 SP1, SP2, and SP3 example) ###
 
+```
 # rename existing directory
 old binaries
 
