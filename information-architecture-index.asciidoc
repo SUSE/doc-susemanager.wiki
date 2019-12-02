@@ -16,7 +16,7 @@ link:IA-Project---Phase-V---Evaluation[Phase V Evaluation]
 
 
 [interviews]
-== Interviews with SME's
+== Interviews with SMEs
 
 link:IA-Project---Interviews---Interview-1[Interview 1]
 
