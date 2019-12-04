@@ -20,6 +20,5 @@
 [Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)     
        
 **Resources**    
-[YAML Documentation](http://yaml.org/)     
-[TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)      
+[YAML Documentation](http://yaml.org/)          
 
