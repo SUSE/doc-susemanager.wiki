@@ -123,7 +123,7 @@ Publish documentation to our end points.
 * link:wiki/Reference-Guide-Updates[Reference Guide] In progress, November 2019
 * link:wiki/branding-guide[Branding Guide - In progress July 23, 2019]
 * link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
-* link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for uyuni/suma/susecom__
+
 
 
 
@@ -131,7 +131,3 @@ Publish documentation to our end points.
 == Resources
 
 * link:http://yaml.org/[YAML Documentation]
-
-* link:https://docs.travis-ci.com/user/getting-started/[TravisCI Documentation]
-
-* link:https://www.algolia.com/doc/[Algolia Documenation]
